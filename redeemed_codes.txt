@@ -56505,3 +56505,768 @@
 2026-11-30 07:52:22 - Rate Limit Events: 0
 2026-11-30 07:52:22 - Total execution time: 00:12:47
 2026-11-30 07:52:22 - ======================================================================
+2026-11-30 20:37:55 - Starting auto gift code redeemer...
+2026-11-30 20:37:55 - Checking multiple sources for new gift codes...
+2026-11-30 20:37:55 -   [kingshot.net] Fetching https://kingshot.net/gift-codes...
+2026-11-30 20:37:56 -   [kingshot.net] Found 5 codes using selector: code.font-num.font-bold.text-cyan
+2026-11-30 20:37:56 -   [kingshot.net] contributed 5 codes
+2026-11-30 20:37:56 -   [kingshotmastery.com] Fetching https://kingshotmastery.com/gift-codes...
+2026-11-30 20:37:57 -   [kingshotmastery.com] Found 4 codes from JSON-LD structured data
+2026-11-30 20:37:57 -   [kingshotmastery.com] contributed 4 codes
+2026-11-30 20:37:57 - Fetched 5 total codes from all sources.
+2026-11-30 20:37:57 - Found 1 new codes.
+2026-11-30 20:37:57 - 
+🎉 NEW GIFT CODES FOUND: SAUL1130
+2026-11-30 20:37:57 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2026-11-30 20:37:57 - Total unique player IDs to process: 349
+2026-11-30 20:37:57 - 
+=== Starting redemption for gift code: SAUL1130 ===
+2026-11-30 20:37:57 - Total unique player IDs to process: 349
+2026-11-30 20:37:57 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-11-30 20:37:57 - Processing K1266-134948830 [1/349] for code: SAUL1130
+2026-11-30 20:37:58 - 134948830 - Result: Already redeemed
+2026-11-30 20:37:59 - Processing K1266-137881550 [2/349] for code: SAUL1130
+2026-11-30 20:37:59 - 137881550 - Result: Already redeemed
+2026-11-30 20:38:00 - Processing K1266-138078147 [3/349] for code: SAUL1130
+2026-11-30 20:38:00 - 138078147 - Result: Already redeemed
+2026-11-30 20:38:01 - Processing K1266-159388060 [4/349] for code: SAUL1130
+2026-11-30 20:38:02 - 159388060 - Result: Already redeemed
+2026-11-30 20:38:03 - Processing K1266-159437876 [5/349] for code: SAUL1130
+2026-11-30 20:38:03 - 159437876 - Result: Already redeemed
+2026-11-30 20:38:05 - Processing K1266-160141562 [6/349] for code: SAUL1130
+2026-11-30 20:38:05 - 160141562 - Result: Already redeemed
+2026-11-30 20:38:06 - Processing K1266-160289155 [7/349] for code: SAUL1130
+2026-11-30 20:38:07 - 160289155 - Result: Already redeemed
+2026-11-30 20:38:08 - Processing K1266-160387420 [8/349] for code: SAUL1130
+2026-11-30 20:38:08 - 160387420 - Result: Already redeemed
+2026-11-30 20:38:09 - Processing K1266-160617102 [9/349] for code: SAUL1130
+2026-11-30 20:38:09 - 160617102 - Result: Already redeemed
+2026-11-30 20:38:11 - Processing K1266-160961411 [10/349] for code: SAUL1130
+2026-11-30 20:38:11 - 160961411 - Result: Already redeemed
+2026-11-30 20:38:12 - Processing K1266-160977214 [11/349] for code: SAUL1130
+2026-11-30 20:38:12 - 160977214 - Result: Already redeemed
+2026-11-30 20:38:13 - Processing K1266-161174001 [12/349] for code: SAUL1130
+2026-11-30 20:38:13 - 161174001 - Result: Already redeemed
+2026-11-30 20:38:15 - Processing K1266-161223459 [13/349] for code: SAUL1130
+2026-11-30 20:38:15 - 161223459 - Result: Already redeemed
+2026-11-30 20:38:16 - Processing K1266-161321233 [14/349] for code: SAUL1130
+2026-11-30 20:38:16 - 161321233 - Result: Already redeemed
+2026-11-30 20:38:18 - Processing K1266-161387367 [15/349] for code: SAUL1130
+2026-11-30 20:38:18 - 161387367 - Result: Already redeemed
+2026-11-30 20:38:19 - Processing K1266-161600251 [16/349] for code: SAUL1130
+2026-11-30 20:38:19 - 161600251 - Result: Already redeemed
+2026-11-30 20:38:21 - Processing K1266-161616297 [17/349] for code: SAUL1130
+2026-11-30 20:38:21 - 161616297 - Result: Already redeemed
+2026-11-30 20:38:23 - Processing K1266-162042375 [18/349] for code: SAUL1130
+2026-11-30 20:38:23 - 162042375 - Result: Already redeemed
+2026-11-30 20:38:24 - Processing K1266-162402979 [19/349] for code: SAUL1130
+2026-11-30 20:38:24 - 162402979 - Result: Already redeemed
+2026-11-30 20:38:25 - Processing K1266-162501078 [20/349] for code: SAUL1130
+2026-11-30 20:38:26 - 162501078 - Result: Already redeemed
+2026-11-30 20:38:27 - Processing K1266-162812562 [21/349] for code: SAUL1130
+2026-11-30 20:38:27 - 162812562 - Result: Already redeemed
+2026-11-30 20:38:28 - Processing K1266-162910751 [22/349] for code: SAUL1130
+2026-11-30 20:38:28 - 162910751 - Result: Already redeemed
+2026-11-30 20:38:30 - Processing K1266-163042051 [23/349] for code: SAUL1130
+2026-11-30 20:38:30 - 163042051 - Result: Already redeemed
+2026-11-30 20:38:31 - Processing K1266-163385778 [24/349] for code: SAUL1130
+2026-11-30 20:38:32 - 163385778 - Result: Already redeemed
+2026-11-30 20:38:33 - Processing K1266-166002850 [25/349] for code: SAUL1130
+2026-11-30 20:38:33 - 166002850 - Result: Already redeemed
+2026-11-30 20:38:35 - Processing K1266-168075619 [26/349] for code: SAUL1130
+2026-11-30 20:38:35 - 168075619 - Result: Already redeemed
+2026-11-30 20:38:36 - Processing K1266-171034082 [27/349] for code: SAUL1130
+2026-11-30 20:38:36 - 171034082 - Result: Already redeemed
+2026-11-30 20:38:37 - Processing K1266-171492491 [28/349] for code: SAUL1130
+2026-11-30 20:38:37 - 171492491 - Result: Already redeemed
+2026-11-30 20:38:39 - Processing K1266-171738442 [29/349] for code: SAUL1130
+2026-11-30 20:38:39 - 171738442 - Result: Already redeemed
+2026-11-30 20:38:40 - Processing K1266-176448172 [30/349] for code: SAUL1130
+2026-11-30 20:38:40 - 176448172 - Result: Already redeemed
+2026-11-30 20:38:41 - Processing K1266-176742470 [31/349] for code: SAUL1130
+2026-11-30 20:38:42 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:38:46 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:38:54 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:39:06 - 176742470 - Result: Redemption request failed
+2026-11-30 20:39:07 - Processing K1266-176939042 [32/349] for code: SAUL1130
+2026-11-30 20:39:08 - 176939042 - Result: Already redeemed
+2026-11-30 20:39:09 - Processing K1266-176955954 [33/349] for code: SAUL1130
+2026-11-30 20:39:09 - 176955954 - Result: Already redeemed
+2026-11-30 20:39:10 - Processing K1266-177004482 [34/349] for code: SAUL1130
+2026-11-30 20:39:11 - 177004482 - Result: Already redeemed
+2026-11-30 20:39:12 - Processing K1266-177430530 [35/349] for code: SAUL1130
+2026-11-30 20:39:12 - 177430530 - Result: Already redeemed
+2026-11-30 20:39:13 - Processing K1266-177578072 [36/349] for code: SAUL1130
+2026-11-30 20:39:13 - 177578072 - Result: Already redeemed
+2026-11-30 20:39:14 - Processing K1266-177594975 [37/349] for code: SAUL1130
+2026-11-30 20:39:15 - 177594975 - Result: Already redeemed
+2026-11-30 20:39:16 - Processing K1266-177643662 [38/349] for code: SAUL1130
+2026-11-30 20:39:16 - 177643662 - Result: Already redeemed
+2026-11-30 20:39:17 - Processing K1266-177741835 [39/349] for code: SAUL1130
+2026-11-30 20:39:18 - 177741835 - Result: Already redeemed
+2026-11-30 20:39:19 - Processing K1266-177742515 [40/349] for code: SAUL1130
+2026-11-30 20:39:19 - 177742515 - Result: Already redeemed
+2026-11-30 20:39:21 - Processing K1266-177758431 [41/349] for code: SAUL1130
+2026-11-30 20:39:21 - 177758431 - Result: Already redeemed
+2026-11-30 20:39:22 - Processing K1266-177889207 [42/349] for code: SAUL1130
+2026-11-30 20:39:22 - 177889207 - Result: Already redeemed
+2026-11-30 20:39:23 - Processing K1266-177889304 [43/349] for code: SAUL1130
+2026-11-30 20:39:23 - 177889304 - Result: Already redeemed
+2026-11-30 20:39:24 - Processing K1266-178003863 [44/349] for code: SAUL1130
+2026-11-30 20:39:25 - 178003863 - Result: Already redeemed
+2026-11-30 20:39:26 - Processing K1266-178167737 [45/349] for code: SAUL1130
+2026-11-30 20:39:26 - 178167737 - Result: Already redeemed
+2026-11-30 20:39:28 - Processing K1266-178282383 [46/349] for code: SAUL1130
+2026-11-30 20:39:28 - 178282383 - Result: Already redeemed
+2026-11-30 20:39:29 - Processing K1266-178298638 [47/349] for code: SAUL1130
+2026-11-30 20:39:29 - 178298638 - Result: Already redeemed
+2026-11-30 20:39:30 - Processing K1266-178298685 [48/349] for code: SAUL1130
+2026-11-30 20:39:31 - 178298685 - Result: Already redeemed
+2026-11-30 20:39:32 - Processing K1266-178828379 [49/349] for code: SAUL1130
+2026-11-30 20:39:32 - 178828379 - Result: Already redeemed
+2026-11-30 20:39:33 - Processing K1266-178872530 [50/349] for code: SAUL1130
+2026-11-30 20:39:33 - 178872530 - Result: Already redeemed
+2026-11-30 20:39:35 - Processing K1266-179107716 [51/349] for code: SAUL1130
+2026-11-30 20:39:35 - 179107716 - Result: Already redeemed
+2026-11-30 20:39:36 - Processing K1266-179216885 [52/349] for code: SAUL1130
+2026-11-30 20:39:37 - 179216885 - Result: Already redeemed
+2026-11-30 20:39:38 - Processing K1266-179515454 [53/349] for code: SAUL1130
+2026-11-30 20:39:38 - 179515454 - Result: Already redeemed
+2026-11-30 20:39:39 - Processing K1266-179675357 [54/349] for code: SAUL1130
+2026-11-30 20:39:39 - 179675357 - Result: Already redeemed
+2026-11-30 20:39:40 - Processing K1266-179691958 [55/349] for code: SAUL1130
+2026-11-30 20:39:41 - 179691958 - Result: Already redeemed
+2026-11-30 20:39:42 - Processing K1266-179937381 [56/349] for code: SAUL1130
+2026-11-30 20:39:42 - 179937381 - Result: Already redeemed
+2026-11-30 20:39:43 - Processing K1266-180084701 [57/349] for code: SAUL1130
+2026-11-30 20:39:43 - 180084701 - Result: Already redeemed
+2026-11-30 20:39:45 - Processing K1266-180347034 [58/349] for code: SAUL1130
+2026-11-30 20:39:45 - 180347034 - Result: Already redeemed
+2026-11-30 20:39:46 - Processing K1266-180368647 [59/349] for code: SAUL1130
+2026-11-30 20:39:46 - 180368647 - Result: Already redeemed
+2026-11-30 20:39:47 - Processing K1266-180369159 [60/349] for code: SAUL1130
+2026-11-30 20:39:48 - 180369159 - Result: Already redeemed
+2026-11-30 20:39:49 - Processing K1266-180385375 [61/349] for code: SAUL1130
+2026-11-30 20:39:49 - 180385375 - Result: Successfully redeemed
+2026-11-30 20:39:50 - Processing K1266-180385792 [62/349] for code: SAUL1130
+2026-11-30 20:39:51 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:39:55 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:40:03 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:40:15 - 180385792 - Result: Redemption request failed
+2026-11-30 20:40:16 - Processing K1266-180418498 [63/349] for code: SAUL1130
+2026-11-30 20:40:17 - 180418498 - Result: Already redeemed
+2026-11-30 20:40:18 - Processing K1266-180434357 [64/349] for code: SAUL1130
+2026-11-30 20:40:18 - 180434357 - Result: Already redeemed
+2026-11-30 20:40:19 - Processing K1266-180451010 [65/349] for code: SAUL1130
+2026-11-30 20:40:19 - 180451010 - Result: Already redeemed
+2026-11-30 20:40:20 - Processing K1266-180483302 [66/349] for code: SAUL1130
+2026-11-30 20:40:21 - 180483302 - Result: Already redeemed
+2026-11-30 20:40:22 - Processing K1266-180516559 [67/349] for code: SAUL1130
+2026-11-30 20:40:22 - 180516559 - Result: Already redeemed
+2026-11-30 20:40:23 - Processing K1266-180565782 [68/349] for code: SAUL1130
+2026-11-30 20:40:23 - 180565782 - Result: Already redeemed
+2026-11-30 20:40:25 - Processing K1266-180581975 [69/349] for code: SAUL1130
+2026-11-30 20:40:25 - 180581975 - Result: Already redeemed
+2026-11-30 20:40:26 - Processing K1266-180582116 [70/349] for code: SAUL1130
+2026-11-30 20:40:26 - 180582116 - Result: Already redeemed
+2026-11-30 20:40:28 - Processing K1266-180588134 [71/349] for code: SAUL1130
+2026-11-30 20:40:28 - 180588134 - Result: Already redeemed
+2026-11-30 20:40:29 - Processing K1266-180598416 [72/349] for code: SAUL1130
+2026-11-30 20:40:30 - 180598416 - Result: Already redeemed
+2026-11-30 20:40:31 - Processing K1266-180614319 [73/349] for code: SAUL1130
+2026-11-30 20:40:31 - 180614319 - Result: Already redeemed
+2026-11-30 20:40:32 - Processing K1266-180636958 [74/349] for code: SAUL1130
+2026-11-30 20:40:32 - 180636958 - Result: Already redeemed
+2026-11-30 20:40:34 - Processing K1266-180647291 [75/349] for code: SAUL1130
+2026-11-30 20:40:34 - 180647291 - Result: Already redeemed
+2026-11-30 20:40:35 - Processing K1266-180647824 [76/349] for code: SAUL1130
+2026-11-30 20:40:36 - 180647824 - Result: Already redeemed
+2026-11-30 20:40:37 - Processing K1266-180669914 [77/349] for code: SAUL1130
+2026-11-30 20:40:37 - 180669914 - Result: Already redeemed
+2026-11-30 20:40:38 - Processing K1266-180696652 [78/349] for code: SAUL1130
+2026-11-30 20:40:38 - 180696652 - Result: Already redeemed
+2026-11-30 20:40:40 - Processing K1266-180729920 [79/349] for code: SAUL1130
+2026-11-30 20:40:40 - 180729920 - Result: Already redeemed
+2026-11-30 20:40:41 - Processing K1266-180778760 [80/349] for code: SAUL1130
+2026-11-30 20:40:41 - 180778760 - Result: Already redeemed
+2026-11-30 20:40:43 - Processing K1266-180779049 [81/349] for code: SAUL1130
+2026-11-30 20:40:43 - 180779049 - Result: Already redeemed
+2026-11-30 20:40:44 - Processing K1266-180827986 [82/349] for code: SAUL1130
+2026-11-30 20:40:45 - 180827986 - Result: Already redeemed
+2026-11-30 20:40:46 - Processing K1266-180893684 [83/349] for code: SAUL1130
+2026-11-30 20:40:46 - 180893684 - Result: Already redeemed
+2026-11-30 20:40:47 - Processing K1266-180893765 [84/349] for code: SAUL1130
+2026-11-30 20:40:48 - 180893765 - Result: Already redeemed
+2026-11-30 20:40:49 - Processing K1266-180909451 [85/349] for code: SAUL1130
+2026-11-30 20:40:49 - 180909451 - Result: Already redeemed
+2026-11-30 20:40:51 - Processing K1266-180959009 [86/349] for code: SAUL1130
+2026-11-30 20:40:51 - 180959009 - Result: Already redeemed
+2026-11-30 20:40:52 - Processing K1266-180975047 [87/349] for code: SAUL1130
+2026-11-30 20:40:52 - 180975047 - Result: Already redeemed
+2026-11-30 20:40:53 - Processing K1266-180975180 [88/349] for code: SAUL1130
+2026-11-30 20:40:54 - 180975180 - Result: Already redeemed
+2026-11-30 20:40:55 - Processing K1266-181008488 [89/349] for code: SAUL1130
+2026-11-30 20:40:55 - 181008488 - Result: Already redeemed
+2026-11-30 20:40:56 - Processing K1266-181024577 [90/349] for code: SAUL1130
+2026-11-30 20:40:56 - 181024577 - Result: Already redeemed
+2026-11-30 20:40:58 - Processing K1266-181090100 [91/349] for code: SAUL1130
+2026-11-30 20:40:58 - 181090100 - Result: Already redeemed
+2026-11-30 20:40:59 - Processing K1266-181106609 [92/349] for code: SAUL1130
+2026-11-30 20:40:59 - 181106609 - Result: Successfully redeemed
+2026-11-30 20:41:01 - Processing K1266-181122260 [93/349] for code: SAUL1130
+2026-11-30 20:41:01 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:41:05 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:41:13 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:41:25 - 181122260 - Result: Redemption request failed
+2026-11-30 20:41:26 - Processing K1266-181128922 [94/349] for code: SAUL1130
+2026-11-30 20:41:27 - 181128922 - Result: Already redeemed
+2026-11-30 20:41:28 - Processing K1266-181139114 [95/349] for code: SAUL1130
+2026-11-30 20:41:28 - 181139114 - Result: Already redeemed
+2026-11-30 20:41:29 - Processing K1266-181171461 [96/349] for code: SAUL1130
+2026-11-30 20:41:29 - 181171461 - Result: Already redeemed
+2026-11-30 20:41:30 - Processing K1266-181335322 [97/349] for code: SAUL1130
+2026-11-30 20:41:30 - 181335322 - Result: Already redeemed
+2026-11-30 20:41:32 - Processing K1266-181340930 [98/349] for code: SAUL1130
+2026-11-30 20:41:32 - 181340930 - Result: Already redeemed
+2026-11-30 20:41:33 - Processing K1266-181351852 [99/349] for code: SAUL1130
+2026-11-30 20:41:34 - 181351852 - Result: Already redeemed
+2026-11-30 20:41:35 - Processing K1266-181374419 [100/349] for code: SAUL1130
+2026-11-30 20:41:35 - 181374419 - Result: Already redeemed
+2026-11-30 20:41:36 - Processing K1266-181384836 [101/349] for code: SAUL1130
+2026-11-30 20:41:36 - 181384836 - Result: Already redeemed
+2026-11-30 20:41:38 - Processing K1266-181385198 [102/349] for code: SAUL1130
+2026-11-30 20:41:38 - 181385198 - Result: Already redeemed
+2026-11-30 20:41:39 - Processing K1266-181401589 [103/349] for code: SAUL1130
+2026-11-30 20:41:39 - 181401589 - Result: Already redeemed
+2026-11-30 20:41:41 - Processing K1266-181407057 [104/349] for code: SAUL1130
+2026-11-30 20:41:41 - 181407057 - Result: Already redeemed
+2026-11-30 20:41:42 - Processing K1266-181433954 [105/349] for code: SAUL1130
+2026-11-30 20:41:42 - 181433954 - Result: Already redeemed
+2026-11-30 20:41:43 - Processing K1266-181466879 [106/349] for code: SAUL1130
+2026-11-30 20:41:44 - 181466879 - Result: Already redeemed
+2026-11-30 20:41:45 - Processing K1266-181482560 [107/349] for code: SAUL1130
+2026-11-30 20:41:45 - 181482560 - Result: Already redeemed
+2026-11-30 20:41:46 - Processing K1266-181515253 [108/349] for code: SAUL1130
+2026-11-30 20:41:47 - 181515253 - Result: Already redeemed
+2026-11-30 20:41:48 - Processing K1266-181516335 [109/349] for code: SAUL1130
+2026-11-30 20:41:48 - 181516335 - Result: Already redeemed
+2026-11-30 20:41:49 - Processing K1266-181521367 [110/349] for code: SAUL1130
+2026-11-30 20:41:50 - 181521367 - Result: Already redeemed
+2026-11-30 20:41:51 - Processing K1266-181531678 [111/349] for code: SAUL1130
+2026-11-30 20:41:51 - 181531678 - Result: Already redeemed
+2026-11-30 20:41:52 - Processing K1266-181548141 [112/349] for code: SAUL1130
+2026-11-30 20:41:53 - 181548141 - Result: Already redeemed
+2026-11-30 20:41:54 - Processing K1266-181614011 [113/349] for code: SAUL1130
+2026-11-30 20:41:54 - 181614011 - Result: Already redeemed
+2026-11-30 20:41:55 - Processing K1266-181663028 [114/349] for code: SAUL1130
+2026-11-30 20:41:55 - 181663028 - Result: Already redeemed
+2026-11-30 20:41:57 - Processing K1266-181712653 [115/349] for code: SAUL1130
+2026-11-30 20:41:57 - 181712653 - Result: Already redeemed
+2026-11-30 20:41:58 - Processing K1266-181728933 [116/349] for code: SAUL1130
+2026-11-30 20:41:58 - 181728933 - Result: Already redeemed
+2026-11-30 20:42:00 - Processing K1266-181734398 [117/349] for code: SAUL1130
+2026-11-30 20:42:00 - 181734398 - Result: Already redeemed
+2026-11-30 20:42:01 - Processing K1266-181761437 [118/349] for code: SAUL1130
+2026-11-30 20:42:01 - 181761437 - Result: Already redeemed
+2026-11-30 20:42:03 - Processing K1266-181794115 [119/349] for code: SAUL1130
+2026-11-30 20:42:03 - 181794115 - Result: Already redeemed
+2026-11-30 20:42:04 - Processing K1266-181816445 [120/349] for code: SAUL1130
+2026-11-30 20:42:04 - 181816445 - Result: Already redeemed
+2026-11-30 20:42:05 - Processing K1266-181859892 [121/349] for code: SAUL1130
+2026-11-30 20:42:06 - 181859892 - Result: Already redeemed
+2026-11-30 20:42:07 - Processing K1266-181859948 [122/349] for code: SAUL1130
+2026-11-30 20:42:07 - 181859948 - Result: Successfully redeemed
+2026-11-30 20:42:08 - Processing K1266-181860336 [123/349] for code: SAUL1130
+2026-11-30 20:42:09 - 181860336 - Result: Already redeemed
+2026-11-30 20:42:10 - Processing K1266-181882185 [124/349] for code: SAUL1130
+2026-11-30 20:42:10 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:42:14 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:42:23 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:42:35 - 181882185 - Result: Redemption request failed
+2026-11-30 20:42:36 - Processing K1266-181892750 [125/349] for code: SAUL1130
+2026-11-30 20:42:36 - 181892750 - Result: Already redeemed
+2026-11-30 20:42:37 - Processing K1266-181941995 [126/349] for code: SAUL1130
+2026-11-30 20:42:37 - 181941995 - Result: Already redeemed
+2026-11-30 20:42:38 - Processing K1266-181958341 [127/349] for code: SAUL1130
+2026-11-30 20:42:38 - 181958341 - Result: Already redeemed
+2026-11-30 20:42:40 - Processing K1266-181958534 [128/349] for code: SAUL1130
+2026-11-30 20:42:40 - 181958534 - Result: Already redeemed
+2026-11-30 20:42:41 - Processing K1266-182007379 [129/349] for code: SAUL1130
+2026-11-30 20:42:41 - 182007379 - Result: Already redeemed
+2026-11-30 20:42:42 - Processing K1266-182013382 [130/349] for code: SAUL1130
+2026-11-30 20:42:42 - 182013382 - Result: Already redeemed
+2026-11-30 20:42:44 - Processing K1266-182022970 [131/349] for code: SAUL1130
+2026-11-30 20:42:44 - 182022970 - Result: Already redeemed
+2026-11-30 20:42:45 - Processing K1266-182046115 [132/349] for code: SAUL1130
+2026-11-30 20:42:45 - 182046115 - Result: Already redeemed
+2026-11-30 20:42:47 - Processing K1266-182072645 [133/349] for code: SAUL1130
+2026-11-30 20:42:47 - 182072645 - Result: Already redeemed
+2026-11-30 20:42:49 - Processing K1266-182138227 [134/349] for code: SAUL1130
+2026-11-30 20:42:49 - 182138227 - Result: Already redeemed
+2026-11-30 20:42:50 - Processing K1266-182144355 [135/349] for code: SAUL1130
+2026-11-30 20:42:50 - 182144355 - Result: Already redeemed
+2026-11-30 20:42:51 - Processing K1266-182203508 [136/349] for code: SAUL1130
+2026-11-30 20:42:51 - 182203508 - Result: Already redeemed
+2026-11-30 20:42:53 - Processing K1266-182203900 [137/349] for code: SAUL1130
+2026-11-30 20:42:53 - 182203900 - Result: Already redeemed
+2026-11-30 20:42:54 - Processing K1266-182203950 [138/349] for code: SAUL1130
+2026-11-30 20:42:55 - 182203950 - Result: Already redeemed
+2026-11-30 20:42:56 - Processing K1266-182220426 [139/349] for code: SAUL1130
+2026-11-30 20:42:56 - 182220426 - Result: Already redeemed
+2026-11-30 20:42:57 - Processing K1266-182220585 [140/349] for code: SAUL1130
+2026-11-30 20:42:57 - 182220585 - Result: Already redeemed
+2026-11-30 20:42:59 - Processing K1266-182269737 [141/349] for code: SAUL1130
+2026-11-30 20:42:59 - 182269737 - Result: Already redeemed
+2026-11-30 20:43:00 - Processing K1266-182286440 [142/349] for code: SAUL1130
+2026-11-30 20:43:00 - 182286440 - Result: Already redeemed
+2026-11-30 20:43:02 - Processing K1266-182302366 [143/349] for code: SAUL1130
+2026-11-30 20:43:02 - 182302366 - Result: Already redeemed
+2026-11-30 20:43:03 - Processing K1266-182318888 [144/349] for code: SAUL1130
+2026-11-30 20:43:03 - 182318888 - Result: Already redeemed
+2026-11-30 20:43:04 - Processing K1266-182318938 [145/349] for code: SAUL1130
+2026-11-30 20:43:05 - 182318938 - Result: Already redeemed
+2026-11-30 20:43:06 - Processing K1266-182318966 [146/349] for code: SAUL1130
+2026-11-30 20:43:06 - 182318966 - Result: Already redeemed
+2026-11-30 20:43:07 - Processing K1266-182318992 [147/349] for code: SAUL1130
+2026-11-30 20:43:08 - 182318992 - Result: Already redeemed
+2026-11-30 20:43:09 - Processing K1266-182334781 [148/349] for code: SAUL1130
+2026-11-30 20:43:09 - 182334781 - Result: Already redeemed
+2026-11-30 20:43:10 - Processing K1266-182335566 [149/349] for code: SAUL1130
+2026-11-30 20:43:10 - 182335566 - Result: Already redeemed
+2026-11-30 20:43:12 - Processing K1266-182351447 [150/349] for code: SAUL1130
+2026-11-30 20:43:12 - 182351447 - Result: Already redeemed
+2026-11-30 20:43:13 - Processing K1266-182390223 [151/349] for code: SAUL1130
+2026-11-30 20:43:14 - 182390223 - Result: Already redeemed
+2026-11-30 20:43:15 - Processing K1266-182400586 [152/349] for code: SAUL1130
+2026-11-30 20:43:15 - 182400586 - Result: Already redeemed
+2026-11-30 20:43:16 - Processing K1266-182449206 [153/349] for code: SAUL1130
+2026-11-30 20:43:17 - 182449206 - Result: Already redeemed
+2026-11-30 20:43:18 - Processing K1266-182450074 [154/349] for code: SAUL1130
+2026-11-30 20:43:18 - 182450074 - Result: Already redeemed
+2026-11-30 20:43:19 - Processing K1266-182472038 [155/349] for code: SAUL1130
+2026-11-30 20:43:20 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:43:24 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:43:32 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:43:44 - 182472038 - Result: Redemption request failed
+2026-11-30 20:43:45 - Processing K1266-182488759 [156/349] for code: SAUL1130
+2026-11-30 20:43:45 - 182488759 - Result: Already redeemed
+2026-11-30 20:43:47 - Processing K1266-182531700 [157/349] for code: SAUL1130
+2026-11-30 20:43:47 - 182531700 - Result: Already redeemed
+2026-11-30 20:43:48 - Processing K1266-182646613 [158/349] for code: SAUL1130
+2026-11-30 20:43:48 - 182646613 - Result: Already redeemed
+2026-11-30 20:43:49 - Processing K1266-182668737 [159/349] for code: SAUL1130
+2026-11-30 20:43:49 - 182668737 - Result: Already redeemed
+2026-11-30 20:43:51 - Processing K1266-182679587 [160/349] for code: SAUL1130
+2026-11-30 20:43:51 - 182679587 - Result: Already redeemed
+2026-11-30 20:43:52 - Processing K1266-182717899 [161/349] for code: SAUL1130
+2026-11-30 20:43:53 - 182717899 - Result: Already redeemed
+2026-11-30 20:43:54 - Processing K1266-182767010 [162/349] for code: SAUL1130
+2026-11-30 20:43:54 - 182767010 - Result: Already redeemed
+2026-11-30 20:43:55 - Processing K1266-182810221 [163/349] for code: SAUL1130
+2026-11-30 20:43:55 - 182810221 - Result: Already redeemed
+2026-11-30 20:43:57 - Processing K1266-182842833 [164/349] for code: SAUL1130
+2026-11-30 20:43:57 - 182842833 - Result: Already redeemed
+2026-11-30 20:43:58 - Processing K1266-182848942 [165/349] for code: SAUL1130
+2026-11-30 20:43:58 - 182848942 - Result: Already redeemed
+2026-11-30 20:43:59 - Processing K1266-182849233 [166/349] for code: SAUL1130
+2026-11-30 20:44:00 - 182849233 - Result: Already redeemed
+2026-11-30 20:44:01 - Processing K1266-182858998 [167/349] for code: SAUL1130
+2026-11-30 20:44:01 - 182858998 - Result: Already redeemed
+2026-11-30 20:44:02 - Processing K1266-182859667 [168/349] for code: SAUL1130
+2026-11-30 20:44:03 - 182859667 - Result: Already redeemed
+2026-11-30 20:44:04 - Processing K1266-182892217 [169/349] for code: SAUL1130
+2026-11-30 20:44:04 - 182892217 - Result: Already redeemed
+2026-11-30 20:44:05 - Processing K1266-182898057 [170/349] for code: SAUL1130
+2026-11-30 20:44:06 - 182898057 - Result: Already redeemed
+2026-11-30 20:44:07 - Processing K1266-182908483 [171/349] for code: SAUL1130
+2026-11-30 20:44:07 - 182908483 - Result: Already redeemed
+2026-11-30 20:44:08 - Processing K1266-182941162 [172/349] for code: SAUL1130
+2026-11-30 20:44:08 - 182941162 - Result: Already redeemed
+2026-11-30 20:44:10 - Processing K1266-182941502 [173/349] for code: SAUL1130
+2026-11-30 20:44:10 - 182941502 - Result: Already redeemed
+2026-11-30 20:44:11 - Processing K1266-182957878 [174/349] for code: SAUL1130
+2026-11-30 20:44:11 - 182957878 - Result: Already redeemed
+2026-11-30 20:44:13 - Processing K1266-182990423 [175/349] for code: SAUL1130
+2026-11-30 20:44:13 - 182990423 - Result: Already redeemed
+2026-11-30 20:44:14 - Processing K1266-183028805 [176/349] for code: SAUL1130
+2026-11-30 20:44:15 - 183028805 - Result: Already redeemed
+2026-11-30 20:44:16 - Processing K1266-183029342 [177/349] for code: SAUL1130
+2026-11-30 20:44:16 - 183029342 - Result: Already redeemed
+2026-11-30 20:44:18 - Processing K1266-183039758 [178/349] for code: SAUL1130
+2026-11-30 20:44:18 - 183039758 - Result: Successfully redeemed
+2026-11-30 20:44:19 - Processing K1266-183072824 [179/349] for code: SAUL1130
+2026-11-30 20:44:19 - 183072824 - Result: Already redeemed
+2026-11-30 20:44:21 - Processing K1266-183089209 [180/349] for code: SAUL1130
+2026-11-30 20:44:21 - 183089209 - Result: Already redeemed
+2026-11-30 20:44:22 - Processing K1266-183104870 [181/349] for code: SAUL1130
+2026-11-30 20:44:22 - 183104870 - Result: Already redeemed
+2026-11-30 20:44:24 - Processing K1266-183121113 [182/349] for code: SAUL1130
+2026-11-30 20:44:24 - 183121113 - Result: Already redeemed
+2026-11-30 20:44:25 - Processing K1266-183121451 [183/349] for code: SAUL1130
+2026-11-30 20:44:26 - 183121451 - Result: Already redeemed
+2026-11-30 20:44:27 - Processing K1266-183137287 [184/349] for code: SAUL1130
+2026-11-30 20:44:27 - 183137287 - Result: Already redeemed
+2026-11-30 20:44:28 - Processing K1266-183154303 [185/349] for code: SAUL1130
+2026-11-30 20:44:29 - 183154303 - Result: Already redeemed
+2026-11-30 20:44:30 - Processing K1266-183154798 [186/349] for code: SAUL1130
+2026-11-30 20:44:30 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:44:34 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:44:42 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:44:54 - 183154798 - Result: Redemption request failed
+2026-11-30 20:44:56 - Processing K1266-183170657 [187/349] for code: SAUL1130
+2026-11-30 20:44:56 - 183170657 - Result: Already redeemed
+2026-11-30 20:44:57 - Processing K1266-183219343 [188/349] for code: SAUL1130
+2026-11-30 20:44:57 - 183219343 - Result: Already redeemed
+2026-11-30 20:44:58 - Processing K1266-183285360 [189/349] for code: SAUL1130
+2026-11-30 20:44:58 - 183285360 - Result: Already redeemed
+2026-11-30 20:45:00 - Processing K1266-183317601 [190/349] for code: SAUL1130
+2026-11-30 20:45:00 - 183317601 - Result: Already redeemed
+2026-11-30 20:45:01 - Processing K1266-183350823 [191/349] for code: SAUL1130
+2026-11-30 20:45:02 - 183350823 - Result: Already redeemed
+2026-11-30 20:45:03 - Processing K1266-183366693 [192/349] for code: SAUL1130
+2026-11-30 20:45:03 - 183366693 - Result: Already redeemed
+2026-11-30 20:45:04 - Processing K1266-183367342 [193/349] for code: SAUL1130
+2026-11-30 20:45:05 - 183367342 - Result: Already redeemed
+2026-11-30 20:45:06 - Processing K1266-183383666 [194/349] for code: SAUL1130
+2026-11-30 20:45:06 - 183383666 - Result: Already redeemed
+2026-11-30 20:45:07 - Processing K1266-183384158 [195/349] for code: SAUL1130
+2026-11-30 20:45:07 - 183384158 - Result: Already redeemed
+2026-11-30 20:45:09 - Processing K1266-183455373 [196/349] for code: SAUL1130
+2026-11-30 20:45:09 - 183455373 - Result: Already redeemed
+2026-11-30 20:45:10 - Processing K1266-183498033 [197/349] for code: SAUL1130
+2026-11-30 20:45:10 - 183498033 - Result: Already redeemed
+2026-11-30 20:45:11 - Processing K1266-183531242 [198/349] for code: SAUL1130
+2026-11-30 20:45:12 - 183531242 - Result: Already redeemed
+2026-11-30 20:45:13 - Processing K1266-183563334 [199/349] for code: SAUL1130
+2026-11-30 20:45:13 - 183563334 - Result: Already redeemed
+2026-11-30 20:45:15 - Processing K1266-183579641 [200/349] for code: SAUL1130
+2026-11-30 20:45:15 - 183579641 - Result: Already redeemed
+2026-11-30 20:45:16 - Processing K1266-183602956 [201/349] for code: SAUL1130
+2026-11-30 20:45:16 - 183602956 - Result: Already redeemed
+2026-11-30 20:45:18 - Processing K1266-183635567 [202/349] for code: SAUL1130
+2026-11-30 20:45:18 - 183635567 - Result: Already redeemed
+2026-11-30 20:45:19 - Processing K1266-183662249 [203/349] for code: SAUL1130
+2026-11-30 20:45:19 - 183662249 - Result: Already redeemed
+2026-11-30 20:45:20 - Processing K1266-183678347 [204/349] for code: SAUL1130
+2026-11-30 20:45:20 - 183678347 - Result: Already redeemed
+2026-11-30 20:45:21 - Processing K1266-183695044 [205/349] for code: SAUL1130
+2026-11-30 20:45:22 - 183695044 - Result: Already redeemed
+2026-11-30 20:45:23 - Processing K1266-183744074 [206/349] for code: SAUL1130
+2026-11-30 20:45:23 - 183744074 - Result: Already redeemed
+2026-11-30 20:45:24 - Processing K1266-183760133 [207/349] for code: SAUL1130
+2026-11-30 20:45:24 - 183760133 - Result: Already redeemed
+2026-11-30 20:45:26 - Processing K1266-183776526 [208/349] for code: SAUL1130
+2026-11-30 20:45:26 - 183776526 - Result: Already redeemed
+2026-11-30 20:45:27 - Processing K1266-183799231 [209/349] for code: SAUL1130
+2026-11-30 20:45:28 - 183799231 - Result: Successfully redeemed
+2026-11-30 20:45:29 - Processing K1266-183809202 [210/349] for code: SAUL1130
+2026-11-30 20:45:29 - 183809202 - Result: Already redeemed
+2026-11-30 20:45:30 - Processing K1266-183826046 [211/349] for code: SAUL1130
+2026-11-30 20:45:30 - 183826046 - Result: Already redeemed
+2026-11-30 20:45:31 - Processing K1266-183826363 [212/349] for code: SAUL1130
+2026-11-30 20:45:32 - 183826363 - Result: Already redeemed
+2026-11-30 20:45:33 - Processing K1266-183842707 [213/349] for code: SAUL1130
+2026-11-30 20:45:33 - 183842707 - Result: Already redeemed
+2026-11-30 20:45:34 - Processing K1266-183864332 [214/349] for code: SAUL1130
+2026-11-30 20:45:35 - 183864332 - Result: Already redeemed
+2026-11-30 20:45:36 - Processing K1266-183897678 [215/349] for code: SAUL1130
+2026-11-30 20:45:36 - 183897678 - Result: Already redeemed
+2026-11-30 20:45:38 - Processing K1266-183907791 [216/349] for code: SAUL1130
+2026-11-30 20:45:38 - 183907791 - Result: Already redeemed
+2026-11-30 20:45:39 - Processing K1266-183907855 [217/349] for code: SAUL1130
+2026-11-30 20:45:39 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:45:44 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:45:52 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:46:04 - 183907855 - Result: Redemption request failed
+2026-11-30 20:46:05 - Processing K1266-183924658 [218/349] for code: SAUL1130
+2026-11-30 20:46:05 - 183924658 - Result: Already redeemed
+2026-11-30 20:46:06 - Processing K1266-183924660 [219/349] for code: SAUL1130
+2026-11-30 20:46:06 - 183924660 - Result: Already redeemed
+2026-11-30 20:46:08 - Processing K1266-183940809 [220/349] for code: SAUL1130
+2026-11-30 20:46:08 - 183940809 - Result: Already redeemed
+2026-11-30 20:46:09 - Processing K1266-183940867 [221/349] for code: SAUL1130
+2026-11-30 20:46:09 - 183940867 - Result: Already redeemed
+2026-11-30 20:46:10 - Processing K1266-183946385 [222/349] for code: SAUL1130
+2026-11-30 20:46:11 - 183946385 - Result: Already redeemed
+2026-11-30 20:46:12 - Processing K1266-183946804 [223/349] for code: SAUL1130
+2026-11-30 20:46:12 - 183946804 - Result: Already redeemed
+2026-11-30 20:46:13 - Processing K1266-183973904 [224/349] for code: SAUL1130
+2026-11-30 20:46:14 - 183973904 - Result: Already redeemed
+2026-11-30 20:46:15 - Processing K1266-183996371 [225/349] for code: SAUL1130
+2026-11-30 20:46:15 - 183996371 - Result: Already redeemed
+2026-11-30 20:46:16 - Processing K1266-184005794 [226/349] for code: SAUL1130
+2026-11-30 20:46:16 - 184005794 - Result: Already redeemed
+2026-11-30 20:46:17 - Processing K1266-184038545 [227/349] for code: SAUL1130
+2026-11-30 20:46:17 - 184038545 - Result: Already redeemed
+2026-11-30 20:46:19 - Processing K1266-184071743 [228/349] for code: SAUL1130
+2026-11-30 20:46:19 - 184071743 - Result: Already redeemed
+2026-11-30 20:46:20 - Processing K1266-184088377 [229/349] for code: SAUL1130
+2026-11-30 20:46:21 - 184088377 - Result: Already redeemed
+2026-11-30 20:46:22 - Processing K1266-184137674 [230/349] for code: SAUL1130
+2026-11-30 20:46:22 - 184137674 - Result: Already redeemed
+2026-11-30 20:46:24 - Processing K1266-184153916 [231/349] for code: SAUL1130
+2026-11-30 20:46:24 - 184153916 - Result: Already redeemed
+2026-11-30 20:46:25 - Processing K1266-184159552 [232/349] for code: SAUL1130
+2026-11-30 20:46:25 - 184159552 - Result: Already redeemed
+2026-11-30 20:46:26 - Processing K1266-184169916 [233/349] for code: SAUL1130
+2026-11-30 20:46:27 - 184169916 - Result: Already redeemed
+2026-11-30 20:46:28 - Processing K1266-184170263 [234/349] for code: SAUL1130
+2026-11-30 20:46:28 - 184170263 - Result: Already redeemed
+2026-11-30 20:46:29 - Processing K1266-184175883 [235/349] for code: SAUL1130
+2026-11-30 20:46:30 - 184175883 - Result: Already redeemed
+2026-11-30 20:46:31 - Processing K1266-184186546 [236/349] for code: SAUL1130
+2026-11-30 20:46:31 - 184186546 - Result: Already redeemed
+2026-11-30 20:46:32 - Processing K1266-184202442 [237/349] for code: SAUL1130
+2026-11-30 20:46:33 - 184202442 - Result: Already redeemed
+2026-11-30 20:46:34 - Processing K1266-184202684 [238/349] for code: SAUL1130
+2026-11-30 20:46:34 - 184202684 - Result: Already redeemed
+2026-11-30 20:46:35 - Processing K1266-184219240 [239/349] for code: SAUL1130
+2026-11-30 20:46:35 - 184219240 - Result: Already redeemed
+2026-11-30 20:46:37 - Processing K1266-184235170 [240/349] for code: SAUL1130
+2026-11-30 20:46:37 - 184235170 - Result: Already redeemed
+2026-11-30 20:46:38 - Processing K1266-184252103 [241/349] for code: SAUL1130
+2026-11-30 20:46:38 - 184252103 - Result: Already redeemed
+2026-11-30 20:46:39 - Processing K1266-184257548 [242/349] for code: SAUL1130
+2026-11-30 20:46:39 - 184257548 - Result: Already redeemed
+2026-11-30 20:46:41 - Processing K1266-184268236 [243/349] for code: SAUL1130
+2026-11-30 20:46:41 - 184268236 - Result: Already redeemed
+2026-11-30 20:46:42 - Processing K1266-184268332 [244/349] for code: SAUL1130
+2026-11-30 20:46:42 - 184268332 - Result: Already redeemed
+2026-11-30 20:46:43 - Processing K1266-184300583 [245/349] for code: SAUL1130
+2026-11-30 20:46:44 - 184300583 - Result: Already redeemed
+2026-11-30 20:46:45 - Processing K1266-184301120 [246/349] for code: SAUL1130
+2026-11-30 20:46:45 - 184301120 - Result: Already redeemed
+2026-11-30 20:46:46 - Processing K1266-184301482 [247/349] for code: SAUL1130
+2026-11-30 20:46:47 - 184301482 - Result: Already redeemed
+2026-11-30 20:46:48 - Processing K1266-184306709 [248/349] for code: SAUL1130
+2026-11-30 20:46:48 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:46:52 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:47:00 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:47:12 - 184306709 - Result: Redemption request failed
+2026-11-30 20:47:14 - Processing K1266-184323165 [249/349] for code: SAUL1130
+2026-11-30 20:47:14 - 184323165 - Result: Already redeemed
+2026-11-30 20:47:15 - Processing K1266-184334160 [250/349] for code: SAUL1130
+2026-11-30 20:47:15 - 184334160 - Result: Already redeemed
+2026-11-30 20:47:16 - Processing K1266-184334326 [251/349] for code: SAUL1130
+2026-11-30 20:47:16 - 184334326 - Result: Already redeemed
+2026-11-30 20:47:18 - Processing K1266-184355782 [252/349] for code: SAUL1130
+2026-11-30 20:47:18 - 184355782 - Result: Already redeemed
+2026-11-30 20:47:20 - Processing K1266-184355850 [253/349] for code: SAUL1130
+2026-11-30 20:47:20 - 184355850 - Result: Already redeemed
+2026-11-30 20:47:21 - Processing K1266-184366301 [254/349] for code: SAUL1130
+2026-11-30 20:47:21 - 184366301 - Result: Already redeemed
+2026-11-30 20:47:23 - Processing K1266-184366770 [255/349] for code: SAUL1130
+2026-11-30 20:47:23 - 184366770 - Result: Already redeemed
+2026-11-30 20:47:24 - Processing K1266-184382529 [256/349] for code: SAUL1130
+2026-11-30 20:47:25 - 184382529 - Result: Already redeemed
+2026-11-30 20:47:26 - Processing K1266-184398957 [257/349] for code: SAUL1130
+2026-11-30 20:47:26 - 184398957 - Result: Already redeemed
+2026-11-30 20:47:27 - Processing K1266-184448668 [258/349] for code: SAUL1130
+2026-11-30 20:47:28 - 184448668 - Result: Already redeemed
+2026-11-30 20:47:29 - Processing K1266-184481446 [259/349] for code: SAUL1130
+2026-11-30 20:47:29 - 184481446 - Result: Already redeemed
+2026-11-30 20:47:30 - Processing K1266-184497430 [260/349] for code: SAUL1130
+2026-11-30 20:47:30 - 184497430 - Result: Already redeemed
+2026-11-30 20:47:31 - Processing K1266-185033617 [261/349] for code: SAUL1130
+2026-11-30 20:47:32 - 185033617 - Result: Already redeemed
+2026-11-30 20:47:33 - Processing K1266-185122678 [262/349] for code: SAUL1130
+2026-11-30 20:47:33 - 185122678 - Result: Already redeemed
+2026-11-30 20:47:34 - Processing K1266-185164978 [263/349] for code: SAUL1130
+2026-11-30 20:47:34 - 185164978 - Result: Already redeemed
+2026-11-30 20:47:36 - Processing K1266-185214402 [264/349] for code: SAUL1130
+2026-11-30 20:47:36 - 185214402 - Result: Already redeemed
+2026-11-30 20:47:37 - Processing K1266-185284726 [265/349] for code: SAUL1130
+2026-11-30 20:47:38 - 185284726 - Result: Already redeemed
+2026-11-30 20:47:39 - Processing K1266-185410447 [266/349] for code: SAUL1130
+2026-11-30 20:47:39 - 185410447 - Result: Already redeemed
+2026-11-30 20:47:41 - Processing K1266-185480245 [267/349] for code: SAUL1130
+2026-11-30 20:47:41 - 185480245 - Result: Already redeemed
+2026-11-30 20:47:42 - Processing K1266-185673013 [268/349] for code: SAUL1130
+2026-11-30 20:47:42 - 185673013 - Result: Already redeemed
+2026-11-30 20:47:43 - Processing K1266-185918037 [269/349] for code: SAUL1130
+2026-11-30 20:47:44 - 185918037 - Result: Successfully redeemed
+2026-11-30 20:47:45 - Processing K1266-186458869 [270/349] for code: SAUL1130
+2026-11-30 20:47:45 - 186458869 - Result: Already redeemed
+2026-11-30 20:47:46 - Processing K1266-186459593 [271/349] for code: SAUL1130
+2026-11-30 20:47:46 - 186459593 - Result: Already redeemed
+2026-11-30 20:47:47 - Processing K1266-186524489 [272/349] for code: SAUL1130
+2026-11-30 20:47:48 - 186524489 - Result: Already redeemed
+2026-11-30 20:47:49 - Processing K1266-186672006 [273/349] for code: SAUL1130
+2026-11-30 20:47:49 - 186672006 - Result: Already redeemed
+2026-11-30 20:47:50 - Processing K1266-186966675 [274/349] for code: SAUL1130
+2026-11-30 20:47:50 - 186966675 - Result: Already redeemed
+2026-11-30 20:47:51 - Processing K1266-186967524 [275/349] for code: SAUL1130
+2026-11-30 20:47:52 - 186967524 - Result: Already redeemed
+2026-11-30 20:47:53 - Processing K1266-187028067 [276/349] for code: SAUL1130
+2026-11-30 20:47:53 - 187028067 - Result: Already redeemed
+2026-11-30 20:47:54 - Processing K1266-187102768 [277/349] for code: SAUL1130
+2026-11-30 20:47:54 - 187102768 - Result: Already redeemed
+2026-11-30 20:47:56 - Processing K1266-187115851 [278/349] for code: SAUL1130
+2026-11-30 20:47:56 - 187115851 - Result: Already redeemed
+2026-11-30 20:47:57 - Processing K1266-187213112 [279/349] for code: SAUL1130
+2026-11-30 20:47:57 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:48:01 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:48:10 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:48:22 - 187213112 - Result: Redemption request failed
+2026-11-30 20:48:23 - Processing K1266-187409290 [280/349] for code: SAUL1130
+2026-11-30 20:48:23 - 187409290 - Result: Already redeemed
+2026-11-30 20:48:24 - Processing K1266-187557134 [281/349] for code: SAUL1130
+2026-11-30 20:48:24 - 187557134 - Result: Already redeemed
+2026-11-30 20:48:26 - Processing K1266-187589555 [282/349] for code: SAUL1130
+2026-11-30 20:48:26 - 187589555 - Result: Already redeemed
+2026-11-30 20:48:27 - Processing K1266-187753702 [283/349] for code: SAUL1130
+2026-11-30 20:48:28 - 187753702 - Result: Already redeemed
+2026-11-30 20:48:29 - Processing K1266-187950439 [284/349] for code: SAUL1130
+2026-11-30 20:48:29 - 187950439 - Result: Already redeemed
+2026-11-30 20:48:30 - Processing K1266-188087741 [285/349] for code: SAUL1130
+2026-11-30 20:48:31 - 188087741 - Result: Already redeemed
+2026-11-30 20:48:32 - Processing K1266-188147152 [286/349] for code: SAUL1130
+2026-11-30 20:48:32 - 188147152 - Result: Already redeemed
+2026-11-30 20:48:34 - Processing K1266-188343144 [287/349] for code: SAUL1130
+2026-11-30 20:48:34 - 188343144 - Result: Already redeemed
+2026-11-30 20:48:35 - Processing K1266-188409270 [288/349] for code: SAUL1130
+2026-11-30 20:48:35 - 188409270 - Result: Already redeemed
+2026-11-30 20:48:37 - Processing K1266-188458046 [289/349] for code: SAUL1130
+2026-11-30 20:48:37 - 188458046 - Result: Already redeemed
+2026-11-30 20:48:38 - Processing K1266-188470196 [290/349] for code: SAUL1130
+2026-11-30 20:48:38 - 188470196 - Result: Already redeemed
+2026-11-30 20:48:40 - Processing K1266-188862376 [291/349] for code: SAUL1130
+2026-11-30 20:48:40 - 188862376 - Result: Already redeemed
+2026-11-30 20:48:41 - Processing K1266-189063297 [292/349] for code: SAUL1130
+2026-11-30 20:48:41 - 189063297 - Result: Already redeemed
+2026-11-30 20:48:43 - Processing K1266-189666103 [293/349] for code: SAUL1130
+2026-11-30 20:48:43 - 189666103 - Result: Already redeemed
+2026-11-30 20:48:44 - Processing K1266-190234418 [294/349] for code: SAUL1130
+2026-11-30 20:48:44 - 190234418 - Result: Already redeemed
+2026-11-30 20:48:46 - Processing K1266-190553232 [295/349] for code: SAUL1130
+2026-11-30 20:48:46 - 190553232 - Result: Already redeemed
+2026-11-30 20:48:47 - Processing K1266-190573918 [296/349] for code: SAUL1130
+2026-11-30 20:48:47 - 190573918 - Result: Already redeemed
+2026-11-30 20:48:49 - Processing K1266-192400838 [297/349] for code: SAUL1130
+2026-11-30 20:48:49 - 192400838 - Result: Already redeemed
+2026-11-30 20:48:50 - Processing K1266-193616382 [298/349] for code: SAUL1130
+2026-11-30 20:48:50 - 193616382 - Result: Already redeemed
+2026-11-30 20:48:51 - Processing K1266-194020665 [299/349] for code: SAUL1130
+2026-11-30 20:48:51 - 194020665 - Result: Already redeemed
+2026-11-30 20:48:52 - Processing K1266-194962807 [300/349] for code: SAUL1130
+2026-11-30 20:48:53 - 194962807 - Result: Successfully redeemed
+2026-11-30 20:48:54 - Processing K1266-195609436 [301/349] for code: SAUL1130
+2026-11-30 20:48:54 - 195609436 - Result: Already redeemed
+2026-11-30 20:48:55 - Processing K1266-196209781 [302/349] for code: SAUL1130
+2026-11-30 20:48:55 - 196209781 - Result: Already redeemed
+2026-11-30 20:48:57 - Processing K1266-197077736 [303/349] for code: SAUL1130
+2026-11-30 20:48:57 - 197077736 - Result: Already redeemed
+2026-11-30 20:48:58 - Processing K1266-197748881 [304/349] for code: SAUL1130
+2026-11-30 20:48:58 - 197748881 - Result: Already redeemed
+2026-11-30 20:49:00 - Processing K1266-199766078 [305/349] for code: SAUL1130
+2026-11-30 20:49:00 - 199766078 - Result: Already redeemed
+2026-11-30 20:49:01 - Processing K1266-202789741 [306/349] for code: SAUL1130
+2026-11-30 20:49:01 - 202789741 - Result: Already redeemed
+2026-11-30 20:49:02 - Processing K1266-208469366 [307/349] for code: SAUL1130
+2026-11-30 20:49:02 - 208469366 - Result: Already redeemed
+2026-11-30 20:49:04 - Processing K1266-209741428 [308/349] for code: SAUL1130
+2026-11-30 20:49:04 - 209741428 - Result: Already redeemed
+2026-11-30 20:49:05 - Processing K1266-211074389 [309/349] for code: SAUL1130
+2026-11-30 20:49:05 - 211074389 - Result: Already redeemed
+2026-11-30 20:49:06 - Processing K1266-215719460 [310/349] for code: SAUL1130
+2026-11-30 20:49:07 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:49:11 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:49:19 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:49:31 - 215719460 - Result: Redemption request failed
+2026-11-30 20:49:32 - Processing K1266-216820126 [311/349] for code: SAUL1130
+2026-11-30 20:49:33 - 216820126 - Result: Already redeemed
+2026-11-30 20:49:34 - Processing K1266-219382121 [312/349] for code: SAUL1130
+2026-11-30 20:49:34 - 219382121 - Result: Already redeemed
+2026-11-30 20:49:35 - Processing K1266-221299698 [313/349] for code: SAUL1130
+2026-11-30 20:49:36 - 221299698 - Result: Already redeemed
+2026-11-30 20:49:37 - Processing K1266-221309318 [314/349] for code: SAUL1130
+2026-11-30 20:49:37 - 221309318 - Result: Already redeemed
+2026-11-30 20:49:38 - Processing K1266-221445787 [315/349] for code: SAUL1130
+2026-11-30 20:49:38 - 221445787 - Result: Already redeemed
+2026-11-30 20:49:40 - Processing K1266-221883902 [316/349] for code: SAUL1130
+2026-11-30 20:49:40 - 221883902 - Result: Already redeemed
+2026-11-30 20:49:41 - Processing K1266-222531402 [317/349] for code: SAUL1130
+2026-11-30 20:49:41 - 222531402 - Result: Already redeemed
+2026-11-30 20:49:42 - Processing K1266-226209236 [318/349] for code: SAUL1130
+2026-11-30 20:49:43 - 226209236 - Result: Already redeemed
+2026-11-30 20:49:44 - Processing K1266-226703897 [319/349] for code: SAUL1130
+2026-11-30 20:49:44 - 226703897 - Result: Already redeemed
+2026-11-30 20:49:45 - Processing K1266-227970815 [320/349] for code: SAUL1130
+2026-11-30 20:49:46 - 227970815 - Result: Already redeemed
+2026-11-30 20:49:47 - Processing K1266-230653160 [321/349] for code: SAUL1130
+2026-11-30 20:49:47 - 230653160 - Result: Already redeemed
+2026-11-30 20:49:49 - Processing K1266-232510086 [322/349] for code: SAUL1130
+2026-11-30 20:49:49 - 232510086 - Result: Already redeemed
+2026-11-30 20:49:50 - Processing K1266-240864609 [323/349] for code: SAUL1130
+2026-11-30 20:49:50 - 240864609 - Result: Already redeemed
+2026-11-30 20:49:52 - Processing K1266-247760465 [324/349] for code: SAUL1130
+2026-11-30 20:49:52 - 247760465 - Result: Already redeemed
+2026-11-30 20:49:53 - Processing K1266-257078077 [325/349] for code: SAUL1130
+2026-11-30 20:49:53 - 257078077 - Result: Already redeemed
+2026-11-30 20:49:55 - Processing K1266-264813011 [326/349] for code: SAUL1130
+2026-11-30 20:49:55 - 264813011 - Result: Already redeemed
+2026-11-30 20:49:56 - Processing K1266-264853160 [327/349] for code: SAUL1130
+2026-11-30 20:49:56 - 264853160 - Result: Already redeemed
+2026-11-30 20:49:57 - Processing K1266-270896390 [328/349] for code: SAUL1130
+2026-11-30 20:49:58 - 270896390 - Result: Already redeemed
+2026-11-30 20:49:59 - Processing K1266-278604391 [329/349] for code: SAUL1130
+2026-11-30 20:49:59 - 278604391 - Result: Already redeemed
+2026-11-30 20:50:01 - Processing K1266-279842790 [330/349] for code: SAUL1130
+2026-11-30 20:50:01 - 279842790 - Result: Already redeemed
+2026-11-30 20:50:02 - Processing K1266-300404990 [331/349] for code: SAUL1130
+2026-11-30 20:50:02 - 300404990 - Result: Successfully redeemed
+2026-11-30 20:50:04 - Processing K1266-302154974 [332/349] for code: SAUL1130
+2026-11-30 20:50:04 - 302154974 - Result: Already redeemed
+2026-11-30 20:50:05 - Processing K1266-305821193 [333/349] for code: SAUL1130
+2026-11-30 20:50:05 - 305821193 - Result: Already redeemed
+2026-11-30 20:50:06 - Processing K1266-306565391 [334/349] for code: SAUL1130
+2026-11-30 20:50:06 - 306565391 - Result: Already redeemed
+2026-11-30 20:50:08 - Processing K1266-331800134 [335/349] for code: SAUL1130
+2026-11-30 20:50:08 - 331800134 - Result: Already redeemed
+2026-11-30 20:50:09 - Processing K1266-377584801 [336/349] for code: SAUL1130
+2026-11-30 20:50:10 - 377584801 - Result: Already redeemed
+2026-11-30 20:50:11 - Processing K1266-378518775 [337/349] for code: SAUL1130
+2026-11-30 20:50:11 - 378518775 - Result: Already redeemed
+2026-11-30 20:50:13 - Processing K1266-381967745 [338/349] for code: SAUL1130
+2026-11-30 20:50:13 - 381967745 - Result: Already redeemed
+2026-11-30 20:50:14 - Processing K1266-402165713 [339/349] for code: SAUL1130
+2026-11-30 20:50:14 - 402165713 - Result: Already redeemed
+2026-11-30 20:50:15 - Processing K1266-413620551 [340/349] for code: SAUL1130
+2026-11-30 20:50:15 - 413620551 - Result: Already redeemed
+2026-11-30 20:50:17 - Processing K1266-419418577 [341/349] for code: SAUL1130
+2026-11-30 20:50:17 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:50:21 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:50:29 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-11-30 20:50:41 - 419418577 - Result: Redemption request failed
+2026-11-30 20:50:43 - Processing K1266-423438308 [342/349] for code: SAUL1130
+2026-11-30 20:50:43 - 423438308 - Result: Already redeemed
+2026-11-30 20:50:44 - Processing K1266-428192624 [343/349] for code: SAUL1130
+2026-11-30 20:50:44 - 428192624 - Result: Already redeemed
+2026-11-30 20:50:45 - Processing K1266-428783906 [344/349] for code: SAUL1130
+2026-11-30 20:50:46 - 428783906 - Result: Already redeemed
+2026-11-30 20:50:47 - Processing K1266-429292382 [345/349] for code: SAUL1130
+2026-11-30 20:50:47 - 429292382 - Result: Already redeemed
+2026-11-30 20:50:48 - Processing K1266-430872448 [346/349] for code: SAUL1130
+2026-11-30 20:50:48 - 430872448 - Result: Already redeemed
+2026-11-30 20:50:49 - Processing K1266-436199125 [347/349] for code: SAUL1130
+2026-11-30 20:50:50 - 436199125 - Result: Already redeemed
+2026-11-30 20:50:51 - Processing K1266-440301202 [348/349] for code: SAUL1130
+2026-11-30 20:50:51 - 440301202 - Result: Already redeemed
+2026-11-30 20:50:52 - Processing K1266-448271166 [349/349] for code: SAUL1130
+2026-11-30 20:50:52 - 448271166 - Result: Already redeemed
+2026-11-30 20:50:54 - --- Cycle finished. Total processed: 349/349 ---
+2026-11-30 20:50:54 - 
+========================= Redemption Summary =========================
+2026-11-30 20:50:54 - Code Redeemed: SAUL1130
+2026-11-30 20:50:54 - Total Unique Player IDs Found: 349
+2026-11-30 20:50:54 - Total Player IDs Processed: 349
+2026-11-30 20:50:54 - Successfully redeemed: 8
+2026-11-30 20:50:54 - Already redeemed: 330
+2026-11-30 20:50:54 - Wrong kingdom: 0
+2026-11-30 20:50:54 - Other Errors/Failures: 11
+2026-11-30 20:50:54 - Rate Limit Events: 0
+2026-11-30 20:50:54 - Total execution time: 00:12:56
+2026-11-30 20:50:54 - ======================================================================
+2026-11-30 20:50:54 - Marked 'SAUL1130' as known.
+
