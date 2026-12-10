@@ -59106,3 +59106,857 @@
 2026-12-10 01:55:29 - Fetched 3 total codes from all sources.
 2026-12-10 01:55:29 - Found 0 new codes.
 2026-12-10 01:55:29 - Nothing to redeem.
+2026-12-10 12:14:38 - Starting manual redemption for code: OFFICIAL12STORE10
+2026-12-10 12:14:38 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2026-12-10 12:14:38 - Total unique player IDs to process: 349
+2026-12-10 12:14:38 - 
+=== Starting redemption for gift code: OFFICIAL12STORE10 ===
+2026-12-10 12:14:38 - Total unique player IDs to process: 349
+2026-12-10 12:14:38 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-10 12:14:38 - Processing K1266-134948830 [1/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:38 - 134948830 - Result: Successfully redeemed
+2026-12-10 12:14:40 - Processing K1266-137881550 [2/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:40 - 137881550 - Result: Successfully redeemed
+2026-12-10 12:14:41 - Processing K1266-138078147 [3/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:41 - 138078147 - Result: Successfully redeemed
+2026-12-10 12:14:42 - Processing K1266-159388060 [4/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:42 - 159388060 - Result: Successfully redeemed
+2026-12-10 12:14:44 - Processing K1266-159437876 [5/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:44 - 159437876 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:14:46 - 159437876 - Result: Successfully redeemed
+2026-12-10 12:14:47 - Processing K1266-160141562 [6/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:47 - 160141562 - Result: Successfully redeemed
+2026-12-10 12:14:48 - Processing K1266-160289155 [7/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:48 - 160289155 - Result: Successfully redeemed
+2026-12-10 12:14:49 - Processing K1266-160387420 [8/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:49 - 160387420 - Result: Successfully redeemed
+2026-12-10 12:14:50 - Processing K1266-160617102 [9/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:51 - 160617102 - Result: Successfully redeemed
+2026-12-10 12:14:52 - Processing K1266-160961411 [10/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:52 - 160961411 - Result: Successfully redeemed
+2026-12-10 12:14:53 - Processing K1266-160977214 [11/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:53 - 160977214 - Result: Successfully redeemed
+2026-12-10 12:14:54 - Processing K1266-161174001 [12/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:55 - 161174001 - Result: Successfully redeemed
+2026-12-10 12:14:56 - Processing K1266-161223459 [13/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:56 - 161223459 - Result: Successfully redeemed
+2026-12-10 12:14:57 - Processing K1266-161321233 [14/349] for code: OFFICIAL12STORE10
+2026-12-10 12:14:57 - 161321233 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:14:59 - 161321233 - Result: Successfully redeemed
+2026-12-10 12:15:00 - Processing K1266-161387367 [15/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:00 - 161387367 - Result: Successfully redeemed
+2026-12-10 12:15:02 - Processing K1266-161600251 [16/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:02 - 161600251 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:15:04 - 161600251 - Result: Successfully redeemed
+2026-12-10 12:15:05 - Processing K1266-161616297 [17/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:05 - 161616297 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:15:07 - 161616297 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:15:11 - 161616297 - Max attempts reached after TIMEOUT RETRY.
+2026-12-10 12:15:11 - 161616297 - Result: Server requested retry
+2026-12-10 12:15:12 - Processing K1266-162042375 [18/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:12 - 162042375 - Result: Successfully redeemed
+2026-12-10 12:15:14 - Processing K1266-162402979 [19/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:14 - 162402979 - Result: Successfully redeemed
+2026-12-10 12:15:15 - Processing K1266-162501078 [20/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:15 - 162501078 - Result: Successfully redeemed
+2026-12-10 12:15:17 - Processing K1266-162812562 [21/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:17 - 162812562 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:15:19 - 162812562 - Result: Successfully redeemed
+2026-12-10 12:15:20 - Processing K1266-162910751 [22/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:20 - 162910751 - Result: Successfully redeemed
+2026-12-10 12:15:21 - Processing K1266-163042051 [23/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:21 - 163042051 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:15:23 - 163042051 - Result: Successfully redeemed
+2026-12-10 12:15:25 - Processing K1266-163385778 [24/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:25 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:15:29 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:15:37 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:15:49 - 163385778 - Result: Redemption request failed
+2026-12-10 12:15:50 - Processing K1266-166002850 [25/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:50 - 166002850 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:15:52 - 166002850 - Result: Successfully redeemed
+2026-12-10 12:15:53 - Processing K1266-168075619 [26/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:53 - 168075619 - Result: Successfully redeemed
+2026-12-10 12:15:55 - Processing K1266-171034082 [27/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:55 - 171034082 - Result: Successfully redeemed
+2026-12-10 12:15:56 - Processing K1266-171492491 [28/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:56 - 171492491 - Result: Successfully redeemed
+2026-12-10 12:15:57 - Processing K1266-171738442 [29/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:57 - 171738442 - Result: Successfully redeemed
+2026-12-10 12:15:59 - Processing K1266-176448172 [30/349] for code: OFFICIAL12STORE10
+2026-12-10 12:15:59 - 176448172 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:16:01 - 176448172 - Result: Successfully redeemed
+2026-12-10 12:16:02 - Processing K1266-176742470 [31/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:02 - 176742470 - Result: Successfully redeemed
+2026-12-10 12:16:03 - Processing K1266-176939042 [32/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:03 - 176939042 - Result: Successfully redeemed
+2026-12-10 12:16:05 - Processing K1266-176955954 [33/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:05 - 176955954 - Result: Successfully redeemed
+2026-12-10 12:16:06 - Processing K1266-177004482 [34/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:06 - 177004482 - Result: Successfully redeemed
+2026-12-10 12:16:07 - Processing K1266-177430530 [35/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:07 - 177430530 - Result: Successfully redeemed
+2026-12-10 12:16:08 - Processing K1266-177578072 [36/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:08 - 177578072 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:16:10 - 177578072 - Result: Successfully redeemed
+2026-12-10 12:16:12 - Processing K1266-177594975 [37/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:12 - 177594975 - Result: Successfully redeemed
+2026-12-10 12:16:13 - Processing K1266-177643662 [38/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:13 - 177643662 - Result: Successfully redeemed
+2026-12-10 12:16:14 - Processing K1266-177741835 [39/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:14 - 177741835 - Result: Successfully redeemed
+2026-12-10 12:16:16 - Processing K1266-177742515 [40/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:16 - 177742515 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:16:18 - 177742515 - Result: Successfully redeemed
+2026-12-10 12:16:19 - Processing K1266-177758431 [41/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:19 - 177758431 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:16:21 - 177758431 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:16:25 - 177758431 - Result: Successfully redeemed
+2026-12-10 12:16:27 - Processing K1266-177889207 [42/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:27 - 177889207 - Result: Successfully redeemed
+2026-12-10 12:16:28 - Processing K1266-177889304 [43/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:28 - 177889304 - Result: Successfully redeemed
+2026-12-10 12:16:30 - Processing K1266-178003863 [44/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:30 - 178003863 - Result: Successfully redeemed
+2026-12-10 12:16:31 - Processing K1266-178167737 [45/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:31 - 178167737 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:16:33 - 178167737 - Result: Successfully redeemed
+2026-12-10 12:16:34 - Processing K1266-178282383 [46/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:34 - 178282383 - Result: Successfully redeemed
+2026-12-10 12:16:35 - Processing K1266-178298638 [47/349] for code: OFFICIAL12STORE10
+2026-12-10 12:16:36 - 178298638 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:16:38 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:16:42 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:16:50 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:17:02 - 178298638 - Result: Redemption request failed
+2026-12-10 12:17:03 - Processing K1266-178298685 [48/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:03 - 178298685 - Result: Successfully redeemed
+2026-12-10 12:17:04 - Processing K1266-178828379 [49/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:04 - 178828379 - Result: Successfully redeemed
+2026-12-10 12:17:05 - Processing K1266-178872530 [50/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:05 - 178872530 - Result: Successfully redeemed
+2026-12-10 12:17:07 - Processing K1266-179107716 [51/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:07 - 179107716 - Result: Successfully redeemed
+2026-12-10 12:17:08 - Processing K1266-179216885 [52/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:08 - 179216885 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:17:10 - 179216885 - Result: Successfully redeemed
+2026-12-10 12:17:11 - Processing K1266-179515454 [53/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:11 - 179515454 - Result: Successfully redeemed
+2026-12-10 12:17:12 - Processing K1266-179675357 [54/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:13 - 179675357 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:17:15 - 179675357 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:17:19 - 179675357 - Max attempts reached after TIMEOUT RETRY.
+2026-12-10 12:17:19 - 179675357 - Result: Server requested retry
+2026-12-10 12:17:20 - Processing K1266-179691958 [55/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:20 - 179691958 - Result: Successfully redeemed
+2026-12-10 12:17:22 - Processing K1266-179937381 [56/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:22 - 179937381 - Result: Successfully redeemed
+2026-12-10 12:17:23 - Processing K1266-180084701 [57/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:23 - 180084701 - Result: Already redeemed
+2026-12-10 12:17:24 - Processing K1266-180347034 [58/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:25 - 180347034 - Result: Successfully redeemed
+2026-12-10 12:17:26 - Processing K1266-180368647 [59/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:26 - 180368647 - Result: Successfully redeemed
+2026-12-10 12:17:27 - Processing K1266-180369159 [60/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:27 - 180369159 - Result: Successfully redeemed
+2026-12-10 12:17:29 - Processing K1266-180385375 [61/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:29 - 180385375 - Result: Successfully redeemed
+2026-12-10 12:17:30 - Processing K1266-180385792 [62/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:30 - 180385792 - Result: Successfully redeemed
+2026-12-10 12:17:31 - Processing K1266-180418498 [63/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:31 - 180418498 - Result: Successfully redeemed
+2026-12-10 12:17:32 - Processing K1266-180434357 [64/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:32 - 180434357 - Result: Successfully redeemed
+2026-12-10 12:17:34 - Processing K1266-180451010 [65/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:34 - 180451010 - Result: Successfully redeemed
+2026-12-10 12:17:35 - Processing K1266-180483302 [66/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:35 - 180483302 - Result: Successfully redeemed
+2026-12-10 12:17:36 - Processing K1266-180516559 [67/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:37 - 180516559 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:17:39 - 180516559 - Result: Successfully redeemed
+2026-12-10 12:17:40 - Processing K1266-180565782 [68/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:40 - 180565782 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:17:42 - 180565782 - Result: Successfully redeemed
+2026-12-10 12:17:43 - Processing K1266-180581975 [69/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:43 - 180581975 - Result: Already redeemed
+2026-12-10 12:17:45 - Processing K1266-180582116 [70/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:45 - 180582116 - Result: Successfully redeemed
+2026-12-10 12:17:46 - Processing K1266-180588134 [71/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:46 - 180588134 - Result: Successfully redeemed
+2026-12-10 12:17:47 - Processing K1266-180598416 [72/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:47 - 180598416 - Result: Successfully redeemed
+2026-12-10 12:17:48 - Processing K1266-180614319 [73/349] for code: OFFICIAL12STORE10
+2026-12-10 12:17:48 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:17:52 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:18:00 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:18:12 - 180614319 - Result: Redemption request failed
+2026-12-10 12:18:14 - Processing K1266-180636958 [74/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:14 - 180636958 - Result: Successfully redeemed
+2026-12-10 12:18:15 - Processing K1266-180647291 [75/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:15 - 180647291 - Result: Successfully redeemed
+2026-12-10 12:18:16 - Processing K1266-180647824 [76/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:16 - 180647824 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:18 - 180647824 - Result: Successfully redeemed
+2026-12-10 12:18:20 - Processing K1266-180669914 [77/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:20 - 180669914 - Result: Successfully redeemed
+2026-12-10 12:18:21 - Processing K1266-180696652 [78/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:21 - 180696652 - Result: Successfully redeemed
+2026-12-10 12:18:23 - Processing K1266-180729920 [79/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:23 - 180729920 - Result: Successfully redeemed
+2026-12-10 12:18:24 - Processing K1266-180778760 [80/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:24 - 180778760 - Result: Successfully redeemed
+2026-12-10 12:18:25 - Processing K1266-180779049 [81/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:26 - 180779049 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:28 - 180779049 - Result: Successfully redeemed
+2026-12-10 12:18:29 - Processing K1266-180827986 [82/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:29 - 180827986 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:31 - 180827986 - Result: Successfully redeemed
+2026-12-10 12:18:32 - Processing K1266-180893684 [83/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:32 - 180893684 - Result: Successfully redeemed
+2026-12-10 12:18:33 - Processing K1266-180893765 [84/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:34 - 180893765 - Result: Successfully redeemed
+2026-12-10 12:18:35 - Processing K1266-180909451 [85/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:35 - 180909451 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:37 - 180909451 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:41 - 180909451 - Result: Successfully redeemed
+2026-12-10 12:18:42 - Processing K1266-180959009 [86/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:42 - 180959009 - Result: Successfully redeemed
+2026-12-10 12:18:43 - Processing K1266-180975047 [87/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:43 - 180975047 - Result: Successfully redeemed
+2026-12-10 12:18:45 - Processing K1266-180975180 [88/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:45 - 180975180 - Result: Successfully redeemed
+2026-12-10 12:18:46 - Processing K1266-181008488 [89/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:46 - 181008488 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:48 - 181008488 - Result: Successfully redeemed
+2026-12-10 12:18:49 - Processing K1266-181024577 [90/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:49 - 181024577 - Result: Successfully redeemed
+2026-12-10 12:18:50 - Processing K1266-181090100 [91/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:50 - 181090100 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:52 - 181090100 - Result: Successfully redeemed
+2026-12-10 12:18:54 - Processing K1266-181106609 [92/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:54 - 181106609 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:18:56 - 181106609 - Result: Successfully redeemed
+2026-12-10 12:18:57 - Processing K1266-181122260 [93/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:57 - 181122260 - Result: Successfully redeemed
+2026-12-10 12:18:59 - Processing K1266-181128922 [94/349] for code: OFFICIAL12STORE10
+2026-12-10 12:18:59 - 181128922 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:01 - 181128922 - Result: Successfully redeemed
+2026-12-10 12:19:02 - Processing K1266-181139114 [95/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:02 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:19:06 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:19:14 - 181139114 - Result: Successfully redeemed
+2026-12-10 12:19:15 - Processing K1266-181171461 [96/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:15 - 181171461 - Result: Successfully redeemed
+2026-12-10 12:19:16 - Processing K1266-181335322 [97/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:16 - 181335322 - Result: Already redeemed
+2026-12-10 12:19:18 - Processing K1266-181340930 [98/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:18 - 181340930 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:20 - 181340930 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:24 - 181340930 - Result: Successfully redeemed
+2026-12-10 12:19:25 - Processing K1266-181351852 [99/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:25 - 181351852 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:27 - 181351852 - Result: Successfully redeemed
+2026-12-10 12:19:28 - Processing K1266-181374419 [100/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:29 - 181374419 - Result: Successfully redeemed
+2026-12-10 12:19:30 - Processing K1266-181384836 [101/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:30 - 181384836 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:32 - 181384836 - Result: Successfully redeemed
+2026-12-10 12:19:34 - Processing K1266-181385198 [102/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:34 - 181385198 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:36 - 181385198 - Result: Successfully redeemed
+2026-12-10 12:19:37 - Processing K1266-181401589 [103/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:37 - 181401589 - Result: Successfully redeemed
+2026-12-10 12:19:39 - Processing K1266-181407057 [104/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:39 - 181407057 - Result: Successfully redeemed
+2026-12-10 12:19:40 - Processing K1266-181433954 [105/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:40 - 181433954 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:42 - 181433954 - Result: Successfully redeemed
+2026-12-10 12:19:43 - Processing K1266-181466879 [106/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:43 - 181466879 - Result: Successfully redeemed
+2026-12-10 12:19:44 - Processing K1266-181482560 [107/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:44 - 181482560 - Result: Successfully redeemed
+2026-12-10 12:19:46 - Processing K1266-181515253 [108/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:46 - 181515253 - Result: Successfully redeemed
+2026-12-10 12:19:47 - Processing K1266-181516335 [109/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:47 - 181516335 - Result: Successfully redeemed
+2026-12-10 12:19:48 - Processing K1266-181521367 [110/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:48 - 181521367 - Result: Successfully redeemed
+2026-12-10 12:19:50 - Processing K1266-181531678 [111/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:50 - 181531678 - Result: Successfully redeemed
+2026-12-10 12:19:51 - Processing K1266-181548141 [112/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:51 - 181548141 - Result: Successfully redeemed
+2026-12-10 12:19:52 - Processing K1266-181614011 [113/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:52 - 181614011 - Result: Already redeemed
+2026-12-10 12:19:53 - Processing K1266-181663028 [114/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:53 - 181663028 - Result: Successfully redeemed
+2026-12-10 12:19:55 - Processing K1266-181712653 [115/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:55 - 181712653 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:19:57 - 181712653 - Result: Successfully redeemed
+2026-12-10 12:19:58 - Processing K1266-181728933 [116/349] for code: OFFICIAL12STORE10
+2026-12-10 12:19:58 - 181728933 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:20:00 - 181728933 - Result: Successfully redeemed
+2026-12-10 12:20:02 - Processing K1266-181734398 [117/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:02 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:20:06 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:20:14 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:20:26 - 181734398 - Result: Redemption request failed
+2026-12-10 12:20:27 - Processing K1266-181761437 [118/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:27 - 181761437 - Result: Successfully redeemed
+2026-12-10 12:20:28 - Processing K1266-181794115 [119/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:28 - 181794115 - Result: Successfully redeemed
+2026-12-10 12:20:30 - Processing K1266-181816445 [120/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:30 - 181816445 - Result: Successfully redeemed
+2026-12-10 12:20:31 - Processing K1266-181859892 [121/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:31 - 181859892 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:20:33 - 181859892 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:20:37 - 181859892 - Max attempts reached after TIMEOUT RETRY.
+2026-12-10 12:20:37 - 181859892 - Result: Server requested retry
+2026-12-10 12:20:39 - Processing K1266-181859948 [122/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:39 - 181859948 - Result: Successfully redeemed
+2026-12-10 12:20:40 - Processing K1266-181860336 [123/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:40 - 181860336 - Result: Successfully redeemed
+2026-12-10 12:20:41 - Processing K1266-181882185 [124/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:41 - 181882185 - Result: Successfully redeemed
+2026-12-10 12:20:42 - Processing K1266-181892750 [125/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:43 - 181892750 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:20:45 - 181892750 - Result: Successfully redeemed
+2026-12-10 12:20:46 - Processing K1266-181941995 [126/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:46 - 181941995 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:20:48 - 181941995 - Result: Successfully redeemed
+2026-12-10 12:20:49 - Processing K1266-181958341 [127/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:49 - 181958341 - Result: Successfully redeemed
+2026-12-10 12:20:51 - Processing K1266-181958534 [128/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:51 - 181958534 - Result: Successfully redeemed
+2026-12-10 12:20:52 - Processing K1266-182007379 [129/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:52 - 182007379 - Result: Successfully redeemed
+2026-12-10 12:20:53 - Processing K1266-182013382 [130/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:53 - 182013382 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:20:55 - 182013382 - Result: Successfully redeemed
+2026-12-10 12:20:56 - Processing K1266-182022970 [131/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:57 - 182022970 - Result: Successfully redeemed
+2026-12-10 12:20:58 - Processing K1266-182046115 [132/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:58 - 182046115 - Result: Successfully redeemed
+2026-12-10 12:20:59 - Processing K1266-182072645 [133/349] for code: OFFICIAL12STORE10
+2026-12-10 12:20:59 - 182072645 - Result: Successfully redeemed
+2026-12-10 12:21:01 - Processing K1266-182138227 [134/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:01 - 182138227 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:21:03 - 182138227 - Result: Successfully redeemed
+2026-12-10 12:21:04 - Processing K1266-182144355 [135/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:04 - 182144355 - Result: Successfully redeemed
+2026-12-10 12:21:05 - Processing K1266-182203508 [136/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:05 - 182203508 - Result: Successfully redeemed
+2026-12-10 12:21:07 - Processing K1266-182203900 [137/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:07 - 182203900 - Result: Successfully redeemed
+2026-12-10 12:21:08 - Processing K1266-182203950 [138/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:08 - 182203950 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:21:10 - 182203950 - Result: Successfully redeemed
+2026-12-10 12:21:11 - Processing K1266-182220426 [139/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:11 - 182220426 - Result: Successfully redeemed
+2026-12-10 12:21:12 - Processing K1266-182220585 [140/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:13 - 182220585 - Result: Successfully redeemed
+2026-12-10 12:21:14 - Processing K1266-182269737 [141/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:14 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:21:18 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:21:26 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:21:38 - 182269737 - Result: Redemption request failed
+2026-12-10 12:21:39 - Processing K1266-182286440 [142/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:39 - 182286440 - Result: Successfully redeemed
+2026-12-10 12:21:40 - Processing K1266-182302366 [143/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:40 - 182302366 - Result: Successfully redeemed
+2026-12-10 12:21:41 - Processing K1266-182318888 [144/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:41 - 182318888 - Result: Successfully redeemed
+2026-12-10 12:21:43 - Processing K1266-182318938 [145/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:43 - 182318938 - Result: Successfully redeemed
+2026-12-10 12:21:44 - Processing K1266-182318966 [146/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:44 - 182318966 - Result: Successfully redeemed
+2026-12-10 12:21:46 - Processing K1266-182318992 [147/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:46 - 182318992 - Result: Successfully redeemed
+2026-12-10 12:21:47 - Processing K1266-182334781 [148/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:47 - 182334781 - Result: Successfully redeemed
+2026-12-10 12:21:49 - Processing K1266-182335566 [149/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:49 - 182335566 - Result: Successfully redeemed
+2026-12-10 12:21:50 - Processing K1266-182351447 [150/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:50 - 182351447 - Result: Successfully redeemed
+2026-12-10 12:21:51 - Processing K1266-182390223 [151/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:51 - 182390223 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:21:53 - 182390223 - Result: Successfully redeemed
+2026-12-10 12:21:55 - Processing K1266-182400586 [152/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:55 - 182400586 - Result: Successfully redeemed
+2026-12-10 12:21:56 - Processing K1266-182449206 [153/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:56 - 182449206 - Result: Successfully redeemed
+2026-12-10 12:21:57 - Processing K1266-182450074 [154/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:57 - 182450074 - Result: Successfully redeemed
+2026-12-10 12:21:59 - Processing K1266-182472038 [155/349] for code: OFFICIAL12STORE10
+2026-12-10 12:21:59 - 182472038 - Result: Successfully redeemed
+2026-12-10 12:22:00 - Processing K1266-182488759 [156/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:00 - 182488759 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:22:02 - 182488759 - Result: Successfully redeemed
+2026-12-10 12:22:04 - Processing K1266-182531700 [157/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:04 - 182531700 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:22:06 - 182531700 - Result: Successfully redeemed
+2026-12-10 12:22:07 - Processing K1266-182646613 [158/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:07 - 182646613 - Result: Successfully redeemed
+2026-12-10 12:22:08 - Processing K1266-182668737 [159/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:08 - 182668737 - Result: Successfully redeemed
+2026-12-10 12:22:09 - Processing K1266-182679587 [160/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:09 - 182679587 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:22:12 - 182679587 - Result: Successfully redeemed
+2026-12-10 12:22:13 - Processing K1266-182717899 [161/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:13 - 182717899 - Result: Successfully redeemed
+2026-12-10 12:22:14 - Processing K1266-182767010 [162/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:14 - 182767010 - Result: Successfully redeemed
+2026-12-10 12:22:15 - Processing K1266-182810221 [163/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:15 - 182810221 - Result: Successfully redeemed
+2026-12-10 12:22:16 - Processing K1266-182842833 [164/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:16 - 182842833 - Result: Successfully redeemed
+2026-12-10 12:22:18 - Processing K1266-182848942 [165/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:18 - 182848942 - Result: Successfully redeemed
+2026-12-10 12:22:19 - Processing K1266-182849233 [166/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:19 - 182849233 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:22:21 - 182849233 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:22:25 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:22:29 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:22:37 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:22:49 - 182849233 - Result: Redemption request failed
+2026-12-10 12:22:50 - Processing K1266-182858998 [167/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:50 - 182858998 - Result: Successfully redeemed
+2026-12-10 12:22:51 - Processing K1266-182859667 [168/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:51 - 182859667 - Result: Successfully redeemed
+2026-12-10 12:22:53 - Processing K1266-182892217 [169/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:53 - 182892217 - Result: Successfully redeemed
+2026-12-10 12:22:54 - Processing K1266-182898057 [170/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:54 - 182898057 - Result: Successfully redeemed
+2026-12-10 12:22:55 - Processing K1266-182908483 [171/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:56 - 182908483 - Result: Successfully redeemed
+2026-12-10 12:22:57 - Processing K1266-182941162 [172/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:57 - 182941162 - Result: Successfully redeemed
+2026-12-10 12:22:58 - Processing K1266-182941502 [173/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:58 - 182941502 - Result: Successfully redeemed
+2026-12-10 12:22:59 - Processing K1266-182957878 [174/349] for code: OFFICIAL12STORE10
+2026-12-10 12:22:59 - 182957878 - Result: Successfully redeemed
+2026-12-10 12:23:01 - Processing K1266-182990423 [175/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:01 - 182990423 - Result: Successfully redeemed
+2026-12-10 12:23:02 - Processing K1266-183028805 [176/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:02 - 183028805 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:23:04 - 183028805 - Result: Successfully redeemed
+2026-12-10 12:23:05 - Processing K1266-183029342 [177/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:06 - 183029342 - Result: Successfully redeemed
+2026-12-10 12:23:07 - Processing K1266-183039758 [178/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:07 - 183039758 - Result: Successfully redeemed
+2026-12-10 12:23:08 - Processing K1266-183072824 [179/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:08 - 183072824 - Result: Successfully redeemed
+2026-12-10 12:23:09 - Processing K1266-183089209 [180/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:09 - 183089209 - Result: Successfully redeemed
+2026-12-10 12:23:11 - Processing K1266-183104870 [181/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:11 - 183104870 - Result: Successfully redeemed
+2026-12-10 12:23:12 - Processing K1266-183121113 [182/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:12 - 183121113 - Result: Successfully redeemed
+2026-12-10 12:23:14 - Processing K1266-183121451 [183/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:14 - 183121451 - Result: Already redeemed
+2026-12-10 12:23:15 - Processing K1266-183137287 [184/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:15 - 183137287 - Result: Already redeemed
+2026-12-10 12:23:16 - Processing K1266-183154303 [185/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:16 - 183154303 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:23:18 - 183154303 - Result: Successfully redeemed
+2026-12-10 12:23:20 - Processing K1266-183154798 [186/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:20 - 183154798 - Result: Successfully redeemed
+2026-12-10 12:23:21 - Processing K1266-183170657 [187/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:21 - 183170657 - Result: Successfully redeemed
+2026-12-10 12:23:22 - Processing K1266-183219343 [188/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:23 - 183219343 - Result: Successfully redeemed
+2026-12-10 12:23:24 - Processing K1266-183285360 [189/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:24 - 183285360 - Result: Successfully redeemed
+2026-12-10 12:23:25 - Processing K1266-183317601 [190/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:25 - 183317601 - Result: Successfully redeemed
+2026-12-10 12:23:27 - Processing K1266-183350823 [191/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:27 - 183350823 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:23:29 - 183350823 - Result: Successfully redeemed
+2026-12-10 12:23:30 - Processing K1266-183366693 [192/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:30 - 183366693 - Result: Successfully redeemed
+2026-12-10 12:23:32 - Processing K1266-183367342 [193/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:32 - 183367342 - Result: Successfully redeemed
+2026-12-10 12:23:33 - Processing K1266-183383666 [194/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:33 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:23:37 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:23:45 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:23:57 - 183383666 - Result: Redemption request failed
+2026-12-10 12:23:58 - Processing K1266-183384158 [195/349] for code: OFFICIAL12STORE10
+2026-12-10 12:23:58 - 183384158 - Result: Successfully redeemed
+2026-12-10 12:24:00 - Processing K1266-183455373 [196/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:00 - 183455373 - Result: Successfully redeemed
+2026-12-10 12:24:01 - Processing K1266-183498033 [197/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:01 - 183498033 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:24:03 - 183498033 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:24:07 - 183498033 - Max attempts reached after TIMEOUT RETRY.
+2026-12-10 12:24:07 - 183498033 - Result: Server requested retry
+2026-12-10 12:24:09 - Processing K1266-183531242 [198/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:09 - 183531242 - Result: Successfully redeemed
+2026-12-10 12:24:10 - Processing K1266-183563334 [199/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:10 - 183563334 - Result: Successfully redeemed
+2026-12-10 12:24:11 - Processing K1266-183579641 [200/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:11 - 183579641 - Result: Successfully redeemed
+2026-12-10 12:24:12 - Processing K1266-183602956 [201/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:12 - 183602956 - Result: Successfully redeemed
+2026-12-10 12:24:14 - Processing K1266-183635567 [202/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:14 - 183635567 - Result: Successfully redeemed
+2026-12-10 12:24:15 - Processing K1266-183662249 [203/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:15 - 183662249 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:24:17 - 183662249 - Result: Successfully redeemed
+2026-12-10 12:24:18 - Processing K1266-183678347 [204/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:19 - 183678347 - Result: Successfully redeemed
+2026-12-10 12:24:20 - Processing K1266-183695044 [205/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:20 - 183695044 - Result: Successfully redeemed
+2026-12-10 12:24:21 - Processing K1266-183744074 [206/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:21 - 183744074 - Result: Successfully redeemed
+2026-12-10 12:24:22 - Processing K1266-183760133 [207/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:22 - 183760133 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:24:25 - 183760133 - Result: Successfully redeemed
+2026-12-10 12:24:26 - Processing K1266-183776526 [208/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:26 - 183776526 - Result: Successfully redeemed
+2026-12-10 12:24:27 - Processing K1266-183799231 [209/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:27 - 183799231 - Result: Successfully redeemed
+2026-12-10 12:24:28 - Processing K1266-183809202 [210/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:28 - 183809202 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:24:30 - 183809202 - Result: Successfully redeemed
+2026-12-10 12:24:31 - Processing K1266-183826046 [211/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:32 - 183826046 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:24:34 - 183826046 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:24:38 - 183826046 - Result: Successfully redeemed
+2026-12-10 12:24:39 - Processing K1266-183826363 [212/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:39 - 183826363 - Result: Successfully redeemed
+2026-12-10 12:24:40 - Processing K1266-183842707 [213/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:40 - 183842707 - Result: Successfully redeemed
+2026-12-10 12:24:41 - Processing K1266-183864332 [214/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:41 - 183864332 - Result: Successfully redeemed
+2026-12-10 12:24:42 - Processing K1266-183897678 [215/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:43 - 183897678 - Result: Successfully redeemed
+2026-12-10 12:24:44 - Processing K1266-183907791 [216/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:44 - 183907791 - Result: Successfully redeemed
+2026-12-10 12:24:45 - Processing K1266-183907855 [217/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:45 - 183907855 - Result: Successfully redeemed
+2026-12-10 12:24:46 - Processing K1266-183924658 [218/349] for code: OFFICIAL12STORE10
+2026-12-10 12:24:46 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:24:50 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:24:58 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:25:10 - 183924658 - Result: Redemption request failed
+2026-12-10 12:25:12 - Processing K1266-183924660 [219/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:12 - 183924660 - Result: Successfully redeemed
+2026-12-10 12:25:13 - Processing K1266-183940809 [220/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:13 - 183940809 - Result: Successfully redeemed
+2026-12-10 12:25:14 - Processing K1266-183940867 [221/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:14 - 183940867 - Result: Successfully redeemed
+2026-12-10 12:25:15 - Processing K1266-183946385 [222/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:15 - 183946385 - Result: Successfully redeemed
+2026-12-10 12:25:16 - Processing K1266-183946804 [223/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:17 - 183946804 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:25:19 - 183946804 - Result: Successfully redeemed
+2026-12-10 12:25:20 - Processing K1266-183973904 [224/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:20 - 183973904 - Result: Successfully redeemed
+2026-12-10 12:25:21 - Processing K1266-183996371 [225/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:21 - 183996371 - Result: Successfully redeemed
+2026-12-10 12:25:22 - Processing K1266-184005794 [226/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:22 - 184005794 - Result: Successfully redeemed
+2026-12-10 12:25:24 - Processing K1266-184038545 [227/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:24 - 184038545 - Result: Successfully redeemed
+2026-12-10 12:25:25 - Processing K1266-184071743 [228/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:25 - 184071743 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:25:27 - 184071743 - Result: Successfully redeemed
+2026-12-10 12:25:28 - Processing K1266-184088377 [229/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:28 - 184088377 - Result: Successfully redeemed
+2026-12-10 12:25:30 - Processing K1266-184137674 [230/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:30 - 184137674 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:25:32 - 184137674 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:25:36 - 184137674 - Max attempts reached after TIMEOUT RETRY.
+2026-12-10 12:25:36 - 184137674 - Result: Server requested retry
+2026-12-10 12:25:37 - Processing K1266-184153916 [231/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:37 - 184153916 - Result: Successfully redeemed
+2026-12-10 12:25:38 - Processing K1266-184159552 [232/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:38 - 184159552 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:25:41 - 184159552 - Result: Successfully redeemed
+2026-12-10 12:25:42 - Processing K1266-184169916 [233/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:42 - 184169916 - Result: Successfully redeemed
+2026-12-10 12:25:43 - Processing K1266-184170263 [234/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:43 - 184170263 - Result: Successfully redeemed
+2026-12-10 12:25:45 - Processing K1266-184175883 [235/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:45 - 184175883 - Result: Successfully redeemed
+2026-12-10 12:25:46 - Processing K1266-184186546 [236/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:46 - 184186546 - Result: Successfully redeemed
+2026-12-10 12:25:47 - Processing K1266-184202442 [237/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:47 - 184202442 - Result: Successfully redeemed
+2026-12-10 12:25:48 - Processing K1266-184202684 [238/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:48 - 184202684 - Result: Successfully redeemed
+2026-12-10 12:25:50 - Processing K1266-184219240 [239/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:50 - 184219240 - Result: Successfully redeemed
+2026-12-10 12:25:51 - Processing K1266-184235170 [240/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:51 - 184235170 - Result: Successfully redeemed
+2026-12-10 12:25:52 - Processing K1266-184252103 [241/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:52 - 184252103 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:25:54 - 184252103 - Result: Successfully redeemed
+2026-12-10 12:25:55 - Processing K1266-184257548 [242/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:55 - 184257548 - Result: Successfully redeemed
+2026-12-10 12:25:57 - Processing K1266-184268236 [243/349] for code: OFFICIAL12STORE10
+2026-12-10 12:25:57 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:26:01 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:26:09 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:26:21 - 184268236 - Result: Redemption request failed
+2026-12-10 12:26:22 - Processing K1266-184268332 [244/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:22 - 184268332 - Result: Successfully redeemed
+2026-12-10 12:26:23 - Processing K1266-184300583 [245/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:24 - 184300583 - Result: Successfully redeemed
+2026-12-10 12:26:25 - Processing K1266-184301120 [246/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:25 - 184301120 - Result: Successfully redeemed
+2026-12-10 12:26:26 - Processing K1266-184301482 [247/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:26 - 184301482 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:26:28 - 184301482 - Result: Successfully redeemed
+2026-12-10 12:26:29 - Processing K1266-184306709 [248/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:30 - 184306709 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:26:32 - 184306709 - Result: Successfully redeemed
+2026-12-10 12:26:33 - Processing K1266-184323165 [249/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:33 - 184323165 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:26:35 - 184323165 - Result: Successfully redeemed
+2026-12-10 12:26:36 - Processing K1266-184334160 [250/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:36 - 184334160 - Result: Successfully redeemed
+2026-12-10 12:26:38 - Processing K1266-184334326 [251/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:38 - 184334326 - Result: Successfully redeemed
+2026-12-10 12:26:39 - Processing K1266-184355782 [252/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:39 - 184355782 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:26:41 - 184355782 - Result: Successfully redeemed
+2026-12-10 12:26:42 - Processing K1266-184355850 [253/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:42 - 184355850 - Result: Successfully redeemed
+2026-12-10 12:26:44 - Processing K1266-184366301 [254/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:44 - 184366301 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:26:46 - 184366301 - Result: Successfully redeemed
+2026-12-10 12:26:47 - Processing K1266-184366770 [255/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:47 - 184366770 - Result: Successfully redeemed
+2026-12-10 12:26:48 - Processing K1266-184382529 [256/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:49 - 184382529 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:26:51 - 184382529 - Result: Successfully redeemed
+2026-12-10 12:26:52 - Processing K1266-184398957 [257/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:52 - 184398957 - Result: Successfully redeemed
+2026-12-10 12:26:53 - Processing K1266-184448668 [258/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:53 - 184448668 - Result: Successfully redeemed
+2026-12-10 12:26:54 - Processing K1266-184481446 [259/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:54 - 184481446 - Result: Successfully redeemed
+2026-12-10 12:26:55 - Processing K1266-184497430 [260/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:55 - 184497430 - Result: Successfully redeemed
+2026-12-10 12:26:57 - Processing K1266-185033617 [261/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:57 - 185033617 - Result: Successfully redeemed
+2026-12-10 12:26:58 - Processing K1266-185122678 [262/349] for code: OFFICIAL12STORE10
+2026-12-10 12:26:58 - 185122678 - Result: Successfully redeemed
+2026-12-10 12:26:59 - Processing K1266-185164978 [263/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:00 - 185164978 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:27:02 - 185164978 - Result: Successfully redeemed
+2026-12-10 12:27:03 - Processing K1266-185214402 [264/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:03 - 185214402 - Result: Successfully redeemed
+2026-12-10 12:27:04 - Processing K1266-185284726 [265/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:04 - 185284726 - Result: Successfully redeemed
+2026-12-10 12:27:06 - Processing K1266-185410447 [266/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:06 - 185410447 - Result: Successfully redeemed
+2026-12-10 12:27:07 - Processing K1266-185480245 [267/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:07 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:27:11 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:27:19 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:27:31 - 185480245 - Result: Redemption request failed
+2026-12-10 12:27:32 - Processing K1266-185673013 [268/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:32 - 185673013 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:27:34 - 185673013 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:27:38 - 185673013 - Max attempts reached after TIMEOUT RETRY.
+2026-12-10 12:27:38 - 185673013 - Result: Server requested retry
+2026-12-10 12:27:40 - Processing K1266-185918037 [269/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:40 - 185918037 - Result: Successfully redeemed
+2026-12-10 12:27:41 - Processing K1266-186458869 [270/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:41 - 186458869 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:27:43 - 186458869 - Result: Successfully redeemed
+2026-12-10 12:27:44 - Processing K1266-186459593 [271/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:44 - 186459593 - Result: Successfully redeemed
+2026-12-10 12:27:45 - Processing K1266-186524489 [272/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:45 - 186524489 - Result: Successfully redeemed
+2026-12-10 12:27:47 - Processing K1266-186672006 [273/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:47 - 186672006 - Result: Successfully redeemed
+2026-12-10 12:27:48 - Processing K1266-186966675 [274/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:48 - 186966675 - Result: Successfully redeemed
+2026-12-10 12:27:49 - Processing K1266-186967524 [275/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:49 - 186967524 - Result: Successfully redeemed
+2026-12-10 12:27:51 - Processing K1266-187028067 [276/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:51 - 187028067 - Result: Successfully redeemed
+2026-12-10 12:27:52 - Processing K1266-187102768 [277/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:52 - 187102768 - Result: Successfully redeemed
+2026-12-10 12:27:53 - Processing K1266-187115851 [278/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:53 - 187115851 - Result: Successfully redeemed
+2026-12-10 12:27:54 - Processing K1266-187213112 [279/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:54 - 187213112 - Result: Successfully redeemed
+2026-12-10 12:27:56 - Processing K1266-187409290 [280/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:56 - 187409290 - Result: Already redeemed
+2026-12-10 12:27:57 - Processing K1266-187557134 [281/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:57 - 187557134 - Result: Successfully redeemed
+2026-12-10 12:27:59 - Processing K1266-187589555 [282/349] for code: OFFICIAL12STORE10
+2026-12-10 12:27:59 - 187589555 - Result: Successfully redeemed
+2026-12-10 12:28:00 - Processing K1266-187753702 [283/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:00 - 187753702 - Result: Already redeemed
+2026-12-10 12:28:02 - Processing K1266-187950439 [284/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:02 - 187950439 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:28:04 - 187950439 - Result: Successfully redeemed
+2026-12-10 12:28:05 - Processing K1266-188087741 [285/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:05 - 188087741 - Result: Successfully redeemed
+2026-12-10 12:28:06 - Processing K1266-188147152 [286/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:06 - 188147152 - Result: Successfully redeemed
+2026-12-10 12:28:07 - Processing K1266-188343144 [287/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:08 - 188343144 - Result: Successfully redeemed
+2026-12-10 12:28:09 - Processing K1266-188409270 [288/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:09 - 188409270 - Result: Successfully redeemed
+2026-12-10 12:28:10 - Processing K1266-188458046 [289/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:10 - 188458046 - Result: Successfully redeemed
+2026-12-10 12:28:12 - Processing K1266-188470196 [290/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:12 - 188470196 - Result: Successfully redeemed
+2026-12-10 12:28:13 - Processing K1266-188862376 [291/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:13 - 188862376 - Result: Successfully redeemed
+2026-12-10 12:28:14 - Processing K1266-189063297 [292/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:14 - 189063297 - Result: Successfully redeemed
+2026-12-10 12:28:16 - Processing K1266-189666103 [293/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:16 - 189666103 - Result: Already redeemed
+2026-12-10 12:28:17 - Processing K1266-190234418 [294/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:17 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:28:21 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:28:29 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:28:41 - 190234418 - Result: Redemption request failed
+2026-12-10 12:28:42 - Processing K1266-190553232 [295/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:42 - 190553232 - Result: Successfully redeemed
+2026-12-10 12:28:43 - Processing K1266-190573918 [296/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:43 - 190573918 - Result: Successfully redeemed
+2026-12-10 12:28:45 - Processing K1266-192400838 [297/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:45 - 192400838 - Result: Successfully redeemed
+2026-12-10 12:28:46 - Processing K1266-193616382 [298/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:46 - 193616382 - Result: Successfully redeemed
+2026-12-10 12:28:48 - Processing K1266-194020665 [299/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:48 - 194020665 - Result: Successfully redeemed
+2026-12-10 12:28:49 - Processing K1266-194962807 [300/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:49 - 194962807 - Result: Successfully redeemed
+2026-12-10 12:28:50 - Processing K1266-195609436 [301/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:51 - 195609436 - Result: Successfully redeemed
+2026-12-10 12:28:52 - Processing K1266-196209781 [302/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:52 - 196209781 - Result: Already redeemed
+2026-12-10 12:28:53 - Processing K1266-197077736 [303/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:53 - 197077736 - Result: Successfully redeemed
+2026-12-10 12:28:55 - Processing K1266-197748881 [304/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:55 - 197748881 - Result: Successfully redeemed
+2026-12-10 12:28:56 - Processing K1266-199766078 [305/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:56 - 199766078 - Result: Successfully redeemed
+2026-12-10 12:28:57 - Processing K1266-202789741 [306/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:57 - 202789741 - Result: Successfully redeemed
+2026-12-10 12:28:59 - Processing K1266-208469366 [307/349] for code: OFFICIAL12STORE10
+2026-12-10 12:28:59 - 208469366 - Result: Successfully redeemed
+2026-12-10 12:29:00 - Processing K1266-209741428 [308/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:00 - 209741428 - Result: Successfully redeemed
+2026-12-10 12:29:01 - Processing K1266-211074389 [309/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:01 - 211074389 - Result: Successfully redeemed
+2026-12-10 12:29:03 - Processing K1266-215719460 [310/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:03 - 215719460 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:29:05 - 215719460 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:29:09 - 215719460 - Result: Successfully redeemed
+2026-12-10 12:29:10 - Processing K1266-216820126 [311/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:10 - 216820126 - Result: Successfully redeemed
+2026-12-10 12:29:11 - Processing K1266-219382121 [312/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:11 - 219382121 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:29:14 - 219382121 - Result: Successfully redeemed
+2026-12-10 12:29:15 - Processing K1266-221299698 [313/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:15 - 221299698 - Result: Successfully redeemed
+2026-12-10 12:29:16 - Processing K1266-221309318 [314/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:16 - 221309318 - Result: Successfully redeemed
+2026-12-10 12:29:17 - Processing K1266-221445787 [315/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:17 - 221445787 - Result: Successfully redeemed
+2026-12-10 12:29:19 - Processing K1266-221883902 [316/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:19 - 221883902 - Result: Successfully redeemed
+2026-12-10 12:29:20 - Processing K1266-222531402 [317/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:20 - 222531402 - Result: Successfully redeemed
+2026-12-10 12:29:22 - Processing K1266-226209236 [318/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:22 - 226209236 - Result: Successfully redeemed
+2026-12-10 12:29:23 - Processing K1266-226703897 [319/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:23 - 226703897 - Result: Successfully redeemed
+2026-12-10 12:29:24 - Processing K1266-227970815 [320/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:24 - 227970815 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:29:26 - 227970815 - Result: Successfully redeemed
+2026-12-10 12:29:28 - Processing K1266-230653160 [321/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:28 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:29:32 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:29:40 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:29:52 - 230653160 - Result: Redemption request failed
+2026-12-10 12:29:53 - Processing K1266-232510086 [322/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:53 - 232510086 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:29:55 - 232510086 - Result: Successfully redeemed
+2026-12-10 12:29:57 - Processing K1266-240864609 [323/349] for code: OFFICIAL12STORE10
+2026-12-10 12:29:57 - 240864609 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:29:59 - 240864609 - Result: Successfully redeemed
+2026-12-10 12:30:00 - Processing K1266-247760465 [324/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:00 - 247760465 - Result: Successfully redeemed
+2026-12-10 12:30:01 - Processing K1266-257078077 [325/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:02 - 257078077 - Result: Successfully redeemed
+2026-12-10 12:30:03 - Processing K1266-264813011 [326/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:03 - 264813011 - Result: Successfully redeemed
+2026-12-10 12:30:04 - Processing K1266-264853160 [327/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:05 - 264853160 - Result: Successfully redeemed
+2026-12-10 12:30:06 - Processing K1266-270896390 [328/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:06 - 270896390 - Result: Successfully redeemed
+2026-12-10 12:30:07 - Processing K1266-278604391 [329/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:07 - 278604391 - Result: Successfully redeemed
+2026-12-10 12:30:09 - Processing K1266-279842790 [330/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:09 - 279842790 - Result: Successfully redeemed
+2026-12-10 12:30:10 - Processing K1266-300404990 [331/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:10 - 300404990 - Result: Successfully redeemed
+2026-12-10 12:30:11 - Processing K1266-302154974 [332/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:11 - 302154974 - Result: Successfully redeemed
+2026-12-10 12:30:13 - Processing K1266-305821193 [333/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:13 - 305821193 - Result: Successfully redeemed
+2026-12-10 12:30:14 - Processing K1266-306565391 [334/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:14 - 306565391 - Result: Successfully redeemed
+2026-12-10 12:30:15 - Processing K1266-331800134 [335/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:15 - 331800134 - Result: Successfully redeemed
+2026-12-10 12:30:17 - Processing K1266-377584801 [336/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:17 - 377584801 - Result: Successfully redeemed
+2026-12-10 12:30:18 - Processing K1266-378518775 [337/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:18 - 378518775 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:30:20 - 378518775 - Result: Successfully redeemed
+2026-12-10 12:30:22 - Processing K1266-381967745 [338/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:22 - 381967745 - Result: Successfully redeemed
+2026-12-10 12:30:23 - Processing K1266-402165713 [339/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:23 - 402165713 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:30:25 - 402165713 - Result: Successfully redeemed
+2026-12-10 12:30:26 - Processing K1266-413620551 [340/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:26 - 413620551 - Result: Successfully redeemed
+2026-12-10 12:30:27 - Processing K1266-419418577 [341/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:27 - 419418577 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:30:29 - 419418577 - Result: Successfully redeemed
+2026-12-10 12:30:31 - Processing K1266-423438308 [342/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:31 - 423438308 - Result: Successfully redeemed
+2026-12-10 12:30:32 - Processing K1266-428192624 [343/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:32 - 428192624 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:30:34 - 428192624 - Result: Successfully redeemed
+2026-12-10 12:30:35 - Processing K1266-428783906 [344/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:35 - 428783906 - Result: Successfully redeemed
+2026-12-10 12:30:37 - Processing K1266-429292382 [345/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:37 - 429292382 - Result: Successfully redeemed
+2026-12-10 12:30:38 - Processing K1266-430872448 [346/349] for code: OFFICIAL12STORE10
+2026-12-10 12:30:38 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:30:42 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:30:50 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-10 12:31:02 - 430872448 - Result: Redemption request failed
+2026-12-10 12:31:03 - Processing K1266-436199125 [347/349] for code: OFFICIAL12STORE10
+2026-12-10 12:31:03 - 436199125 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-10 12:31:05 - 436199125 - Result: Successfully redeemed
+2026-12-10 12:31:07 - Processing K1266-440301202 [348/349] for code: OFFICIAL12STORE10
+2026-12-10 12:31:07 - 440301202 - Result: Already redeemed
+2026-12-10 12:31:08 - Processing K1266-448271166 [349/349] for code: OFFICIAL12STORE10
+2026-12-10 12:31:08 - 448271166 - Result: Successfully redeemed
+2026-12-10 12:31:09 - --- Cycle finished. Total processed: 349/349 ---
+2026-12-10 12:31:09 - 
+========================= Redemption Summary =========================
+2026-12-10 12:31:09 - Code Redeemed: OFFICIAL12STORE10
+2026-12-10 12:31:09 - Total Unique Player IDs Found: 349
+2026-12-10 12:31:09 - Total Player IDs Processed: 349
+2026-12-10 12:31:09 - Successfully redeemed: 319
+2026-12-10 12:31:09 - Already redeemed: 11
+2026-12-10 12:31:09 - Wrong kingdom: 0
+2026-12-10 12:31:09 - Other Errors/Failures: 19
+2026-12-10 12:31:09 - Rate Limit Events: 0
+2026-12-10 12:31:09 - Total execution time: 00:16:30
+2026-12-10 12:31:09 - ======================================================================
