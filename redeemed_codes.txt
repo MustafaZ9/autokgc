@@ -63988,3 +63988,1544 @@
 2026-12-19 08:54:11 - Rate Limit Events: 0
 2026-12-19 08:54:11 - Total execution time: 00:12:29
 2026-12-19 08:54:11 - ======================================================================
+2026-12-19 09:45:02 - Starting auto gift code redeemer...
+2026-12-19 09:45:02 - Checking multiple sources for new gift codes...
+2026-12-19 09:45:02 -   [kingshot.net] Fetching https://kingshot.net/gift-codes...
+2026-12-19 09:45:02 -   [kingshot.net] Found 7 codes using selector: code.font-num.font-bold.text-cyan
+2026-12-19 09:45:02 -   [kingshot.net] contributed 7 codes
+2026-12-19 09:45:02 -   [kingshotmastery.com] Fetching https://kingshotmastery.com/gift-codes...
+2026-12-19 09:45:02 -   [kingshotmastery.com] Found 6 codes from JSON-LD structured data
+2026-12-19 09:45:02 -   [kingshotmastery.com] contributed 6 codes
+2026-12-19 09:45:02 - Fetched 7 total codes from all sources.
+2026-12-19 09:45:02 - Found 3 new codes.
+2026-12-19 09:45:02 - 
+🎉 NEW GIFT CODES FOUND: UPDATE1219, VIP1219, n4xkXb7wd
+2026-12-19 09:45:02 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2026-12-19 09:45:02 - Total unique player IDs to process: 349
+2026-12-19 09:45:02 - 
+=== Starting redemption for gift code: UPDATE1219 ===
+2026-12-19 09:45:02 - Total unique player IDs to process: 349
+2026-12-19 09:45:02 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-19 09:45:02 - Processing K1266-134948830 [1/349] for code: UPDATE1219
+2026-12-19 09:45:03 - 134948830 - Result: Already redeemed
+2026-12-19 09:45:04 - Processing K1266-137881550 [2/349] for code: UPDATE1219
+2026-12-19 09:45:04 - 137881550 - Result: Already redeemed
+2026-12-19 09:45:05 - Processing K1266-138078147 [3/349] for code: UPDATE1219
+2026-12-19 09:45:05 - 138078147 - Result: Already redeemed
+2026-12-19 09:45:06 - Processing K1266-159388060 [4/349] for code: UPDATE1219
+2026-12-19 09:45:06 - 159388060 - Result: Already redeemed
+2026-12-19 09:45:07 - Processing K1266-159437876 [5/349] for code: UPDATE1219
+2026-12-19 09:45:08 - 159437876 - Result: Already redeemed
+2026-12-19 09:45:09 - Processing K1266-160141562 [6/349] for code: UPDATE1219
+2026-12-19 09:45:09 - 160141562 - Result: Already redeemed
+2026-12-19 09:45:10 - Processing K1266-160289155 [7/349] for code: UPDATE1219
+2026-12-19 09:45:11 - 160289155 - Result: Already redeemed
+2026-12-19 09:45:12 - Processing K1266-160387420 [8/349] for code: UPDATE1219
+2026-12-19 09:45:12 - 160387420 - Result: Already redeemed
+2026-12-19 09:45:13 - Processing K1266-160617102 [9/349] for code: UPDATE1219
+2026-12-19 09:45:13 - 160617102 - Result: Already redeemed
+2026-12-19 09:45:15 - Processing K1266-160961411 [10/349] for code: UPDATE1219
+2026-12-19 09:45:15 - 160961411 - Result: Already redeemed
+2026-12-19 09:45:16 - Processing K1266-160977214 [11/349] for code: UPDATE1219
+2026-12-19 09:45:17 - 160977214 - Result: Already redeemed
+2026-12-19 09:45:18 - Processing K1266-161174001 [12/349] for code: UPDATE1219
+2026-12-19 09:45:18 - 161174001 - Result: Already redeemed
+2026-12-19 09:45:19 - Processing K1266-161223459 [13/349] for code: UPDATE1219
+2026-12-19 09:45:19 - 161223459 - Result: Already redeemed
+2026-12-19 09:45:21 - Processing K1266-161321233 [14/349] for code: UPDATE1219
+2026-12-19 09:45:21 - 161321233 - Result: Already redeemed
+2026-12-19 09:45:22 - Processing K1266-161387367 [15/349] for code: UPDATE1219
+2026-12-19 09:45:22 - 161387367 - Result: Already redeemed
+2026-12-19 09:45:24 - Processing K1266-161600251 [16/349] for code: UPDATE1219
+2026-12-19 09:45:24 - 161600251 - Result: Already redeemed
+2026-12-19 09:45:25 - Processing K1266-161616297 [17/349] for code: UPDATE1219
+2026-12-19 09:45:25 - 161616297 - Result: Already redeemed
+2026-12-19 09:45:26 - Processing K1266-162042375 [18/349] for code: UPDATE1219
+2026-12-19 09:45:26 - 162042375 - Result: Already redeemed
+2026-12-19 09:45:28 - Processing K1266-162402979 [19/349] for code: UPDATE1219
+2026-12-19 09:45:28 - 162402979 - Result: Already redeemed
+2026-12-19 09:45:29 - Processing K1266-162501078 [20/349] for code: UPDATE1219
+2026-12-19 09:45:29 - 162501078 - Result: Already redeemed
+2026-12-19 09:45:31 - Processing K1266-162812562 [21/349] for code: UPDATE1219
+2026-12-19 09:45:31 - 162812562 - Result: Already redeemed
+2026-12-19 09:45:32 - Processing K1266-162910751 [22/349] for code: UPDATE1219
+2026-12-19 09:45:32 - 162910751 - Result: Already redeemed
+2026-12-19 09:45:33 - Processing K1266-163042051 [23/349] for code: UPDATE1219
+2026-12-19 09:45:33 - 163042051 - Result: Already redeemed
+2026-12-19 09:45:35 - Processing K1266-163385778 [24/349] for code: UPDATE1219
+2026-12-19 09:45:35 - 163385778 - Result: Already redeemed
+2026-12-19 09:45:36 - Processing K1266-166002850 [25/349] for code: UPDATE1219
+2026-12-19 09:45:36 - 166002850 - Result: Already redeemed
+2026-12-19 09:45:37 - Processing K1266-168075619 [26/349] for code: UPDATE1219
+2026-12-19 09:45:37 - 168075619 - Result: Already redeemed
+2026-12-19 09:45:38 - Processing K1266-171034082 [27/349] for code: UPDATE1219
+2026-12-19 09:45:38 - 171034082 - Result: Already redeemed
+2026-12-19 09:45:40 - Processing K1266-171492491 [28/349] for code: UPDATE1219
+2026-12-19 09:45:40 - 171492491 - Result: Already redeemed
+2026-12-19 09:45:41 - Processing K1266-171738442 [29/349] for code: UPDATE1219
+2026-12-19 09:45:41 - 171738442 - Result: Already redeemed
+2026-12-19 09:45:43 - Processing K1266-176448172 [30/349] for code: UPDATE1219
+2026-12-19 09:45:43 - 176448172 - Result: Successfully redeemed
+2026-12-19 09:45:44 - Processing K1266-176742470 [31/349] for code: UPDATE1219
+2026-12-19 09:45:44 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:45:48 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:45:56 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:46:08 - 176742470 - Result: Redemption request failed
+2026-12-19 09:46:10 - Processing K1266-176939042 [32/349] for code: UPDATE1219
+2026-12-19 09:46:10 - 176939042 - Result: Already redeemed
+2026-12-19 09:46:11 - Processing K1266-176955954 [33/349] for code: UPDATE1219
+2026-12-19 09:46:11 - 176955954 - Result: Already redeemed
+2026-12-19 09:46:12 - Processing K1266-177004482 [34/349] for code: UPDATE1219
+2026-12-19 09:46:13 - 177004482 - Result: Already redeemed
+2026-12-19 09:46:14 - Processing K1266-177430530 [35/349] for code: UPDATE1219
+2026-12-19 09:46:14 - 177430530 - Result: Already redeemed
+2026-12-19 09:46:15 - Processing K1266-177578072 [36/349] for code: UPDATE1219
+2026-12-19 09:46:16 - 177578072 - Result: Already redeemed
+2026-12-19 09:46:17 - Processing K1266-177594975 [37/349] for code: UPDATE1219
+2026-12-19 09:46:17 - 177594975 - Result: Already redeemed
+2026-12-19 09:46:18 - Processing K1266-177643662 [38/349] for code: UPDATE1219
+2026-12-19 09:46:18 - 177643662 - Result: Already redeemed
+2026-12-19 09:46:20 - Processing K1266-177741835 [39/349] for code: UPDATE1219
+2026-12-19 09:46:20 - 177741835 - Result: Already redeemed
+2026-12-19 09:46:21 - Processing K1266-177742515 [40/349] for code: UPDATE1219
+2026-12-19 09:46:21 - 177742515 - Result: Already redeemed
+2026-12-19 09:46:23 - Processing K1266-177758431 [41/349] for code: UPDATE1219
+2026-12-19 09:46:23 - 177758431 - Result: Already redeemed
+2026-12-19 09:46:24 - Processing K1266-177889207 [42/349] for code: UPDATE1219
+2026-12-19 09:46:24 - 177889207 - Result: Already redeemed
+2026-12-19 09:46:26 - Processing K1266-177889304 [43/349] for code: UPDATE1219
+2026-12-19 09:46:26 - 177889304 - Result: Already redeemed
+2026-12-19 09:46:27 - Processing K1266-178003863 [44/349] for code: UPDATE1219
+2026-12-19 09:46:27 - 178003863 - Result: Already redeemed
+2026-12-19 09:46:29 - Processing K1266-178167737 [45/349] for code: UPDATE1219
+2026-12-19 09:46:29 - 178167737 - Result: Already redeemed
+2026-12-19 09:46:30 - Processing K1266-178282383 [46/349] for code: UPDATE1219
+2026-12-19 09:46:30 - 178282383 - Result: Already redeemed
+2026-12-19 09:46:31 - Processing K1266-178298638 [47/349] for code: UPDATE1219
+2026-12-19 09:46:31 - 178298638 - Result: Already redeemed
+2026-12-19 09:46:33 - Processing K1266-178298685 [48/349] for code: UPDATE1219
+2026-12-19 09:46:33 - 178298685 - Result: Already redeemed
+2026-12-19 09:46:34 - Processing K1266-178828379 [49/349] for code: UPDATE1219
+2026-12-19 09:46:34 - 178828379 - Result: Already redeemed
+2026-12-19 09:46:36 - Processing K1266-178872530 [50/349] for code: UPDATE1219
+2026-12-19 09:46:36 - 178872530 - Result: Already redeemed
+2026-12-19 09:46:37 - Processing K1266-179107716 [51/349] for code: UPDATE1219
+2026-12-19 09:46:37 - 179107716 - Result: Already redeemed
+2026-12-19 09:46:39 - Processing K1266-179216885 [52/349] for code: UPDATE1219
+2026-12-19 09:46:39 - 179216885 - Result: Already redeemed
+2026-12-19 09:46:40 - Processing K1266-179515454 [53/349] for code: UPDATE1219
+2026-12-19 09:46:40 - 179515454 - Result: Already redeemed
+2026-12-19 09:46:42 - Processing K1266-179675357 [54/349] for code: UPDATE1219
+2026-12-19 09:46:42 - 179675357 - Result: Already redeemed
+2026-12-19 09:46:43 - Processing K1266-179691958 [55/349] for code: UPDATE1219
+2026-12-19 09:46:43 - 179691958 - Result: Already redeemed
+2026-12-19 09:46:44 - Processing K1266-179937381 [56/349] for code: UPDATE1219
+2026-12-19 09:46:44 - 179937381 - Result: Already redeemed
+2026-12-19 09:46:46 - Processing K1266-180084701 [57/349] for code: UPDATE1219
+2026-12-19 09:46:46 - 180084701 - Result: Already redeemed
+2026-12-19 09:46:47 - Processing K1266-180347034 [58/349] for code: UPDATE1219
+2026-12-19 09:46:47 - 180347034 - Result: Already redeemed
+2026-12-19 09:46:48 - Processing K1266-180368647 [59/349] for code: UPDATE1219
+2026-12-19 09:46:48 - 180368647 - Result: Already redeemed
+2026-12-19 09:46:49 - Processing K1266-180369159 [60/349] for code: UPDATE1219
+2026-12-19 09:46:49 - 180369159 - Result: Already redeemed
+2026-12-19 09:46:50 - Processing K1266-180385375 [61/349] for code: UPDATE1219
+2026-12-19 09:46:51 - 180385375 - Result: Successfully redeemed
+2026-12-19 09:46:52 - Processing K1266-180385792 [62/349] for code: UPDATE1219
+2026-12-19 09:46:52 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:46:56 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:47:04 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:47:16 - 180385792 - Result: Redemption request failed
+2026-12-19 09:47:17 - Processing K1266-180418498 [63/349] for code: UPDATE1219
+2026-12-19 09:47:17 - 180418498 - Result: Already redeemed
+2026-12-19 09:47:19 - Processing K1266-180434357 [64/349] for code: UPDATE1219
+2026-12-19 09:47:19 - 180434357 - Result: Already redeemed
+2026-12-19 09:47:20 - Processing K1266-180451010 [65/349] for code: UPDATE1219
+2026-12-19 09:47:20 - 180451010 - Result: Already redeemed
+2026-12-19 09:47:22 - Processing K1266-180483302 [66/349] for code: UPDATE1219
+2026-12-19 09:47:22 - 180483302 - Result: Already redeemed
+2026-12-19 09:47:23 - Processing K1266-180516559 [67/349] for code: UPDATE1219
+2026-12-19 09:47:23 - 180516559 - Result: Already redeemed
+2026-12-19 09:47:24 - Processing K1266-180565782 [68/349] for code: UPDATE1219
+2026-12-19 09:47:24 - 180565782 - Result: Already redeemed
+2026-12-19 09:47:25 - Processing K1266-180581975 [69/349] for code: UPDATE1219
+2026-12-19 09:47:26 - 180581975 - Result: Already redeemed
+2026-12-19 09:47:27 - Processing K1266-180582116 [70/349] for code: UPDATE1219
+2026-12-19 09:47:27 - 180582116 - Result: Already redeemed
+2026-12-19 09:47:28 - Processing K1266-180588134 [71/349] for code: UPDATE1219
+2026-12-19 09:47:28 - 180588134 - Result: Already redeemed
+2026-12-19 09:47:29 - Processing K1266-180598416 [72/349] for code: UPDATE1219
+2026-12-19 09:47:30 - 180598416 - Result: Already redeemed
+2026-12-19 09:47:31 - Processing K1266-180614319 [73/349] for code: UPDATE1219
+2026-12-19 09:47:31 - 180614319 - Result: Already redeemed
+2026-12-19 09:47:32 - Processing K1266-180636958 [74/349] for code: UPDATE1219
+2026-12-19 09:47:32 - 180636958 - Result: Already redeemed
+2026-12-19 09:47:33 - Processing K1266-180647291 [75/349] for code: UPDATE1219
+2026-12-19 09:47:33 - 180647291 - Result: Already redeemed
+2026-12-19 09:47:35 - Processing K1266-180647824 [76/349] for code: UPDATE1219
+2026-12-19 09:47:35 - 180647824 - Result: Already redeemed
+2026-12-19 09:47:36 - Processing K1266-180669914 [77/349] for code: UPDATE1219
+2026-12-19 09:47:36 - 180669914 - Result: Already redeemed
+2026-12-19 09:47:37 - Processing K1266-180696652 [78/349] for code: UPDATE1219
+2026-12-19 09:47:37 - 180696652 - Result: Already redeemed
+2026-12-19 09:47:39 - Processing K1266-180729920 [79/349] for code: UPDATE1219
+2026-12-19 09:47:39 - 180729920 - Result: Already redeemed
+2026-12-19 09:47:40 - Processing K1266-180778760 [80/349] for code: UPDATE1219
+2026-12-19 09:47:40 - 180778760 - Result: Already redeemed
+2026-12-19 09:47:42 - Processing K1266-180779049 [81/349] for code: UPDATE1219
+2026-12-19 09:47:42 - 180779049 - Result: Already redeemed
+2026-12-19 09:47:43 - Processing K1266-180827986 [82/349] for code: UPDATE1219
+2026-12-19 09:47:43 - 180827986 - Result: Already redeemed
+2026-12-19 09:47:44 - Processing K1266-180893684 [83/349] for code: UPDATE1219
+2026-12-19 09:47:44 - 180893684 - Result: Already redeemed
+2026-12-19 09:47:45 - Processing K1266-180893765 [84/349] for code: UPDATE1219
+2026-12-19 09:47:45 - 180893765 - Result: Already redeemed
+2026-12-19 09:47:47 - Processing K1266-180909451 [85/349] for code: UPDATE1219
+2026-12-19 09:47:47 - 180909451 - Result: Already redeemed
+2026-12-19 09:47:48 - Processing K1266-180959009 [86/349] for code: UPDATE1219
+2026-12-19 09:47:48 - 180959009 - Result: Already redeemed
+2026-12-19 09:47:49 - Processing K1266-180975047 [87/349] for code: UPDATE1219
+2026-12-19 09:47:49 - 180975047 - Result: Already redeemed
+2026-12-19 09:47:51 - Processing K1266-180975180 [88/349] for code: UPDATE1219
+2026-12-19 09:47:51 - 180975180 - Result: Already redeemed
+2026-12-19 09:47:52 - Processing K1266-181008488 [89/349] for code: UPDATE1219
+2026-12-19 09:47:52 - 181008488 - Result: Already redeemed
+2026-12-19 09:47:53 - Processing K1266-181024577 [90/349] for code: UPDATE1219
+2026-12-19 09:47:54 - 181024577 - Result: Already redeemed
+2026-12-19 09:47:55 - Processing K1266-181090100 [91/349] for code: UPDATE1219
+2026-12-19 09:47:55 - 181090100 - Result: Successfully redeemed
+2026-12-19 09:47:56 - Processing K1266-181106609 [92/349] for code: UPDATE1219
+2026-12-19 09:47:56 - 181106609 - Result: Already redeemed
+2026-12-19 09:47:58 - Processing K1266-181122260 [93/349] for code: UPDATE1219
+2026-12-19 09:47:58 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:48:02 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:48:10 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:48:22 - 181122260 - Result: Redemption request failed
+2026-12-19 09:48:23 - Processing K1266-181128922 [94/349] for code: UPDATE1219
+2026-12-19 09:48:23 - 181128922 - Result: Already redeemed
+2026-12-19 09:48:24 - Processing K1266-181139114 [95/349] for code: UPDATE1219
+2026-12-19 09:48:25 - 181139114 - Result: Already redeemed
+2026-12-19 09:48:26 - Processing K1266-181171461 [96/349] for code: UPDATE1219
+2026-12-19 09:48:26 - 181171461 - Result: Already redeemed
+2026-12-19 09:48:27 - Processing K1266-181335322 [97/349] for code: UPDATE1219
+2026-12-19 09:48:27 - 181335322 - Result: Already redeemed
+2026-12-19 09:48:29 - Processing K1266-181340930 [98/349] for code: UPDATE1219
+2026-12-19 09:48:29 - 181340930 - Result: Already redeemed
+2026-12-19 09:48:30 - Processing K1266-181351852 [99/349] for code: UPDATE1219
+2026-12-19 09:48:30 - 181351852 - Result: Already redeemed
+2026-12-19 09:48:31 - Processing K1266-181374419 [100/349] for code: UPDATE1219
+2026-12-19 09:48:31 - 181374419 - Result: Already redeemed
+2026-12-19 09:48:32 - Processing K1266-181384836 [101/349] for code: UPDATE1219
+2026-12-19 09:48:32 - 181384836 - Result: Already redeemed
+2026-12-19 09:48:34 - Processing K1266-181385198 [102/349] for code: UPDATE1219
+2026-12-19 09:48:34 - 181385198 - Result: Already redeemed
+2026-12-19 09:48:35 - Processing K1266-181401589 [103/349] for code: UPDATE1219
+2026-12-19 09:48:36 - 181401589 - Result: Already redeemed
+2026-12-19 09:48:37 - Processing K1266-181407057 [104/349] for code: UPDATE1219
+2026-12-19 09:48:37 - 181407057 - Result: Already redeemed
+2026-12-19 09:48:38 - Processing K1266-181433954 [105/349] for code: UPDATE1219
+2026-12-19 09:48:38 - 181433954 - Result: Already redeemed
+2026-12-19 09:48:40 - Processing K1266-181466879 [106/349] for code: UPDATE1219
+2026-12-19 09:48:40 - 181466879 - Result: Already redeemed
+2026-12-19 09:48:41 - Processing K1266-181482560 [107/349] for code: UPDATE1219
+2026-12-19 09:48:41 - 181482560 - Result: Already redeemed
+2026-12-19 09:48:42 - Processing K1266-181515253 [108/349] for code: UPDATE1219
+2026-12-19 09:48:42 - 181515253 - Result: Already redeemed
+2026-12-19 09:48:44 - Processing K1266-181516335 [109/349] for code: UPDATE1219
+2026-12-19 09:48:44 - 181516335 - Result: Already redeemed
+2026-12-19 09:48:45 - Processing K1266-181521367 [110/349] for code: UPDATE1219
+2026-12-19 09:48:45 - 181521367 - Result: Already redeemed
+2026-12-19 09:48:46 - Processing K1266-181531678 [111/349] for code: UPDATE1219
+2026-12-19 09:48:47 - 181531678 - Result: Already redeemed
+2026-12-19 09:48:48 - Processing K1266-181548141 [112/349] for code: UPDATE1219
+2026-12-19 09:48:48 - 181548141 - Result: Already redeemed
+2026-12-19 09:48:49 - Processing K1266-181614011 [113/349] for code: UPDATE1219
+2026-12-19 09:48:49 - 181614011 - Result: Already redeemed
+2026-12-19 09:48:50 - Processing K1266-181663028 [114/349] for code: UPDATE1219
+2026-12-19 09:48:50 - 181663028 - Result: Already redeemed
+2026-12-19 09:48:52 - Processing K1266-181712653 [115/349] for code: UPDATE1219
+2026-12-19 09:48:52 - 181712653 - Result: Already redeemed
+2026-12-19 09:48:53 - Processing K1266-181728933 [116/349] for code: UPDATE1219
+2026-12-19 09:48:53 - 181728933 - Result: Already redeemed
+2026-12-19 09:48:54 - Processing K1266-181734398 [117/349] for code: UPDATE1219
+2026-12-19 09:48:55 - 181734398 - Result: Already redeemed
+2026-12-19 09:48:56 - Processing K1266-181761437 [118/349] for code: UPDATE1219
+2026-12-19 09:48:56 - 181761437 - Result: Already redeemed
+2026-12-19 09:48:57 - Processing K1266-181794115 [119/349] for code: UPDATE1219
+2026-12-19 09:48:58 - 181794115 - Result: Already redeemed
+2026-12-19 09:48:59 - Processing K1266-181816445 [120/349] for code: UPDATE1219
+2026-12-19 09:48:59 - 181816445 - Result: Already redeemed
+2026-12-19 09:49:00 - Processing K1266-181859892 [121/349] for code: UPDATE1219
+2026-12-19 09:49:00 - 181859892 - Result: Successfully redeemed
+2026-12-19 09:49:02 - Processing K1266-181859948 [122/349] for code: UPDATE1219
+2026-12-19 09:49:02 - 181859948 - Result: Already redeemed
+2026-12-19 09:49:03 - Processing K1266-181860336 [123/349] for code: UPDATE1219
+2026-12-19 09:49:03 - 181860336 - Result: Already redeemed
+2026-12-19 09:49:05 - Processing K1266-181882185 [124/349] for code: UPDATE1219
+2026-12-19 09:49:05 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:49:09 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:49:17 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:49:29 - 181882185 - Result: Redemption request failed
+2026-12-19 09:49:30 - Processing K1266-181892750 [125/349] for code: UPDATE1219
+2026-12-19 09:49:30 - 181892750 - Result: Already redeemed
+2026-12-19 09:49:31 - Processing K1266-181941995 [126/349] for code: UPDATE1219
+2026-12-19 09:49:31 - 181941995 - Result: Already redeemed
+2026-12-19 09:49:33 - Processing K1266-181958341 [127/349] for code: UPDATE1219
+2026-12-19 09:49:33 - 181958341 - Result: Already redeemed
+2026-12-19 09:49:34 - Processing K1266-181958534 [128/349] for code: UPDATE1219
+2026-12-19 09:49:34 - 181958534 - Result: Already redeemed
+2026-12-19 09:49:35 - Processing K1266-182007379 [129/349] for code: UPDATE1219
+2026-12-19 09:49:35 - 182007379 - Result: Already redeemed
+2026-12-19 09:49:36 - Processing K1266-182013382 [130/349] for code: UPDATE1219
+2026-12-19 09:49:37 - 182013382 - Result: Already redeemed
+2026-12-19 09:49:38 - Processing K1266-182022970 [131/349] for code: UPDATE1219
+2026-12-19 09:49:38 - 182022970 - Result: Already redeemed
+2026-12-19 09:49:39 - Processing K1266-182046115 [132/349] for code: UPDATE1219
+2026-12-19 09:49:40 - 182046115 - Result: Already redeemed
+2026-12-19 09:49:41 - Processing K1266-182072645 [133/349] for code: UPDATE1219
+2026-12-19 09:49:41 - 182072645 - Result: Already redeemed
+2026-12-19 09:49:42 - Processing K1266-182138227 [134/349] for code: UPDATE1219
+2026-12-19 09:49:42 - 182138227 - Result: Already redeemed
+2026-12-19 09:49:44 - Processing K1266-182144355 [135/349] for code: UPDATE1219
+2026-12-19 09:49:44 - 182144355 - Result: Already redeemed
+2026-12-19 09:49:45 - Processing K1266-182203508 [136/349] for code: UPDATE1219
+2026-12-19 09:49:45 - 182203508 - Result: Already redeemed
+2026-12-19 09:49:46 - Processing K1266-182203900 [137/349] for code: UPDATE1219
+2026-12-19 09:49:47 - 182203900 - Result: Already redeemed
+2026-12-19 09:49:48 - Processing K1266-182203950 [138/349] for code: UPDATE1219
+2026-12-19 09:49:48 - 182203950 - Result: Already redeemed
+2026-12-19 09:49:49 - Processing K1266-182220426 [139/349] for code: UPDATE1219
+2026-12-19 09:49:49 - 182220426 - Result: Already redeemed
+2026-12-19 09:49:51 - Processing K1266-182220585 [140/349] for code: UPDATE1219
+2026-12-19 09:49:51 - 182220585 - Result: Already redeemed
+2026-12-19 09:49:52 - Processing K1266-182269737 [141/349] for code: UPDATE1219
+2026-12-19 09:49:52 - 182269737 - Result: Already redeemed
+2026-12-19 09:49:53 - Processing K1266-182286440 [142/349] for code: UPDATE1219
+2026-12-19 09:49:53 - 182286440 - Result: Already redeemed
+2026-12-19 09:49:54 - Processing K1266-182302366 [143/349] for code: UPDATE1219
+2026-12-19 09:49:55 - 182302366 - Result: Already redeemed
+2026-12-19 09:49:56 - Processing K1266-182318888 [144/349] for code: UPDATE1219
+2026-12-19 09:49:56 - 182318888 - Result: Already redeemed
+2026-12-19 09:49:57 - Processing K1266-182318938 [145/349] for code: UPDATE1219
+2026-12-19 09:49:57 - 182318938 - Result: Already redeemed
+2026-12-19 09:49:59 - Processing K1266-182318966 [146/349] for code: UPDATE1219
+2026-12-19 09:49:59 - 182318966 - Result: Already redeemed
+2026-12-19 09:50:00 - Processing K1266-182318992 [147/349] for code: UPDATE1219
+2026-12-19 09:50:00 - 182318992 - Result: Already redeemed
+2026-12-19 09:50:02 - Processing K1266-182334781 [148/349] for code: UPDATE1219
+2026-12-19 09:50:02 - 182334781 - Result: Already redeemed
+2026-12-19 09:50:03 - Processing K1266-182335566 [149/349] for code: UPDATE1219
+2026-12-19 09:50:03 - 182335566 - Result: Already redeemed
+2026-12-19 09:50:04 - Processing K1266-182351447 [150/349] for code: UPDATE1219
+2026-12-19 09:50:04 - 182351447 - Result: Already redeemed
+2026-12-19 09:50:06 - Processing K1266-182390223 [151/349] for code: UPDATE1219
+2026-12-19 09:50:06 - 182390223 - Result: Already redeemed
+2026-12-19 09:50:07 - Processing K1266-182400586 [152/349] for code: UPDATE1219
+2026-12-19 09:50:07 - 182400586 - Result: Successfully redeemed
+2026-12-19 09:50:08 - Processing K1266-182449206 [153/349] for code: UPDATE1219
+2026-12-19 09:50:08 - 182449206 - Result: Already redeemed
+2026-12-19 09:50:10 - Processing K1266-182450074 [154/349] for code: UPDATE1219
+2026-12-19 09:50:10 - 182450074 - Result: Already redeemed
+2026-12-19 09:50:11 - Processing K1266-182472038 [155/349] for code: UPDATE1219
+2026-12-19 09:50:11 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:50:15 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:50:23 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:50:35 - 182472038 - Result: Redemption request failed
+2026-12-19 09:50:37 - Processing K1266-182488759 [156/349] for code: UPDATE1219
+2026-12-19 09:50:37 - 182488759 - Result: Already redeemed
+2026-12-19 09:50:38 - Processing K1266-182531700 [157/349] for code: UPDATE1219
+2026-12-19 09:50:38 - 182531700 - Result: Already redeemed
+2026-12-19 09:50:39 - Processing K1266-182646613 [158/349] for code: UPDATE1219
+2026-12-19 09:50:39 - 182646613 - Result: Already redeemed
+2026-12-19 09:50:41 - Processing K1266-182668737 [159/349] for code: UPDATE1219
+2026-12-19 09:50:41 - 182668737 - Result: Already redeemed
+2026-12-19 09:50:42 - Processing K1266-182679587 [160/349] for code: UPDATE1219
+2026-12-19 09:50:42 - 182679587 - Result: Already redeemed
+2026-12-19 09:50:43 - Processing K1266-182717899 [161/349] for code: UPDATE1219
+2026-12-19 09:50:43 - 182717899 - Result: Already redeemed
+2026-12-19 09:50:45 - Processing K1266-182767010 [162/349] for code: UPDATE1219
+2026-12-19 09:50:45 - 182767010 - Result: Already redeemed
+2026-12-19 09:50:46 - Processing K1266-182810221 [163/349] for code: UPDATE1219
+2026-12-19 09:50:46 - 182810221 - Result: Already redeemed
+2026-12-19 09:50:48 - Processing K1266-182842833 [164/349] for code: UPDATE1219
+2026-12-19 09:50:48 - 182842833 - Result: Already redeemed
+2026-12-19 09:50:49 - Processing K1266-182848942 [165/349] for code: UPDATE1219
+2026-12-19 09:50:49 - 182848942 - Result: Already redeemed
+2026-12-19 09:50:50 - Processing K1266-182849233 [166/349] for code: UPDATE1219
+2026-12-19 09:50:50 - 182849233 - Result: Already redeemed
+2026-12-19 09:50:51 - Processing K1266-182858998 [167/349] for code: UPDATE1219
+2026-12-19 09:50:51 - 182858998 - Result: Already redeemed
+2026-12-19 09:50:53 - Processing K1266-182859667 [168/349] for code: UPDATE1219
+2026-12-19 09:50:53 - 182859667 - Result: Already redeemed
+2026-12-19 09:50:54 - Processing K1266-182892217 [169/349] for code: UPDATE1219
+2026-12-19 09:50:54 - 182892217 - Result: Already redeemed
+2026-12-19 09:50:56 - Processing K1266-182898057 [170/349] for code: UPDATE1219
+2026-12-19 09:50:56 - 182898057 - Result: Already redeemed
+2026-12-19 09:50:57 - Processing K1266-182908483 [171/349] for code: UPDATE1219
+2026-12-19 09:50:57 - 182908483 - Result: Already redeemed
+2026-12-19 09:50:59 - Processing K1266-182941162 [172/349] for code: UPDATE1219
+2026-12-19 09:50:59 - 182941162 - Result: Already redeemed
+2026-12-19 09:51:00 - Processing K1266-182941502 [173/349] for code: UPDATE1219
+2026-12-19 09:51:00 - 182941502 - Result: Already redeemed
+2026-12-19 09:51:02 - Processing K1266-182957878 [174/349] for code: UPDATE1219
+2026-12-19 09:51:02 - 182957878 - Result: Already redeemed
+2026-12-19 09:51:03 - Processing K1266-182990423 [175/349] for code: UPDATE1219
+2026-12-19 09:51:03 - 182990423 - Result: Already redeemed
+2026-12-19 09:51:04 - Processing K1266-183028805 [176/349] for code: UPDATE1219
+2026-12-19 09:51:04 - 183028805 - Result: Already redeemed
+2026-12-19 09:51:05 - Processing K1266-183029342 [177/349] for code: UPDATE1219
+2026-12-19 09:51:05 - 183029342 - Result: Already redeemed
+2026-12-19 09:51:07 - Processing K1266-183039758 [178/349] for code: UPDATE1219
+2026-12-19 09:51:07 - 183039758 - Result: Already redeemed
+2026-12-19 09:51:08 - Processing K1266-183072824 [179/349] for code: UPDATE1219
+2026-12-19 09:51:08 - 183072824 - Result: Already redeemed
+2026-12-19 09:51:10 - Processing K1266-183089209 [180/349] for code: UPDATE1219
+2026-12-19 09:51:10 - 183089209 - Result: Already redeemed
+2026-12-19 09:51:11 - Processing K1266-183104870 [181/349] for code: UPDATE1219
+2026-12-19 09:51:11 - 183104870 - Result: Already redeemed
+2026-12-19 09:51:12 - Processing K1266-183121113 [182/349] for code: UPDATE1219
+2026-12-19 09:51:13 - 183121113 - Result: Successfully redeemed
+2026-12-19 09:51:14 - Processing K1266-183121451 [183/349] for code: UPDATE1219
+2026-12-19 09:51:14 - 183121451 - Result: Already redeemed
+2026-12-19 09:51:15 - Processing K1266-183137287 [184/349] for code: UPDATE1219
+2026-12-19 09:51:15 - 183137287 - Result: Already redeemed
+2026-12-19 09:51:17 - Processing K1266-183154303 [185/349] for code: UPDATE1219
+2026-12-19 09:51:17 - 183154303 - Result: Already redeemed
+2026-12-19 09:51:18 - Processing K1266-183154798 [186/349] for code: UPDATE1219
+2026-12-19 09:51:18 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:51:22 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:51:31 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:51:43 - 183154798 - Result: Redemption request failed
+2026-12-19 09:51:44 - Processing K1266-183170657 [187/349] for code: UPDATE1219
+2026-12-19 09:51:44 - 183170657 - Result: Already redeemed
+2026-12-19 09:51:45 - Processing K1266-183219343 [188/349] for code: UPDATE1219
+2026-12-19 09:51:45 - 183219343 - Result: Already redeemed
+2026-12-19 09:51:46 - Processing K1266-183285360 [189/349] for code: UPDATE1219
+2026-12-19 09:51:47 - 183285360 - Result: Already redeemed
+2026-12-19 09:51:48 - Processing K1266-183317601 [190/349] for code: UPDATE1219
+2026-12-19 09:51:48 - 183317601 - Result: Already redeemed
+2026-12-19 09:51:49 - Processing K1266-183350823 [191/349] for code: UPDATE1219
+2026-12-19 09:51:49 - 183350823 - Result: Already redeemed
+2026-12-19 09:51:50 - Processing K1266-183366693 [192/349] for code: UPDATE1219
+2026-12-19 09:51:51 - 183366693 - Result: Already redeemed
+2026-12-19 09:51:52 - Processing K1266-183367342 [193/349] for code: UPDATE1219
+2026-12-19 09:51:52 - 183367342 - Result: Already redeemed
+2026-12-19 09:51:53 - Processing K1266-183383666 [194/349] for code: UPDATE1219
+2026-12-19 09:51:53 - 183383666 - Result: Already redeemed
+2026-12-19 09:51:55 - Processing K1266-183384158 [195/349] for code: UPDATE1219
+2026-12-19 09:51:55 - 183384158 - Result: Already redeemed
+2026-12-19 09:51:56 - Processing K1266-183455373 [196/349] for code: UPDATE1219
+2026-12-19 09:51:56 - 183455373 - Result: Already redeemed
+2026-12-19 09:51:57 - Processing K1266-183498033 [197/349] for code: UPDATE1219
+2026-12-19 09:51:58 - 183498033 - Result: Already redeemed
+2026-12-19 09:51:59 - Processing K1266-183531242 [198/349] for code: UPDATE1219
+2026-12-19 09:51:59 - 183531242 - Result: Already redeemed
+2026-12-19 09:52:00 - Processing K1266-183563334 [199/349] for code: UPDATE1219
+2026-12-19 09:52:00 - 183563334 - Result: Already redeemed
+2026-12-19 09:52:01 - Processing K1266-183579641 [200/349] for code: UPDATE1219
+2026-12-19 09:52:02 - 183579641 - Result: Already redeemed
+2026-12-19 09:52:03 - Processing K1266-183602956 [201/349] for code: UPDATE1219
+2026-12-19 09:52:03 - 183602956 - Result: Already redeemed
+2026-12-19 09:52:04 - Processing K1266-183635567 [202/349] for code: UPDATE1219
+2026-12-19 09:52:04 - 183635567 - Result: Already redeemed
+2026-12-19 09:52:05 - Processing K1266-183662249 [203/349] for code: UPDATE1219
+2026-12-19 09:52:05 - 183662249 - Result: Already redeemed
+2026-12-19 09:52:07 - Processing K1266-183678347 [204/349] for code: UPDATE1219
+2026-12-19 09:52:07 - 183678347 - Result: Already redeemed
+2026-12-19 09:52:08 - Processing K1266-183695044 [205/349] for code: UPDATE1219
+2026-12-19 09:52:08 - 183695044 - Result: Already redeemed
+2026-12-19 09:52:10 - Processing K1266-183744074 [206/349] for code: UPDATE1219
+2026-12-19 09:52:10 - 183744074 - Result: Already redeemed
+2026-12-19 09:52:11 - Processing K1266-183760133 [207/349] for code: UPDATE1219
+2026-12-19 09:52:11 - 183760133 - Result: Already redeemed
+2026-12-19 09:52:12 - Processing K1266-183776526 [208/349] for code: UPDATE1219
+2026-12-19 09:52:13 - 183776526 - Result: Already redeemed
+2026-12-19 09:52:14 - Processing K1266-183799231 [209/349] for code: UPDATE1219
+2026-12-19 09:52:14 - 183799231 - Result: Already redeemed
+2026-12-19 09:52:15 - Processing K1266-183809202 [210/349] for code: UPDATE1219
+2026-12-19 09:52:15 - 183809202 - Result: Already redeemed
+2026-12-19 09:52:17 - Processing K1266-183826046 [211/349] for code: UPDATE1219
+2026-12-19 09:52:17 - 183826046 - Result: Already redeemed
+2026-12-19 09:52:18 - Processing K1266-183826363 [212/349] for code: UPDATE1219
+2026-12-19 09:52:18 - 183826363 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-19 09:52:20 - 183826363 - Result: Successfully redeemed
+2026-12-19 09:52:21 - Processing K1266-183842707 [213/349] for code: UPDATE1219
+2026-12-19 09:52:21 - 183842707 - Result: Already redeemed
+2026-12-19 09:52:23 - Processing K1266-183864332 [214/349] for code: UPDATE1219
+2026-12-19 09:52:23 - 183864332 - Result: Already redeemed
+2026-12-19 09:52:24 - Processing K1266-183897678 [215/349] for code: UPDATE1219
+2026-12-19 09:52:24 - 183897678 - Result: Already redeemed
+2026-12-19 09:52:25 - Processing K1266-183907791 [216/349] for code: UPDATE1219
+2026-12-19 09:52:26 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:52:30 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:52:38 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:52:50 - 183907791 - Result: Redemption request failed
+2026-12-19 09:52:51 - Processing K1266-183907855 [217/349] for code: UPDATE1219
+2026-12-19 09:52:51 - 183907855 - Result: Already redeemed
+2026-12-19 09:52:52 - Processing K1266-183924658 [218/349] for code: UPDATE1219
+2026-12-19 09:52:53 - 183924658 - Result: Already redeemed
+2026-12-19 09:52:54 - Processing K1266-183924660 [219/349] for code: UPDATE1219
+2026-12-19 09:52:54 - 183924660 - Result: Already redeemed
+2026-12-19 09:52:55 - Processing K1266-183940809 [220/349] for code: UPDATE1219
+2026-12-19 09:52:55 - 183940809 - Result: Already redeemed
+2026-12-19 09:52:56 - Processing K1266-183940867 [221/349] for code: UPDATE1219
+2026-12-19 09:52:57 - 183940867 - Result: Already redeemed
+2026-12-19 09:52:58 - Processing K1266-183946385 [222/349] for code: UPDATE1219
+2026-12-19 09:52:58 - 183946385 - Result: Already redeemed
+2026-12-19 09:52:59 - Processing K1266-183946804 [223/349] for code: UPDATE1219
+2026-12-19 09:53:00 - 183946804 - Result: Already redeemed
+2026-12-19 09:53:01 - Processing K1266-183973904 [224/349] for code: UPDATE1219
+2026-12-19 09:53:01 - 183973904 - Result: Already redeemed
+2026-12-19 09:53:02 - Processing K1266-183996371 [225/349] for code: UPDATE1219
+2026-12-19 09:53:02 - 183996371 - Result: Already redeemed
+2026-12-19 09:53:03 - Processing K1266-184005794 [226/349] for code: UPDATE1219
+2026-12-19 09:53:03 - 184005794 - Result: Already redeemed
+2026-12-19 09:53:05 - Processing K1266-184038545 [227/349] for code: UPDATE1219
+2026-12-19 09:53:05 - 184038545 - Result: Already redeemed
+2026-12-19 09:53:06 - Processing K1266-184071743 [228/349] for code: UPDATE1219
+2026-12-19 09:53:06 - 184071743 - Result: Already redeemed
+2026-12-19 09:53:07 - Processing K1266-184088377 [229/349] for code: UPDATE1219
+2026-12-19 09:53:07 - 184088377 - Result: Already redeemed
+2026-12-19 09:53:08 - Processing K1266-184137674 [230/349] for code: UPDATE1219
+2026-12-19 09:53:08 - 184137674 - Result: Already redeemed
+2026-12-19 09:53:10 - Processing K1266-184153916 [231/349] for code: UPDATE1219
+2026-12-19 09:53:10 - 184153916 - Result: Already redeemed
+2026-12-19 09:53:11 - Processing K1266-184159552 [232/349] for code: UPDATE1219
+2026-12-19 09:53:11 - 184159552 - Result: Already redeemed
+2026-12-19 09:53:12 - Processing K1266-184169916 [233/349] for code: UPDATE1219
+2026-12-19 09:53:13 - 184169916 - Result: Already redeemed
+2026-12-19 09:53:14 - Processing K1266-184170263 [234/349] for code: UPDATE1219
+2026-12-19 09:53:14 - 184170263 - Result: Already redeemed
+2026-12-19 09:53:15 - Processing K1266-184175883 [235/349] for code: UPDATE1219
+2026-12-19 09:53:15 - 184175883 - Result: Already redeemed
+2026-12-19 09:53:17 - Processing K1266-184186546 [236/349] for code: UPDATE1219
+2026-12-19 09:53:17 - 184186546 - Result: Already redeemed
+2026-12-19 09:53:18 - Processing K1266-184202442 [237/349] for code: UPDATE1219
+2026-12-19 09:53:18 - 184202442 - Result: Already redeemed
+2026-12-19 09:53:19 - Processing K1266-184202684 [238/349] for code: UPDATE1219
+2026-12-19 09:53:20 - 184202684 - Result: Already redeemed
+2026-12-19 09:53:21 - Processing K1266-184219240 [239/349] for code: UPDATE1219
+2026-12-19 09:53:21 - 184219240 - Result: Already redeemed
+2026-12-19 09:53:22 - Processing K1266-184235170 [240/349] for code: UPDATE1219
+2026-12-19 09:53:23 - 184235170 - Result: Already redeemed
+2026-12-19 09:53:24 - Processing K1266-184252103 [241/349] for code: UPDATE1219
+2026-12-19 09:53:24 - 184252103 - Result: Already redeemed
+2026-12-19 09:53:25 - Processing K1266-184257548 [242/349] for code: UPDATE1219
+2026-12-19 09:53:25 - 184257548 - Result: Already redeemed
+2026-12-19 09:53:26 - Processing K1266-184268236 [243/349] for code: UPDATE1219
+2026-12-19 09:53:27 - 184268236 - Result: Successfully redeemed
+2026-12-19 09:53:28 - Processing K1266-184268332 [244/349] for code: UPDATE1219
+2026-12-19 09:53:28 - 184268332 - Result: Already redeemed
+2026-12-19 09:53:29 - Processing K1266-184300583 [245/349] for code: UPDATE1219
+2026-12-19 09:53:30 - 184300583 - Result: Already redeemed
+2026-12-19 09:53:31 - Processing K1266-184301120 [246/349] for code: UPDATE1219
+2026-12-19 09:53:31 - 184301120 - Result: Already redeemed
+2026-12-19 09:53:32 - Processing K1266-184301482 [247/349] for code: UPDATE1219
+2026-12-19 09:53:32 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:53:36 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:53:44 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:53:56 - 184301482 - Result: Redemption request failed
+2026-12-19 09:53:58 - Processing K1266-184306709 [248/349] for code: UPDATE1219
+2026-12-19 09:53:58 - 184306709 - Result: Already redeemed
+2026-12-19 09:53:59 - Processing K1266-184323165 [249/349] for code: UPDATE1219
+2026-12-19 09:53:59 - 184323165 - Result: Already redeemed
+2026-12-19 09:54:01 - Processing K1266-184334160 [250/349] for code: UPDATE1219
+2026-12-19 09:54:01 - 184334160 - Result: Already redeemed
+2026-12-19 09:54:02 - Processing K1266-184334326 [251/349] for code: UPDATE1219
+2026-12-19 09:54:02 - 184334326 - Result: Already redeemed
+2026-12-19 09:54:03 - Processing K1266-184355782 [252/349] for code: UPDATE1219
+2026-12-19 09:54:03 - 184355782 - Result: Already redeemed
+2026-12-19 09:54:05 - Processing K1266-184355850 [253/349] for code: UPDATE1219
+2026-12-19 09:54:05 - 184355850 - Result: Already redeemed
+2026-12-19 09:54:06 - Processing K1266-184366301 [254/349] for code: UPDATE1219
+2026-12-19 09:54:06 - 184366301 - Result: Already redeemed
+2026-12-19 09:54:07 - Processing K1266-184366770 [255/349] for code: UPDATE1219
+2026-12-19 09:54:07 - 184366770 - Result: Already redeemed
+2026-12-19 09:54:09 - Processing K1266-184382529 [256/349] for code: UPDATE1219
+2026-12-19 09:54:09 - 184382529 - Result: Already redeemed
+2026-12-19 09:54:10 - Processing K1266-184398957 [257/349] for code: UPDATE1219
+2026-12-19 09:54:10 - 184398957 - Result: Already redeemed
+2026-12-19 09:54:11 - Processing K1266-184448668 [258/349] for code: UPDATE1219
+2026-12-19 09:54:12 - 184448668 - Result: Already redeemed
+2026-12-19 09:54:13 - Processing K1266-184481446 [259/349] for code: UPDATE1219
+2026-12-19 09:54:13 - 184481446 - Result: Already redeemed
+2026-12-19 09:54:14 - Processing K1266-184497430 [260/349] for code: UPDATE1219
+2026-12-19 09:54:14 - 184497430 - Result: Already redeemed
+2026-12-19 09:54:15 - Processing K1266-185033617 [261/349] for code: UPDATE1219
+2026-12-19 09:54:15 - 185033617 - Result: Already redeemed
+2026-12-19 09:54:16 - Processing K1266-185122678 [262/349] for code: UPDATE1219
+2026-12-19 09:54:16 - 185122678 - Result: Already redeemed
+2026-12-19 09:54:18 - Processing K1266-185164978 [263/349] for code: UPDATE1219
+2026-12-19 09:54:18 - 185164978 - Result: Already redeemed
+2026-12-19 09:54:19 - Processing K1266-185214402 [264/349] for code: UPDATE1219
+2026-12-19 09:54:19 - 185214402 - Result: Already redeemed
+2026-12-19 09:54:20 - Processing K1266-185284726 [265/349] for code: UPDATE1219
+2026-12-19 09:54:21 - 185284726 - Result: Already redeemed
+2026-12-19 09:54:22 - Processing K1266-185410447 [266/349] for code: UPDATE1219
+2026-12-19 09:54:22 - 185410447 - Result: Already redeemed
+2026-12-19 09:54:23 - Processing K1266-185480245 [267/349] for code: UPDATE1219
+2026-12-19 09:54:23 - 185480245 - Result: Already redeemed
+2026-12-19 09:54:25 - Processing K1266-185673013 [268/349] for code: UPDATE1219
+2026-12-19 09:54:25 - 185673013 - Result: Already redeemed
+2026-12-19 09:54:26 - Processing K1266-185918037 [269/349] for code: UPDATE1219
+2026-12-19 09:54:26 - 185918037 - Result: Already redeemed
+2026-12-19 09:54:28 - Processing K1266-186458869 [270/349] for code: UPDATE1219
+2026-12-19 09:54:28 - 186458869 - Result: Already redeemed
+2026-12-19 09:54:29 - Processing K1266-186459593 [271/349] for code: UPDATE1219
+2026-12-19 09:54:29 - 186459593 - Result: Already redeemed
+2026-12-19 09:54:31 - Processing K1266-186524489 [272/349] for code: UPDATE1219
+2026-12-19 09:54:31 - 186524489 - Result: Already redeemed
+2026-12-19 09:54:32 - Processing K1266-186672006 [273/349] for code: UPDATE1219
+2026-12-19 09:54:32 - 186672006 - Result: Already redeemed
+2026-12-19 09:54:33 - Processing K1266-186966675 [274/349] for code: UPDATE1219
+2026-12-19 09:54:33 - 186966675 - Result: Successfully redeemed
+2026-12-19 09:54:34 - Processing K1266-186967524 [275/349] for code: UPDATE1219
+2026-12-19 09:54:34 - 186967524 - Result: Already redeemed
+2026-12-19 09:54:36 - Processing K1266-187028067 [276/349] for code: UPDATE1219
+2026-12-19 09:54:36 - 187028067 - Result: Already redeemed
+2026-12-19 09:54:37 - Processing K1266-187102768 [277/349] for code: UPDATE1219
+2026-12-19 09:54:37 - 187102768 - Result: Already redeemed
+2026-12-19 09:54:39 - Processing K1266-187115851 [278/349] for code: UPDATE1219
+2026-12-19 09:54:39 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:54:43 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:54:51 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:55:03 - 187115851 - Result: Redemption request failed
+2026-12-19 09:55:04 - Processing K1266-187213112 [279/349] for code: UPDATE1219
+2026-12-19 09:55:04 - 187213112 - Result: Already redeemed
+2026-12-19 09:55:05 - Processing K1266-187409290 [280/349] for code: UPDATE1219
+2026-12-19 09:55:06 - 187409290 - Result: Already redeemed
+2026-12-19 09:55:07 - Processing K1266-187557134 [281/349] for code: UPDATE1219
+2026-12-19 09:55:07 - 187557134 - Result: Already redeemed
+2026-12-19 09:55:08 - Processing K1266-187589555 [282/349] for code: UPDATE1219
+2026-12-19 09:55:08 - 187589555 - Result: Already redeemed
+2026-12-19 09:55:09 - Processing K1266-187753702 [283/349] for code: UPDATE1219
+2026-12-19 09:55:09 - 187753702 - Result: Already redeemed
+2026-12-19 09:55:11 - Processing K1266-187950439 [284/349] for code: UPDATE1219
+2026-12-19 09:55:11 - 187950439 - Result: Already redeemed
+2026-12-19 09:55:12 - Processing K1266-188087741 [285/349] for code: UPDATE1219
+2026-12-19 09:55:12 - 188087741 - Result: Already redeemed
+2026-12-19 09:55:13 - Processing K1266-188147152 [286/349] for code: UPDATE1219
+2026-12-19 09:55:13 - 188147152 - Result: Already redeemed
+2026-12-19 09:55:15 - Processing K1266-188343144 [287/349] for code: UPDATE1219
+2026-12-19 09:55:15 - 188343144 - Result: Already redeemed
+2026-12-19 09:55:16 - Processing K1266-188409270 [288/349] for code: UPDATE1219
+2026-12-19 09:55:16 - 188409270 - Result: Already redeemed
+2026-12-19 09:55:17 - Processing K1266-188458046 [289/349] for code: UPDATE1219
+2026-12-19 09:55:17 - 188458046 - Result: Already redeemed
+2026-12-19 09:55:18 - Processing K1266-188470196 [290/349] for code: UPDATE1219
+2026-12-19 09:55:18 - 188470196 - Result: Already redeemed
+2026-12-19 09:55:20 - Processing K1266-188862376 [291/349] for code: UPDATE1219
+2026-12-19 09:55:20 - 188862376 - Result: Already redeemed
+2026-12-19 09:55:21 - Processing K1266-189063297 [292/349] for code: UPDATE1219
+2026-12-19 09:55:21 - 189063297 - Result: Already redeemed
+2026-12-19 09:55:22 - Processing K1266-189666103 [293/349] for code: UPDATE1219
+2026-12-19 09:55:23 - 189666103 - Result: Already redeemed
+2026-12-19 09:55:24 - Processing K1266-190234418 [294/349] for code: UPDATE1219
+2026-12-19 09:55:24 - 190234418 - Result: Already redeemed
+2026-12-19 09:55:25 - Processing K1266-190553232 [295/349] for code: UPDATE1219
+2026-12-19 09:55:25 - 190553232 - Result: Already redeemed
+2026-12-19 09:55:27 - Processing K1266-190573918 [296/349] for code: UPDATE1219
+2026-12-19 09:55:27 - 190573918 - Result: Already redeemed
+2026-12-19 09:55:28 - Processing K1266-192400838 [297/349] for code: UPDATE1219
+2026-12-19 09:55:28 - 192400838 - Result: Already redeemed
+2026-12-19 09:55:29 - Processing K1266-193616382 [298/349] for code: UPDATE1219
+2026-12-19 09:55:29 - 193616382 - Result: Already redeemed
+2026-12-19 09:55:31 - Processing K1266-194020665 [299/349] for code: UPDATE1219
+2026-12-19 09:55:31 - 194020665 - Result: Already redeemed
+2026-12-19 09:55:32 - Processing K1266-194962807 [300/349] for code: UPDATE1219
+2026-12-19 09:55:32 - 194962807 - Result: Already redeemed
+2026-12-19 09:55:34 - Processing K1266-195609436 [301/349] for code: UPDATE1219
+2026-12-19 09:55:34 - 195609436 - Result: Successfully redeemed
+2026-12-19 09:55:35 - Processing K1266-196209781 [302/349] for code: UPDATE1219
+2026-12-19 09:55:35 - 196209781 - Result: Already redeemed
+2026-12-19 09:55:37 - Processing K1266-197077736 [303/349] for code: UPDATE1219
+2026-12-19 09:55:37 - 197077736 - Result: Already redeemed
+2026-12-19 09:55:38 - Processing K1266-197748881 [304/349] for code: UPDATE1219
+2026-12-19 09:55:38 - 197748881 - Result: Already redeemed
+2026-12-19 09:55:39 - Processing K1266-199766078 [305/349] for code: UPDATE1219
+2026-12-19 09:55:39 - 199766078 - Result: Already redeemed
+2026-12-19 09:55:41 - Processing K1266-202789741 [306/349] for code: UPDATE1219
+2026-12-19 09:55:41 - 202789741 - Result: Already redeemed
+2026-12-19 09:55:42 - Processing K1266-208469366 [307/349] for code: UPDATE1219
+2026-12-19 09:55:42 - 208469366 - Result: Already redeemed
+2026-12-19 09:55:44 - Processing K1266-209741428 [308/349] for code: UPDATE1219
+2026-12-19 09:55:44 - 209741428 - Result: Already redeemed
+2026-12-19 09:55:45 - Processing K1266-211074389 [309/349] for code: UPDATE1219
+2026-12-19 09:55:45 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:55:49 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:55:57 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:56:09 - 211074389 - Result: Redemption request failed
+2026-12-19 09:56:11 - Processing K1266-215719460 [310/349] for code: UPDATE1219
+2026-12-19 09:56:11 - 215719460 - Result: Already redeemed
+2026-12-19 09:56:12 - Processing K1266-216820126 [311/349] for code: UPDATE1219
+2026-12-19 09:56:13 - 216820126 - Result: Already redeemed
+2026-12-19 09:56:14 - Processing K1266-219382121 [312/349] for code: UPDATE1219
+2026-12-19 09:56:14 - 219382121 - Result: Already redeemed
+2026-12-19 09:56:15 - Processing K1266-221299698 [313/349] for code: UPDATE1219
+2026-12-19 09:56:16 - 221299698 - Result: Already redeemed
+2026-12-19 09:56:17 - Processing K1266-221309318 [314/349] for code: UPDATE1219
+2026-12-19 09:56:17 - 221309318 - Result: Already redeemed
+2026-12-19 09:56:18 - Processing K1266-221445787 [315/349] for code: UPDATE1219
+2026-12-19 09:56:19 - 221445787 - Result: Already redeemed
+2026-12-19 09:56:20 - Processing K1266-221883902 [316/349] for code: UPDATE1219
+2026-12-19 09:56:20 - 221883902 - Result: Already redeemed
+2026-12-19 09:56:21 - Processing K1266-222531402 [317/349] for code: UPDATE1219
+2026-12-19 09:56:21 - 222531402 - Result: Already redeemed
+2026-12-19 09:56:23 - Processing K1266-226209236 [318/349] for code: UPDATE1219
+2026-12-19 09:56:23 - 226209236 - Result: Already redeemed
+2026-12-19 09:56:24 - Processing K1266-226703897 [319/349] for code: UPDATE1219
+2026-12-19 09:56:24 - 226703897 - Result: Already redeemed
+2026-12-19 09:56:26 - Processing K1266-227970815 [320/349] for code: UPDATE1219
+2026-12-19 09:56:26 - 227970815 - Result: Already redeemed
+2026-12-19 09:56:27 - Processing K1266-230653160 [321/349] for code: UPDATE1219
+2026-12-19 09:56:27 - 230653160 - Result: Already redeemed
+2026-12-19 09:56:28 - Processing K1266-232510086 [322/349] for code: UPDATE1219
+2026-12-19 09:56:28 - 232510086 - Result: Already redeemed
+2026-12-19 09:56:30 - Processing K1266-240864609 [323/349] for code: UPDATE1219
+2026-12-19 09:56:30 - 240864609 - Result: Already redeemed
+2026-12-19 09:56:31 - Processing K1266-247760465 [324/349] for code: UPDATE1219
+2026-12-19 09:56:31 - 247760465 - Result: Already redeemed
+2026-12-19 09:56:32 - Processing K1266-257078077 [325/349] for code: UPDATE1219
+2026-12-19 09:56:32 - 257078077 - Result: Already redeemed
+2026-12-19 09:56:33 - Processing K1266-264813011 [326/349] for code: UPDATE1219
+2026-12-19 09:56:34 - 264813011 - Result: Already redeemed
+2026-12-19 09:56:35 - Processing K1266-264853160 [327/349] for code: UPDATE1219
+2026-12-19 09:56:35 - 264853160 - Result: Already redeemed
+2026-12-19 09:56:36 - Processing K1266-270896390 [328/349] for code: UPDATE1219
+2026-12-19 09:56:37 - 270896390 - Result: Already redeemed
+2026-12-19 09:56:38 - Processing K1266-278604391 [329/349] for code: UPDATE1219
+2026-12-19 09:56:38 - 278604391 - Result: Already redeemed
+2026-12-19 09:56:39 - Processing K1266-279842790 [330/349] for code: UPDATE1219
+2026-12-19 09:56:39 - 279842790 - Result: Already redeemed
+2026-12-19 09:56:41 - Processing K1266-300404990 [331/349] for code: UPDATE1219
+2026-12-19 09:56:41 - 300404990 - Result: Already redeemed
+2026-12-19 09:56:42 - Processing K1266-302154974 [332/349] for code: UPDATE1219
+2026-12-19 09:56:42 - 302154974 - Result: Successfully redeemed
+2026-12-19 09:56:43 - Processing K1266-305821193 [333/349] for code: UPDATE1219
+2026-12-19 09:56:43 - 305821193 - Result: Already redeemed
+2026-12-19 09:56:44 - Processing K1266-306565391 [334/349] for code: UPDATE1219
+2026-12-19 09:56:44 - 306565391 - Result: Already redeemed
+2026-12-19 09:56:45 - Processing K1266-331800134 [335/349] for code: UPDATE1219
+2026-12-19 09:56:45 - 331800134 - Result: Already redeemed
+2026-12-19 09:56:47 - Processing K1266-377584801 [336/349] for code: UPDATE1219
+2026-12-19 09:56:47 - 377584801 - Result: Already redeemed
+2026-12-19 09:56:48 - Processing K1266-378518775 [337/349] for code: UPDATE1219
+2026-12-19 09:56:48 - 378518775 - Result: Already redeemed
+2026-12-19 09:56:49 - Processing K1266-381967745 [338/349] for code: UPDATE1219
+2026-12-19 09:56:49 - 381967745 - Result: Already redeemed
+2026-12-19 09:56:51 - Processing K1266-402165713 [339/349] for code: UPDATE1219
+2026-12-19 09:56:51 - 402165713 - Result: Already redeemed
+2026-12-19 09:56:52 - Processing K1266-413620551 [340/349] for code: UPDATE1219
+2026-12-19 09:56:52 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:56:56 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:57:04 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:57:16 - 413620551 - Result: Redemption request failed
+2026-12-19 09:57:17 - Processing K1266-419418577 [341/349] for code: UPDATE1219
+2026-12-19 09:57:18 - 419418577 - Result: Already redeemed
+2026-12-19 09:57:19 - Processing K1266-423438308 [342/349] for code: UPDATE1219
+2026-12-19 09:57:19 - 423438308 - Result: Already redeemed
+2026-12-19 09:57:20 - Processing K1266-428192624 [343/349] for code: UPDATE1219
+2026-12-19 09:57:20 - 428192624 - Result: Already redeemed
+2026-12-19 09:57:21 - Processing K1266-428783906 [344/349] for code: UPDATE1219
+2026-12-19 09:57:22 - 428783906 - Result: Already redeemed
+2026-12-19 09:57:23 - Processing K1266-429292382 [345/349] for code: UPDATE1219
+2026-12-19 09:57:23 - 429292382 - Result: Already redeemed
+2026-12-19 09:57:24 - Processing K1266-430872448 [346/349] for code: UPDATE1219
+2026-12-19 09:57:24 - 430872448 - Result: Already redeemed
+2026-12-19 09:57:25 - Processing K1266-436199125 [347/349] for code: UPDATE1219
+2026-12-19 09:57:25 - 436199125 - Result: Already redeemed
+2026-12-19 09:57:27 - Processing K1266-440301202 [348/349] for code: UPDATE1219
+2026-12-19 09:57:27 - 440301202 - Result: Already redeemed
+2026-12-19 09:57:28 - Processing K1266-448271166 [349/349] for code: UPDATE1219
+2026-12-19 09:57:28 - 448271166 - Result: Already redeemed
+2026-12-19 09:57:29 - --- Cycle finished. Total processed: 349/349 ---
+2026-12-19 09:57:29 - 
+========================= Redemption Summary =========================
+2026-12-19 09:57:29 - Code Redeemed: UPDATE1219
+2026-12-19 09:57:29 - Total Unique Player IDs Found: 349
+2026-12-19 09:57:29 - Total Player IDs Processed: 349
+2026-12-19 09:57:29 - Successfully redeemed: 11
+2026-12-19 09:57:29 - Already redeemed: 327
+2026-12-19 09:57:29 - Wrong kingdom: 0
+2026-12-19 09:57:29 - Other Errors/Failures: 11
+2026-12-19 09:57:29 - Rate Limit Events: 0
+2026-12-19 09:57:29 - Total execution time: 00:12:27
+2026-12-19 09:57:29 - ======================================================================
+2026-12-19 09:57:29 - Marked 'UPDATE1219' as known.
+
+2026-12-19 09:57:29 - 
+=== Starting redemption for gift code: VIP1219 ===
+2026-12-19 09:57:29 - Total unique player IDs to process: 349
+2026-12-19 09:57:29 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-19 09:57:29 - Processing K1266-134948830 [1/349] for code: VIP1219
+2026-12-19 09:57:30 - 134948830 - Result: Requires in-game purchase
+2026-12-19 09:57:31 - Processing K1266-137881550 [2/349] for code: VIP1219
+2026-12-19 09:57:31 - 137881550 - Result: Requires in-game purchase
+2026-12-19 09:57:32 - Processing K1266-138078147 [3/349] for code: VIP1219
+2026-12-19 09:57:32 - 138078147 - Result: Requires in-game purchase
+2026-12-19 09:57:34 - Processing K1266-159388060 [4/349] for code: VIP1219
+2026-12-19 09:57:34 - 159388060 - Result: Requires in-game purchase
+2026-12-19 09:57:35 - Processing K1266-159437876 [5/349] for code: VIP1219
+2026-12-19 09:57:35 - 159437876 - Result: Requires in-game purchase
+2026-12-19 09:57:36 - Processing K1266-160141562 [6/349] for code: VIP1219
+2026-12-19 09:57:36 - 160141562 - Result: Requires in-game purchase
+2026-12-19 09:57:38 - Processing K1266-160289155 [7/349] for code: VIP1219
+2026-12-19 09:57:38 - 160289155 - Result: Requires in-game purchase
+2026-12-19 09:57:39 - Processing K1266-160387420 [8/349] for code: VIP1219
+2026-12-19 09:57:39 - 160387420 - Result: Requires in-game purchase
+2026-12-19 09:57:40 - Processing K1266-160617102 [9/349] for code: VIP1219
+2026-12-19 09:57:40 - 160617102 - Result: Requires in-game purchase
+2026-12-19 09:57:42 - Processing K1266-160961411 [10/349] for code: VIP1219
+2026-12-19 09:57:42 - 160961411 - Result: Requires in-game purchase
+2026-12-19 09:57:43 - Processing K1266-160977214 [11/349] for code: VIP1219
+2026-12-19 09:57:43 - 160977214 - Result: Requires in-game purchase
+2026-12-19 09:57:44 - Processing K1266-161174001 [12/349] for code: VIP1219
+2026-12-19 09:57:45 - 161174001 - Result: Requires in-game purchase
+2026-12-19 09:57:46 - Processing K1266-161223459 [13/349] for code: VIP1219
+2026-12-19 09:57:46 - 161223459 - Result: Requires in-game purchase
+2026-12-19 09:57:47 - Processing K1266-161321233 [14/349] for code: VIP1219
+2026-12-19 09:57:47 - 161321233 - Result: Requires in-game purchase
+2026-12-19 09:57:49 - Processing K1266-161387367 [15/349] for code: VIP1219
+2026-12-19 09:57:49 - 161387367 - Result: Requires in-game purchase
+2026-12-19 09:57:50 - Processing K1266-161600251 [16/349] for code: VIP1219
+2026-12-19 09:57:50 - 161600251 - Result: Requires in-game purchase
+2026-12-19 09:57:51 - Processing K1266-161616297 [17/349] for code: VIP1219
+2026-12-19 09:57:52 - 161616297 - Result: Requires in-game purchase
+2026-12-19 09:57:53 - Processing K1266-162042375 [18/349] for code: VIP1219
+2026-12-19 09:57:53 - 162042375 - Result: Requires in-game purchase
+2026-12-19 09:57:55 - Processing K1266-162402979 [19/349] for code: VIP1219
+2026-12-19 09:57:55 - 162402979 - Result: Requires in-game purchase
+2026-12-19 09:57:56 - Processing K1266-162501078 [20/349] for code: VIP1219
+2026-12-19 09:57:56 - 162501078 - Result: Requires in-game purchase
+2026-12-19 09:57:57 - Processing K1266-162812562 [21/349] for code: VIP1219
+2026-12-19 09:57:57 - 162812562 - Result: Requires in-game purchase
+2026-12-19 09:57:59 - Processing K1266-162910751 [22/349] for code: VIP1219
+2026-12-19 09:57:59 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:58:03 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:58:11 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:58:23 - 162910751 - Result: Redemption request failed
+2026-12-19 09:58:24 - Processing K1266-163042051 [23/349] for code: VIP1219
+2026-12-19 09:58:24 - 163042051 - Result: Requires in-game purchase
+2026-12-19 09:58:26 - Processing K1266-163385778 [24/349] for code: VIP1219
+2026-12-19 09:58:26 - 163385778 - Result: Successfully redeemed
+2026-12-19 09:58:27 - Processing K1266-166002850 [25/349] for code: VIP1219
+2026-12-19 09:58:27 - 166002850 - Result: Requires in-game purchase
+2026-12-19 09:58:28 - Processing K1266-168075619 [26/349] for code: VIP1219
+2026-12-19 09:58:28 - 168075619 - Result: Requires in-game purchase
+2026-12-19 09:58:29 - Processing K1266-171034082 [27/349] for code: VIP1219
+2026-12-19 09:58:30 - 171034082 - Result: Requires in-game purchase
+2026-12-19 09:58:31 - Processing K1266-171492491 [28/349] for code: VIP1219
+2026-12-19 09:58:31 - 171492491 - Result: Successfully redeemed
+2026-12-19 09:58:32 - Processing K1266-171738442 [29/349] for code: VIP1219
+2026-12-19 09:58:32 - 171738442 - Result: Requires in-game purchase
+2026-12-19 09:58:34 - Processing K1266-176448172 [30/349] for code: VIP1219
+2026-12-19 09:58:34 - 176448172 - Result: Requires in-game purchase
+2026-12-19 09:58:35 - Processing K1266-176742470 [31/349] for code: VIP1219
+2026-12-19 09:58:35 - 176742470 - Result: Requires in-game purchase
+2026-12-19 09:58:36 - Processing K1266-176939042 [32/349] for code: VIP1219
+2026-12-19 09:58:36 - 176939042 - Result: Requires in-game purchase
+2026-12-19 09:58:38 - Processing K1266-176955954 [33/349] for code: VIP1219
+2026-12-19 09:58:38 - 176955954 - Result: Requires in-game purchase
+2026-12-19 09:58:39 - Processing K1266-177004482 [34/349] for code: VIP1219
+2026-12-19 09:58:39 - 177004482 - Result: Already redeemed
+2026-12-19 09:58:41 - Processing K1266-177430530 [35/349] for code: VIP1219
+2026-12-19 09:58:41 - 177430530 - Result: Requires in-game purchase
+2026-12-19 09:58:42 - Processing K1266-177578072 [36/349] for code: VIP1219
+2026-12-19 09:58:42 - 177578072 - Result: Requires in-game purchase
+2026-12-19 09:58:43 - Processing K1266-177594975 [37/349] for code: VIP1219
+2026-12-19 09:58:43 - 177594975 - Result: Requires in-game purchase
+2026-12-19 09:58:45 - Processing K1266-177643662 [38/349] for code: VIP1219
+2026-12-19 09:58:45 - 177643662 - Result: Requires in-game purchase
+2026-12-19 09:58:46 - Processing K1266-177741835 [39/349] for code: VIP1219
+2026-12-19 09:58:46 - 177741835 - Result: Requires in-game purchase
+2026-12-19 09:58:48 - Processing K1266-177742515 [40/349] for code: VIP1219
+2026-12-19 09:58:48 - 177742515 - Result: Requires in-game purchase
+2026-12-19 09:58:49 - Processing K1266-177758431 [41/349] for code: VIP1219
+2026-12-19 09:58:49 - 177758431 - Result: Requires in-game purchase
+2026-12-19 09:58:51 - Processing K1266-177889207 [42/349] for code: VIP1219
+2026-12-19 09:58:51 - 177889207 - Result: Requires in-game purchase
+2026-12-19 09:58:52 - Processing K1266-177889304 [43/349] for code: VIP1219
+2026-12-19 09:58:52 - 177889304 - Result: Requires in-game purchase
+2026-12-19 09:58:53 - Processing K1266-178003863 [44/349] for code: VIP1219
+2026-12-19 09:58:53 - 178003863 - Result: Requires in-game purchase
+2026-12-19 09:58:54 - Processing K1266-178167737 [45/349] for code: VIP1219
+2026-12-19 09:58:54 - 178167737 - Result: Requires in-game purchase
+2026-12-19 09:58:56 - Processing K1266-178282383 [46/349] for code: VIP1219
+2026-12-19 09:58:56 - 178282383 - Result: Requires in-game purchase
+2026-12-19 09:58:57 - Processing K1266-178298638 [47/349] for code: VIP1219
+2026-12-19 09:58:57 - 178298638 - Result: Already redeemed
+2026-12-19 09:58:58 - Processing K1266-178298685 [48/349] for code: VIP1219
+2026-12-19 09:58:58 - 178298685 - Result: Requires in-game purchase
+2026-12-19 09:59:00 - Processing K1266-178828379 [49/349] for code: VIP1219
+2026-12-19 09:59:00 - 178828379 - Result: Requires in-game purchase
+2026-12-19 09:59:01 - Processing K1266-178872530 [50/349] for code: VIP1219
+2026-12-19 09:59:01 - 178872530 - Result: Requires in-game purchase
+2026-12-19 09:59:02 - Processing K1266-179107716 [51/349] for code: VIP1219
+2026-12-19 09:59:02 - 179107716 - Result: Requires in-game purchase
+2026-12-19 09:59:03 - Processing K1266-179216885 [52/349] for code: VIP1219
+2026-12-19 09:59:03 - 179216885 - Result: Requires in-game purchase
+2026-12-19 09:59:05 - Processing K1266-179515454 [53/349] for code: VIP1219
+2026-12-19 09:59:05 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:59:09 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:59:17 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 09:59:29 - 179515454 - Result: Redemption request failed
+2026-12-19 09:59:30 - Processing K1266-179675357 [54/349] for code: VIP1219
+2026-12-19 09:59:30 - 179675357 - Result: Requires in-game purchase
+2026-12-19 09:59:31 - Processing K1266-179691958 [55/349] for code: VIP1219
+2026-12-19 09:59:32 - 179691958 - Result: Requires in-game purchase
+2026-12-19 09:59:33 - Processing K1266-179937381 [56/349] for code: VIP1219
+2026-12-19 09:59:33 - 179937381 - Result: Successfully redeemed
+2026-12-19 09:59:34 - Processing K1266-180084701 [57/349] for code: VIP1219
+2026-12-19 09:59:34 - 180084701 - Result: Requires in-game purchase
+2026-12-19 09:59:35 - Processing K1266-180347034 [58/349] for code: VIP1219
+2026-12-19 09:59:35 - 180347034 - Result: Already redeemed
+2026-12-19 09:59:37 - Processing K1266-180368647 [59/349] for code: VIP1219
+2026-12-19 09:59:37 - 180368647 - Result: Requires in-game purchase
+2026-12-19 09:59:38 - Processing K1266-180369159 [60/349] for code: VIP1219
+2026-12-19 09:59:38 - 180369159 - Result: Requires in-game purchase
+2026-12-19 09:59:39 - Processing K1266-180385375 [61/349] for code: VIP1219
+2026-12-19 09:59:39 - 180385375 - Result: Requires in-game purchase
+2026-12-19 09:59:40 - Processing K1266-180385792 [62/349] for code: VIP1219
+2026-12-19 09:59:41 - 180385792 - Result: Successfully redeemed
+2026-12-19 09:59:42 - Processing K1266-180418498 [63/349] for code: VIP1219
+2026-12-19 09:59:42 - 180418498 - Result: Requires in-game purchase
+2026-12-19 09:59:43 - Processing K1266-180434357 [64/349] for code: VIP1219
+2026-12-19 09:59:43 - 180434357 - Result: Requires in-game purchase
+2026-12-19 09:59:44 - Processing K1266-180451010 [65/349] for code: VIP1219
+2026-12-19 09:59:45 - 180451010 - Result: Requires in-game purchase
+2026-12-19 09:59:46 - Processing K1266-180483302 [66/349] for code: VIP1219
+2026-12-19 09:59:46 - 180483302 - Result: Requires in-game purchase
+2026-12-19 09:59:47 - Processing K1266-180516559 [67/349] for code: VIP1219
+2026-12-19 09:59:47 - 180516559 - Result: Requires in-game purchase
+2026-12-19 09:59:48 - Processing K1266-180565782 [68/349] for code: VIP1219
+2026-12-19 09:59:49 - 180565782 - Result: Requires in-game purchase
+2026-12-19 09:59:50 - Processing K1266-180581975 [69/349] for code: VIP1219
+2026-12-19 09:59:50 - 180581975 - Result: Requires in-game purchase
+2026-12-19 09:59:51 - Processing K1266-180582116 [70/349] for code: VIP1219
+2026-12-19 09:59:51 - 180582116 - Result: Requires in-game purchase
+2026-12-19 09:59:52 - Processing K1266-180588134 [71/349] for code: VIP1219
+2026-12-19 09:59:52 - 180588134 - Result: Requires in-game purchase
+2026-12-19 09:59:54 - Processing K1266-180598416 [72/349] for code: VIP1219
+2026-12-19 09:59:54 - 180598416 - Result: Requires in-game purchase
+2026-12-19 09:59:55 - Processing K1266-180614319 [73/349] for code: VIP1219
+2026-12-19 09:59:55 - 180614319 - Result: Requires in-game purchase
+2026-12-19 09:59:56 - Processing K1266-180636958 [74/349] for code: VIP1219
+2026-12-19 09:59:56 - 180636958 - Result: Requires in-game purchase
+2026-12-19 09:59:58 - Processing K1266-180647291 [75/349] for code: VIP1219
+2026-12-19 09:59:58 - 180647291 - Result: Requires in-game purchase
+2026-12-19 09:59:59 - Processing K1266-180647824 [76/349] for code: VIP1219
+2026-12-19 09:59:59 - 180647824 - Result: Requires in-game purchase
+2026-12-19 10:00:00 - Processing K1266-180669914 [77/349] for code: VIP1219
+2026-12-19 10:00:00 - 180669914 - Result: Requires in-game purchase
+2026-12-19 10:00:02 - Processing K1266-180696652 [78/349] for code: VIP1219
+2026-12-19 10:00:02 - 180696652 - Result: Requires in-game purchase
+2026-12-19 10:00:03 - Processing K1266-180729920 [79/349] for code: VIP1219
+2026-12-19 10:00:03 - 180729920 - Result: Requires in-game purchase
+2026-12-19 10:00:04 - Processing K1266-180778760 [80/349] for code: VIP1219
+2026-12-19 10:00:04 - 180778760 - Result: Successfully redeemed
+2026-12-19 10:00:05 - Processing K1266-180779049 [81/349] for code: VIP1219
+2026-12-19 10:00:06 - 180779049 - Result: Requires in-game purchase
+2026-12-19 10:00:07 - Processing K1266-180827986 [82/349] for code: VIP1219
+2026-12-19 10:00:07 - 180827986 - Result: Requires in-game purchase
+2026-12-19 10:00:08 - Processing K1266-180893684 [83/349] for code: VIP1219
+2026-12-19 10:00:08 - 180893684 - Result: Requires in-game purchase
+2026-12-19 10:00:09 - Processing K1266-180893765 [84/349] for code: VIP1219
+2026-12-19 10:00:09 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:00:14 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:00:22 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:00:34 - 180893765 - Result: Redemption request failed
+2026-12-19 10:00:35 - Processing K1266-180909451 [85/349] for code: VIP1219
+2026-12-19 10:00:35 - 180909451 - Result: Requires in-game purchase
+2026-12-19 10:00:36 - Processing K1266-180959009 [86/349] for code: VIP1219
+2026-12-19 10:00:36 - 180959009 - Result: Requires in-game purchase
+2026-12-19 10:00:37 - Processing K1266-180975047 [87/349] for code: VIP1219
+2026-12-19 10:00:37 - 180975047 - Result: Requires in-game purchase
+2026-12-19 10:00:39 - Processing K1266-180975180 [88/349] for code: VIP1219
+2026-12-19 10:00:39 - 180975180 - Result: Requires in-game purchase
+2026-12-19 10:00:40 - Processing K1266-181008488 [89/349] for code: VIP1219
+2026-12-19 10:00:40 - 181008488 - Result: Requires in-game purchase
+2026-12-19 10:00:41 - Processing K1266-181024577 [90/349] for code: VIP1219
+2026-12-19 10:00:41 - 181024577 - Result: Requires in-game purchase
+2026-12-19 10:00:43 - Processing K1266-181090100 [91/349] for code: VIP1219
+2026-12-19 10:00:43 - 181090100 - Result: Requires in-game purchase
+2026-12-19 10:00:44 - Processing K1266-181106609 [92/349] for code: VIP1219
+2026-12-19 10:00:44 - 181106609 - Result: Requires in-game purchase
+2026-12-19 10:00:46 - Processing K1266-181122260 [93/349] for code: VIP1219
+2026-12-19 10:00:46 - 181122260 - Result: Requires in-game purchase
+2026-12-19 10:00:47 - Processing K1266-181128922 [94/349] for code: VIP1219
+2026-12-19 10:00:47 - 181128922 - Result: Requires in-game purchase
+2026-12-19 10:00:49 - Processing K1266-181139114 [95/349] for code: VIP1219
+2026-12-19 10:00:49 - 181139114 - Result: Requires in-game purchase
+2026-12-19 10:00:50 - Processing K1266-181171461 [96/349] for code: VIP1219
+2026-12-19 10:00:50 - 181171461 - Result: Requires in-game purchase
+2026-12-19 10:00:51 - Processing K1266-181335322 [97/349] for code: VIP1219
+2026-12-19 10:00:51 - 181335322 - Result: Requires in-game purchase
+2026-12-19 10:00:52 - Processing K1266-181340930 [98/349] for code: VIP1219
+2026-12-19 10:00:52 - 181340930 - Result: Requires in-game purchase
+2026-12-19 10:00:54 - Processing K1266-181351852 [99/349] for code: VIP1219
+2026-12-19 10:00:54 - 181351852 - Result: Requires in-game purchase
+2026-12-19 10:00:55 - Processing K1266-181374419 [100/349] for code: VIP1219
+2026-12-19 10:00:55 - 181374419 - Result: Requires in-game purchase
+2026-12-19 10:00:56 - Processing K1266-181384836 [101/349] for code: VIP1219
+2026-12-19 10:00:57 - 181384836 - Result: Requires in-game purchase
+2026-12-19 10:00:58 - Processing K1266-181385198 [102/349] for code: VIP1219
+2026-12-19 10:00:58 - 181385198 - Result: Already redeemed
+2026-12-19 10:00:59 - Processing K1266-181401589 [103/349] for code: VIP1219
+2026-12-19 10:00:59 - 181401589 - Result: Requires in-game purchase
+2026-12-19 10:01:00 - Processing K1266-181407057 [104/349] for code: VIP1219
+2026-12-19 10:01:00 - 181407057 - Result: Requires in-game purchase
+2026-12-19 10:01:02 - Processing K1266-181433954 [105/349] for code: VIP1219
+2026-12-19 10:01:02 - 181433954 - Result: Requires in-game purchase
+2026-12-19 10:01:03 - Processing K1266-181466879 [106/349] for code: VIP1219
+2026-12-19 10:01:03 - 181466879 - Result: Requires in-game purchase
+2026-12-19 10:01:04 - Processing K1266-181482560 [107/349] for code: VIP1219
+2026-12-19 10:01:05 - 181482560 - Result: Requires in-game purchase
+2026-12-19 10:01:06 - Processing K1266-181515253 [108/349] for code: VIP1219
+2026-12-19 10:01:06 - 181515253 - Result: Requires in-game purchase
+2026-12-19 10:01:07 - Processing K1266-181516335 [109/349] for code: VIP1219
+2026-12-19 10:01:07 - 181516335 - Result: Requires in-game purchase
+2026-12-19 10:01:08 - Processing K1266-181521367 [110/349] for code: VIP1219
+2026-12-19 10:01:09 - 181521367 - Result: Requires in-game purchase
+2026-12-19 10:01:10 - Processing K1266-181531678 [111/349] for code: VIP1219
+2026-12-19 10:01:10 - 181531678 - Result: Requires in-game purchase
+2026-12-19 10:01:11 - Processing K1266-181548141 [112/349] for code: VIP1219
+2026-12-19 10:01:11 - 181548141 - Result: Requires in-game purchase
+2026-12-19 10:01:13 - Processing K1266-181614011 [113/349] for code: VIP1219
+2026-12-19 10:01:13 - 181614011 - Result: Requires in-game purchase
+2026-12-19 10:01:14 - Processing K1266-181663028 [114/349] for code: VIP1219
+2026-12-19 10:01:14 - 181663028 - Result: Requires in-game purchase
+2026-12-19 10:01:16 - Processing K1266-181712653 [115/349] for code: VIP1219
+2026-12-19 10:01:16 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:01:20 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:01:28 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:01:40 - 181712653 - Result: Redemption request failed
+2026-12-19 10:01:41 - Processing K1266-181728933 [116/349] for code: VIP1219
+2026-12-19 10:01:41 - 181728933 - Result: Requires in-game purchase
+2026-12-19 10:01:43 - Processing K1266-181734398 [117/349] for code: VIP1219
+2026-12-19 10:01:43 - 181734398 - Result: Requires in-game purchase
+2026-12-19 10:01:44 - Processing K1266-181761437 [118/349] for code: VIP1219
+2026-12-19 10:01:44 - 181761437 - Result: Requires in-game purchase
+2026-12-19 10:01:45 - Processing K1266-181794115 [119/349] for code: VIP1219
+2026-12-19 10:01:45 - 181794115 - Result: Requires in-game purchase
+2026-12-19 10:01:47 - Processing K1266-181816445 [120/349] for code: VIP1219
+2026-12-19 10:01:47 - 181816445 - Result: Requires in-game purchase
+2026-12-19 10:01:48 - Processing K1266-181859892 [121/349] for code: VIP1219
+2026-12-19 10:01:48 - 181859892 - Result: Requires in-game purchase
+2026-12-19 10:01:49 - Processing K1266-181859948 [122/349] for code: VIP1219
+2026-12-19 10:01:50 - 181859948 - Result: Requires in-game purchase
+2026-12-19 10:01:51 - Processing K1266-181860336 [123/349] for code: VIP1219
+2026-12-19 10:01:51 - 181860336 - Result: Requires in-game purchase
+2026-12-19 10:01:52 - Processing K1266-181882185 [124/349] for code: VIP1219
+2026-12-19 10:01:52 - 181882185 - Result: Requires in-game purchase
+2026-12-19 10:01:54 - Processing K1266-181892750 [125/349] for code: VIP1219
+2026-12-19 10:01:54 - 181892750 - Result: Requires in-game purchase
+2026-12-19 10:01:55 - Processing K1266-181941995 [126/349] for code: VIP1219
+2026-12-19 10:01:55 - 181941995 - Result: Requires in-game purchase
+2026-12-19 10:01:57 - Processing K1266-181958341 [127/349] for code: VIP1219
+2026-12-19 10:01:57 - 181958341 - Result: Requires in-game purchase
+2026-12-19 10:01:58 - Processing K1266-181958534 [128/349] for code: VIP1219
+2026-12-19 10:01:58 - 181958534 - Result: Requires in-game purchase
+2026-12-19 10:02:00 - Processing K1266-182007379 [129/349] for code: VIP1219
+2026-12-19 10:02:00 - 182007379 - Result: Requires in-game purchase
+2026-12-19 10:02:01 - Processing K1266-182013382 [130/349] for code: VIP1219
+2026-12-19 10:02:01 - 182013382 - Result: Requires in-game purchase
+2026-12-19 10:02:03 - Processing K1266-182022970 [131/349] for code: VIP1219
+2026-12-19 10:02:03 - 182022970 - Result: Requires in-game purchase
+2026-12-19 10:02:04 - Processing K1266-182046115 [132/349] for code: VIP1219
+2026-12-19 10:02:04 - 182046115 - Result: Requires in-game purchase
+2026-12-19 10:02:05 - Processing K1266-182072645 [133/349] for code: VIP1219
+2026-12-19 10:02:05 - 182072645 - Result: Requires in-game purchase
+2026-12-19 10:02:06 - Processing K1266-182138227 [134/349] for code: VIP1219
+2026-12-19 10:02:07 - 182138227 - Result: Requires in-game purchase
+2026-12-19 10:02:08 - Processing K1266-182144355 [135/349] for code: VIP1219
+2026-12-19 10:02:08 - 182144355 - Result: Requires in-game purchase
+2026-12-19 10:02:09 - Processing K1266-182203508 [136/349] for code: VIP1219
+2026-12-19 10:02:09 - 182203508 - Result: Requires in-game purchase
+2026-12-19 10:02:11 - Processing K1266-182203900 [137/349] for code: VIP1219
+2026-12-19 10:02:11 - 182203900 - Result: Requires in-game purchase
+2026-12-19 10:02:12 - Processing K1266-182203950 [138/349] for code: VIP1219
+2026-12-19 10:02:12 - 182203950 - Result: Requires in-game purchase
+2026-12-19 10:02:14 - Processing K1266-182220426 [139/349] for code: VIP1219
+2026-12-19 10:02:14 - 182220426 - Result: Successfully redeemed
+2026-12-19 10:02:15 - Processing K1266-182220585 [140/349] for code: VIP1219
+2026-12-19 10:02:15 - 182220585 - Result: Requires in-game purchase
+2026-12-19 10:02:17 - Processing K1266-182269737 [141/349] for code: VIP1219
+2026-12-19 10:02:17 - 182269737 - Result: Requires in-game purchase
+2026-12-19 10:02:18 - Processing K1266-182286440 [142/349] for code: VIP1219
+2026-12-19 10:02:18 - 182286440 - Result: Requires in-game purchase
+2026-12-19 10:02:19 - Processing K1266-182302366 [143/349] for code: VIP1219
+2026-12-19 10:02:19 - 182302366 - Result: Requires in-game purchase
+2026-12-19 10:02:20 - Processing K1266-182318888 [144/349] for code: VIP1219
+2026-12-19 10:02:20 - 182318888 - Result: Requires in-game purchase
+2026-12-19 10:02:21 - Processing K1266-182318938 [145/349] for code: VIP1219
+2026-12-19 10:02:21 - 182318938 - Result: Requires in-game purchase
+2026-12-19 10:02:23 - Processing K1266-182318966 [146/349] for code: VIP1219
+2026-12-19 10:02:23 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:02:27 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:02:35 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:02:47 - 182318966 - Result: Redemption request failed
+2026-12-19 10:02:48 - Processing K1266-182318992 [147/349] for code: VIP1219
+2026-12-19 10:02:48 - 182318992 - Result: Requires in-game purchase
+2026-12-19 10:02:50 - Processing K1266-182334781 [148/349] for code: VIP1219
+2026-12-19 10:02:50 - 182334781 - Result: Requires in-game purchase
+2026-12-19 10:02:51 - Processing K1266-182335566 [149/349] for code: VIP1219
+2026-12-19 10:02:51 - 182335566 - Result: Requires in-game purchase
+2026-12-19 10:02:53 - Processing K1266-182351447 [150/349] for code: VIP1219
+2026-12-19 10:02:53 - 182351447 - Result: Requires in-game purchase
+2026-12-19 10:02:54 - Processing K1266-182390223 [151/349] for code: VIP1219
+2026-12-19 10:02:54 - 182390223 - Result: Requires in-game purchase
+2026-12-19 10:02:55 - Processing K1266-182400586 [152/349] for code: VIP1219
+2026-12-19 10:02:55 - 182400586 - Result: Requires in-game purchase
+2026-12-19 10:02:56 - Processing K1266-182449206 [153/349] for code: VIP1219
+2026-12-19 10:02:57 - 182449206 - Result: Requires in-game purchase
+2026-12-19 10:02:58 - Processing K1266-182450074 [154/349] for code: VIP1219
+2026-12-19 10:02:58 - 182450074 - Result: Requires in-game purchase
+2026-12-19 10:02:59 - Processing K1266-182472038 [155/349] for code: VIP1219
+2026-12-19 10:02:59 - 182472038 - Result: Requires in-game purchase
+2026-12-19 10:03:00 - Processing K1266-182488759 [156/349] for code: VIP1219
+2026-12-19 10:03:00 - 182488759 - Result: Requires in-game purchase
+2026-12-19 10:03:01 - Processing K1266-182531700 [157/349] for code: VIP1219
+2026-12-19 10:03:02 - 182531700 - Result: Requires in-game purchase
+2026-12-19 10:03:03 - Processing K1266-182646613 [158/349] for code: VIP1219
+2026-12-19 10:03:03 - 182646613 - Result: Already redeemed
+2026-12-19 10:03:04 - Processing K1266-182668737 [159/349] for code: VIP1219
+2026-12-19 10:03:04 - 182668737 - Result: Requires in-game purchase
+2026-12-19 10:03:06 - Processing K1266-182679587 [160/349] for code: VIP1219
+2026-12-19 10:03:06 - 182679587 - Result: Requires in-game purchase
+2026-12-19 10:03:07 - Processing K1266-182717899 [161/349] for code: VIP1219
+2026-12-19 10:03:07 - 182717899 - Result: Requires in-game purchase
+2026-12-19 10:03:09 - Processing K1266-182767010 [162/349] for code: VIP1219
+2026-12-19 10:03:09 - 182767010 - Result: Requires in-game purchase
+2026-12-19 10:03:10 - Processing K1266-182810221 [163/349] for code: VIP1219
+2026-12-19 10:03:10 - 182810221 - Result: Requires in-game purchase
+2026-12-19 10:03:11 - Processing K1266-182842833 [164/349] for code: VIP1219
+2026-12-19 10:03:11 - 182842833 - Result: Requires in-game purchase
+2026-12-19 10:03:12 - Processing K1266-182848942 [165/349] for code: VIP1219
+2026-12-19 10:03:12 - 182848942 - Result: Requires in-game purchase
+2026-12-19 10:03:13 - Processing K1266-182849233 [166/349] for code: VIP1219
+2026-12-19 10:03:13 - 182849233 - Result: Requires in-game purchase
+2026-12-19 10:03:14 - Processing K1266-182858998 [167/349] for code: VIP1219
+2026-12-19 10:03:15 - 182858998 - Result: Requires in-game purchase
+2026-12-19 10:03:16 - Processing K1266-182859667 [168/349] for code: VIP1219
+2026-12-19 10:03:16 - 182859667 - Result: Requires in-game purchase
+2026-12-19 10:03:17 - Processing K1266-182892217 [169/349] for code: VIP1219
+2026-12-19 10:03:17 - 182892217 - Result: Requires in-game purchase
+2026-12-19 10:03:18 - Processing K1266-182898057 [170/349] for code: VIP1219
+2026-12-19 10:03:18 - 182898057 - Result: Requires in-game purchase
+2026-12-19 10:03:20 - Processing K1266-182908483 [171/349] for code: VIP1219
+2026-12-19 10:03:20 - 182908483 - Result: Requires in-game purchase
+2026-12-19 10:03:21 - Processing K1266-182941162 [172/349] for code: VIP1219
+2026-12-19 10:03:21 - 182941162 - Result: Requires in-game purchase
+2026-12-19 10:03:22 - Processing K1266-182941502 [173/349] for code: VIP1219
+2026-12-19 10:03:22 - 182941502 - Result: Requires in-game purchase
+2026-12-19 10:03:23 - Processing K1266-182957878 [174/349] for code: VIP1219
+2026-12-19 10:03:23 - 182957878 - Result: Requires in-game purchase
+2026-12-19 10:03:25 - Processing K1266-182990423 [175/349] for code: VIP1219
+2026-12-19 10:03:25 - 182990423 - Result: Requires in-game purchase
+2026-12-19 10:03:26 - Processing K1266-183028805 [176/349] for code: VIP1219
+2026-12-19 10:03:26 - 183028805 - Result: Requires in-game purchase
+2026-12-19 10:03:27 - Processing K1266-183029342 [177/349] for code: VIP1219
+2026-12-19 10:03:28 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:03:32 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:03:40 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:03:52 - 183029342 - Result: Redemption request failed
+2026-12-19 10:03:53 - Processing K1266-183039758 [178/349] for code: VIP1219
+2026-12-19 10:03:53 - 183039758 - Result: Requires in-game purchase
+2026-12-19 10:03:54 - Processing K1266-183072824 [179/349] for code: VIP1219
+2026-12-19 10:03:54 - 183072824 - Result: Requires in-game purchase
+2026-12-19 10:03:56 - Processing K1266-183089209 [180/349] for code: VIP1219
+2026-12-19 10:03:56 - 183089209 - Result: Requires in-game purchase
+2026-12-19 10:03:57 - Processing K1266-183104870 [181/349] for code: VIP1219
+2026-12-19 10:03:57 - 183104870 - Result: Requires in-game purchase
+2026-12-19 10:03:58 - Processing K1266-183121113 [182/349] for code: VIP1219
+2026-12-19 10:03:58 - 183121113 - Result: Requires in-game purchase
+2026-12-19 10:04:00 - Processing K1266-183121451 [183/349] for code: VIP1219
+2026-12-19 10:04:00 - 183121451 - Result: Requires in-game purchase
+2026-12-19 10:04:01 - Processing K1266-183137287 [184/349] for code: VIP1219
+2026-12-19 10:04:01 - 183137287 - Result: Requires in-game purchase
+2026-12-19 10:04:02 - Processing K1266-183154303 [185/349] for code: VIP1219
+2026-12-19 10:04:02 - 183154303 - Result: Requires in-game purchase
+2026-12-19 10:04:04 - Processing K1266-183154798 [186/349] for code: VIP1219
+2026-12-19 10:04:04 - 183154798 - Result: Requires in-game purchase
+2026-12-19 10:04:05 - Processing K1266-183170657 [187/349] for code: VIP1219
+2026-12-19 10:04:05 - 183170657 - Result: Requires in-game purchase
+2026-12-19 10:04:06 - Processing K1266-183219343 [188/349] for code: VIP1219
+2026-12-19 10:04:06 - 183219343 - Result: Requires in-game purchase
+2026-12-19 10:04:08 - Processing K1266-183285360 [189/349] for code: VIP1219
+2026-12-19 10:04:08 - 183285360 - Result: Requires in-game purchase
+2026-12-19 10:04:09 - Processing K1266-183317601 [190/349] for code: VIP1219
+2026-12-19 10:04:09 - 183317601 - Result: Requires in-game purchase
+2026-12-19 10:04:11 - Processing K1266-183350823 [191/349] for code: VIP1219
+2026-12-19 10:04:11 - 183350823 - Result: Requires in-game purchase
+2026-12-19 10:04:12 - Processing K1266-183366693 [192/349] for code: VIP1219
+2026-12-19 10:04:12 - 183366693 - Result: Requires in-game purchase
+2026-12-19 10:04:13 - Processing K1266-183367342 [193/349] for code: VIP1219
+2026-12-19 10:04:13 - 183367342 - Result: Requires in-game purchase
+2026-12-19 10:04:15 - Processing K1266-183383666 [194/349] for code: VIP1219
+2026-12-19 10:04:15 - 183383666 - Result: Requires in-game purchase
+2026-12-19 10:04:16 - Processing K1266-183384158 [195/349] for code: VIP1219
+2026-12-19 10:04:16 - 183384158 - Result: Requires in-game purchase
+2026-12-19 10:04:17 - Processing K1266-183455373 [196/349] for code: VIP1219
+2026-12-19 10:04:17 - 183455373 - Result: Requires in-game purchase
+2026-12-19 10:04:19 - Processing K1266-183498033 [197/349] for code: VIP1219
+2026-12-19 10:04:19 - 183498033 - Result: Requires in-game purchase
+2026-12-19 10:04:20 - Processing K1266-183531242 [198/349] for code: VIP1219
+2026-12-19 10:04:20 - 183531242 - Result: Requires in-game purchase
+2026-12-19 10:04:21 - Processing K1266-183563334 [199/349] for code: VIP1219
+2026-12-19 10:04:21 - 183563334 - Result: Requires in-game purchase
+2026-12-19 10:04:23 - Processing K1266-183579641 [200/349] for code: VIP1219
+2026-12-19 10:04:23 - 183579641 - Result: Requires in-game purchase
+2026-12-19 10:04:24 - Processing K1266-183602956 [201/349] for code: VIP1219
+2026-12-19 10:04:24 - 183602956 - Result: Requires in-game purchase
+2026-12-19 10:04:26 - Processing K1266-183635567 [202/349] for code: VIP1219
+2026-12-19 10:04:26 - 183635567 - Result: Requires in-game purchase
+2026-12-19 10:04:27 - Processing K1266-183662249 [203/349] for code: VIP1219
+2026-12-19 10:04:27 - 183662249 - Result: Requires in-game purchase
+2026-12-19 10:04:28 - Processing K1266-183678347 [204/349] for code: VIP1219
+2026-12-19 10:04:28 - 183678347 - Result: Requires in-game purchase
+2026-12-19 10:04:30 - Processing K1266-183695044 [205/349] for code: VIP1219
+2026-12-19 10:04:30 - 183695044 - Result: Requires in-game purchase
+2026-12-19 10:04:31 - Processing K1266-183744074 [206/349] for code: VIP1219
+2026-12-19 10:04:31 - 183744074 - Result: Requires in-game purchase
+2026-12-19 10:04:33 - Processing K1266-183760133 [207/349] for code: VIP1219
+2026-12-19 10:04:33 - 183760133 - Result: Requires in-game purchase
+2026-12-19 10:04:34 - Processing K1266-183776526 [208/349] for code: VIP1219
+2026-12-19 10:04:34 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:04:38 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:04:46 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:04:58 - 183776526 - Result: Redemption request failed
+2026-12-19 10:05:00 - Processing K1266-183799231 [209/349] for code: VIP1219
+2026-12-19 10:05:00 - 183799231 - Result: Requires in-game purchase
+2026-12-19 10:05:01 - Processing K1266-183809202 [210/349] for code: VIP1219
+2026-12-19 10:05:01 - 183809202 - Result: Requires in-game purchase
+2026-12-19 10:05:02 - Processing K1266-183826046 [211/349] for code: VIP1219
+2026-12-19 10:05:03 - 183826046 - Result: Requires in-game purchase
+2026-12-19 10:05:04 - Processing K1266-183826363 [212/349] for code: VIP1219
+2026-12-19 10:05:04 - 183826363 - Result: Requires in-game purchase
+2026-12-19 10:05:05 - Processing K1266-183842707 [213/349] for code: VIP1219
+2026-12-19 10:05:05 - 183842707 - Result: Requires in-game purchase
+2026-12-19 10:05:06 - Processing K1266-183864332 [214/349] for code: VIP1219
+2026-12-19 10:05:07 - 183864332 - Result: Requires in-game purchase
+2026-12-19 10:05:08 - Processing K1266-183897678 [215/349] for code: VIP1219
+2026-12-19 10:05:08 - 183897678 - Result: Requires in-game purchase
+2026-12-19 10:05:09 - Processing K1266-183907791 [216/349] for code: VIP1219
+2026-12-19 10:05:09 - 183907791 - Result: Requires in-game purchase
+2026-12-19 10:05:11 - Processing K1266-183907855 [217/349] for code: VIP1219
+2026-12-19 10:05:11 - 183907855 - Result: Requires in-game purchase
+2026-12-19 10:05:12 - Processing K1266-183924658 [218/349] for code: VIP1219
+2026-12-19 10:05:12 - 183924658 - Result: Successfully redeemed
+2026-12-19 10:05:13 - Processing K1266-183924660 [219/349] for code: VIP1219
+2026-12-19 10:05:13 - 183924660 - Result: Requires in-game purchase
+2026-12-19 10:05:15 - Processing K1266-183940809 [220/349] for code: VIP1219
+2026-12-19 10:05:15 - 183940809 - Result: Successfully redeemed
+2026-12-19 10:05:16 - Processing K1266-183940867 [221/349] for code: VIP1219
+2026-12-19 10:05:16 - 183940867 - Result: Requires in-game purchase
+2026-12-19 10:05:18 - Processing K1266-183946385 [222/349] for code: VIP1219
+2026-12-19 10:05:18 - 183946385 - Result: Requires in-game purchase
+2026-12-19 10:05:19 - Processing K1266-183946804 [223/349] for code: VIP1219
+2026-12-19 10:05:19 - 183946804 - Result: Requires in-game purchase
+2026-12-19 10:05:21 - Processing K1266-183973904 [224/349] for code: VIP1219
+2026-12-19 10:05:21 - 183973904 - Result: Requires in-game purchase
+2026-12-19 10:05:22 - Processing K1266-183996371 [225/349] for code: VIP1219
+2026-12-19 10:05:22 - 183996371 - Result: Requires in-game purchase
+2026-12-19 10:05:23 - Processing K1266-184005794 [226/349] for code: VIP1219
+2026-12-19 10:05:23 - 184005794 - Result: Requires in-game purchase
+2026-12-19 10:05:25 - Processing K1266-184038545 [227/349] for code: VIP1219
+2026-12-19 10:05:25 - 184038545 - Result: Requires in-game purchase
+2026-12-19 10:05:26 - Processing K1266-184071743 [228/349] for code: VIP1219
+2026-12-19 10:05:26 - 184071743 - Result: Requires in-game purchase
+2026-12-19 10:05:27 - Processing K1266-184088377 [229/349] for code: VIP1219
+2026-12-19 10:05:27 - 184088377 - Result: Requires in-game purchase
+2026-12-19 10:05:28 - Processing K1266-184137674 [230/349] for code: VIP1219
+2026-12-19 10:05:28 - 184137674 - Result: Requires in-game purchase
+2026-12-19 10:05:30 - Processing K1266-184153916 [231/349] for code: VIP1219
+2026-12-19 10:05:30 - 184153916 - Result: Requires in-game purchase
+2026-12-19 10:05:31 - Processing K1266-184159552 [232/349] for code: VIP1219
+2026-12-19 10:05:31 - 184159552 - Result: Requires in-game purchase
+2026-12-19 10:05:32 - Processing K1266-184169916 [233/349] for code: VIP1219
+2026-12-19 10:05:32 - 184169916 - Result: Requires in-game purchase
+2026-12-19 10:05:34 - Processing K1266-184170263 [234/349] for code: VIP1219
+2026-12-19 10:05:34 - 184170263 - Result: Requires in-game purchase
+2026-12-19 10:05:35 - Processing K1266-184175883 [235/349] for code: VIP1219
+2026-12-19 10:05:36 - 184175883 - Result: Requires in-game purchase
+2026-12-19 10:05:37 - Processing K1266-184186546 [236/349] for code: VIP1219
+2026-12-19 10:05:37 - 184186546 - Result: Requires in-game purchase
+2026-12-19 10:05:38 - Processing K1266-184202442 [237/349] for code: VIP1219
+2026-12-19 10:05:39 - 184202442 - Result: Requires in-game purchase
+2026-12-19 10:05:40 - Processing K1266-184202684 [238/349] for code: VIP1219
+2026-12-19 10:05:40 - 184202684 - Result: Requires in-game purchase
+2026-12-19 10:05:41 - Processing K1266-184219240 [239/349] for code: VIP1219
+2026-12-19 10:05:42 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:05:46 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:05:54 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:06:06 - 184219240 - Result: Redemption request failed
+2026-12-19 10:06:07 - Processing K1266-184235170 [240/349] for code: VIP1219
+2026-12-19 10:06:07 - 184235170 - Result: Requires in-game purchase
+2026-12-19 10:06:09 - Processing K1266-184252103 [241/349] for code: VIP1219
+2026-12-19 10:06:09 - 184252103 - Result: Already redeemed
+2026-12-19 10:06:10 - Processing K1266-184257548 [242/349] for code: VIP1219
+2026-12-19 10:06:10 - 184257548 - Result: Requires in-game purchase
+2026-12-19 10:06:11 - Processing K1266-184268236 [243/349] for code: VIP1219
+2026-12-19 10:06:11 - 184268236 - Result: Requires in-game purchase
+2026-12-19 10:06:13 - Processing K1266-184268332 [244/349] for code: VIP1219
+2026-12-19 10:06:13 - 184268332 - Result: Requires in-game purchase
+2026-12-19 10:06:14 - Processing K1266-184300583 [245/349] for code: VIP1219
+2026-12-19 10:06:14 - 184300583 - Result: Requires in-game purchase
+2026-12-19 10:06:15 - Processing K1266-184301120 [246/349] for code: VIP1219
+2026-12-19 10:06:15 - 184301120 - Result: Requires in-game purchase
+2026-12-19 10:06:17 - Processing K1266-184301482 [247/349] for code: VIP1219
+2026-12-19 10:06:17 - 184301482 - Result: Requires in-game purchase
+2026-12-19 10:06:18 - Processing K1266-184306709 [248/349] for code: VIP1219
+2026-12-19 10:06:18 - 184306709 - Result: Requires in-game purchase
+2026-12-19 10:06:20 - Processing K1266-184323165 [249/349] for code: VIP1219
+2026-12-19 10:06:20 - 184323165 - Result: Requires in-game purchase
+2026-12-19 10:06:21 - Processing K1266-184334160 [250/349] for code: VIP1219
+2026-12-19 10:06:21 - 184334160 - Result: Requires in-game purchase
+2026-12-19 10:06:22 - Processing K1266-184334326 [251/349] for code: VIP1219
+2026-12-19 10:06:22 - 184334326 - Result: Requires in-game purchase
+2026-12-19 10:06:23 - Processing K1266-184355782 [252/349] for code: VIP1219
+2026-12-19 10:06:23 - 184355782 - Result: Requires in-game purchase
+2026-12-19 10:06:25 - Processing K1266-184355850 [253/349] for code: VIP1219
+2026-12-19 10:06:25 - 184355850 - Result: Requires in-game purchase
+2026-12-19 10:06:26 - Processing K1266-184366301 [254/349] for code: VIP1219
+2026-12-19 10:06:26 - 184366301 - Result: Requires in-game purchase
+2026-12-19 10:06:28 - Processing K1266-184366770 [255/349] for code: VIP1219
+2026-12-19 10:06:28 - 184366770 - Result: Requires in-game purchase
+2026-12-19 10:06:29 - Processing K1266-184382529 [256/349] for code: VIP1219
+2026-12-19 10:06:29 - 184382529 - Result: Requires in-game purchase
+2026-12-19 10:06:31 - Processing K1266-184398957 [257/349] for code: VIP1219
+2026-12-19 10:06:31 - 184398957 - Result: Requires in-game purchase
+2026-12-19 10:06:32 - Processing K1266-184448668 [258/349] for code: VIP1219
+2026-12-19 10:06:32 - 184448668 - Result: Requires in-game purchase
+2026-12-19 10:06:33 - Processing K1266-184481446 [259/349] for code: VIP1219
+2026-12-19 10:06:33 - 184481446 - Result: Requires in-game purchase
+2026-12-19 10:06:35 - Processing K1266-184497430 [260/349] for code: VIP1219
+2026-12-19 10:06:35 - 184497430 - Result: Requires in-game purchase
+2026-12-19 10:06:36 - Processing K1266-185033617 [261/349] for code: VIP1219
+2026-12-19 10:06:36 - 185033617 - Result: Requires in-game purchase
+2026-12-19 10:06:37 - Processing K1266-185122678 [262/349] for code: VIP1219
+2026-12-19 10:06:37 - 185122678 - Result: Requires in-game purchase
+2026-12-19 10:06:39 - Processing K1266-185164978 [263/349] for code: VIP1219
+2026-12-19 10:06:39 - 185164978 - Result: Requires in-game purchase
+2026-12-19 10:06:40 - Processing K1266-185214402 [264/349] for code: VIP1219
+2026-12-19 10:06:40 - 185214402 - Result: Requires in-game purchase
+2026-12-19 10:06:42 - Processing K1266-185284726 [265/349] for code: VIP1219
+2026-12-19 10:06:42 - 185284726 - Result: Requires in-game purchase
+2026-12-19 10:06:43 - Processing K1266-185410447 [266/349] for code: VIP1219
+2026-12-19 10:06:43 - 185410447 - Result: Requires in-game purchase
+2026-12-19 10:06:44 - Processing K1266-185480245 [267/349] for code: VIP1219
+2026-12-19 10:06:44 - 185480245 - Result: Requires in-game purchase
+2026-12-19 10:06:46 - Processing K1266-185673013 [268/349] for code: VIP1219
+2026-12-19 10:06:46 - 185673013 - Result: Requires in-game purchase
+2026-12-19 10:06:47 - Processing K1266-185918037 [269/349] for code: VIP1219
+2026-12-19 10:06:47 - 185918037 - Result: Requires in-game purchase
+2026-12-19 10:06:48 - Processing K1266-186458869 [270/349] for code: VIP1219
+2026-12-19 10:06:48 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:06:52 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:07:00 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:07:12 - 186458869 - Result: Redemption request failed
+2026-12-19 10:07:14 - Processing K1266-186459593 [271/349] for code: VIP1219
+2026-12-19 10:07:14 - 186459593 - Result: Requires in-game purchase
+2026-12-19 10:07:15 - Processing K1266-186524489 [272/349] for code: VIP1219
+2026-12-19 10:07:15 - 186524489 - Result: Requires in-game purchase
+2026-12-19 10:07:16 - Processing K1266-186672006 [273/349] for code: VIP1219
+2026-12-19 10:07:16 - 186672006 - Result: Requires in-game purchase
+2026-12-19 10:07:18 - Processing K1266-186966675 [274/349] for code: VIP1219
+2026-12-19 10:07:18 - 186966675 - Result: Requires in-game purchase
+2026-12-19 10:07:19 - Processing K1266-186967524 [275/349] for code: VIP1219
+2026-12-19 10:07:19 - 186967524 - Result: Requires in-game purchase
+2026-12-19 10:07:21 - Processing K1266-187028067 [276/349] for code: VIP1219
+2026-12-19 10:07:21 - 187028067 - Result: Requires in-game purchase
+2026-12-19 10:07:22 - Processing K1266-187102768 [277/349] for code: VIP1219
+2026-12-19 10:07:22 - 187102768 - Result: Requires in-game purchase
+2026-12-19 10:07:23 - Processing K1266-187115851 [278/349] for code: VIP1219
+2026-12-19 10:07:23 - 187115851 - Result: Requires in-game purchase
+2026-12-19 10:07:24 - Processing K1266-187213112 [279/349] for code: VIP1219
+2026-12-19 10:07:24 - 187213112 - Result: Requires in-game purchase
+2026-12-19 10:07:26 - Processing K1266-187409290 [280/349] for code: VIP1219
+2026-12-19 10:07:26 - 187409290 - Result: Requires in-game purchase
+2026-12-19 10:07:27 - Processing K1266-187557134 [281/349] for code: VIP1219
+2026-12-19 10:07:27 - 187557134 - Result: Requires in-game purchase
+2026-12-19 10:07:28 - Processing K1266-187589555 [282/349] for code: VIP1219
+2026-12-19 10:07:29 - 187589555 - Result: Requires in-game purchase
+2026-12-19 10:07:30 - Processing K1266-187753702 [283/349] for code: VIP1219
+2026-12-19 10:07:30 - 187753702 - Result: Requires in-game purchase
+2026-12-19 10:07:31 - Processing K1266-187950439 [284/349] for code: VIP1219
+2026-12-19 10:07:31 - 187950439 - Result: Requires in-game purchase
+2026-12-19 10:07:32 - Processing K1266-188087741 [285/349] for code: VIP1219
+2026-12-19 10:07:33 - 188087741 - Result: Requires in-game purchase
+2026-12-19 10:07:34 - Processing K1266-188147152 [286/349] for code: VIP1219
+2026-12-19 10:07:34 - 188147152 - Result: Requires in-game purchase
+2026-12-19 10:07:35 - Processing K1266-188343144 [287/349] for code: VIP1219
+2026-12-19 10:07:35 - 188343144 - Result: Requires in-game purchase
+2026-12-19 10:07:36 - Processing K1266-188409270 [288/349] for code: VIP1219
+2026-12-19 10:07:37 - 188409270 - Result: Requires in-game purchase
+2026-12-19 10:07:38 - Processing K1266-188458046 [289/349] for code: VIP1219
+2026-12-19 10:07:38 - 188458046 - Result: Requires in-game purchase
+2026-12-19 10:07:40 - Processing K1266-188470196 [290/349] for code: VIP1219
+2026-12-19 10:07:40 - 188470196 - Result: Requires in-game purchase
+2026-12-19 10:07:41 - Processing K1266-188862376 [291/349] for code: VIP1219
+2026-12-19 10:07:41 - 188862376 - Result: Requires in-game purchase
+2026-12-19 10:07:42 - Processing K1266-189063297 [292/349] for code: VIP1219
+2026-12-19 10:07:42 - 189063297 - Result: Requires in-game purchase
+2026-12-19 10:07:43 - Processing K1266-189666103 [293/349] for code: VIP1219
+2026-12-19 10:07:43 - 189666103 - Result: Requires in-game purchase
+2026-12-19 10:07:45 - Processing K1266-190234418 [294/349] for code: VIP1219
+2026-12-19 10:07:45 - 190234418 - Result: Requires in-game purchase
+2026-12-19 10:07:46 - Processing K1266-190553232 [295/349] for code: VIP1219
+2026-12-19 10:07:46 - 190553232 - Result: Requires in-game purchase
+2026-12-19 10:07:47 - Processing K1266-190573918 [296/349] for code: VIP1219
+2026-12-19 10:07:47 - 190573918 - Result: Requires in-game purchase
+2026-12-19 10:07:49 - Processing K1266-192400838 [297/349] for code: VIP1219
+2026-12-19 10:07:49 - 192400838 - Result: Successfully redeemed
+2026-12-19 10:07:50 - Processing K1266-193616382 [298/349] for code: VIP1219
+2026-12-19 10:07:50 - 193616382 - Result: Requires in-game purchase
+2026-12-19 10:07:52 - Processing K1266-194020665 [299/349] for code: VIP1219
+2026-12-19 10:07:52 - 194020665 - Result: Requires in-game purchase
+2026-12-19 10:07:53 - Processing K1266-194962807 [300/349] for code: VIP1219
+2026-12-19 10:07:53 - 194962807 - Result: Requires in-game purchase
+2026-12-19 10:07:54 - Processing K1266-195609436 [301/349] for code: VIP1219
+2026-12-19 10:07:54 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:07:59 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:08:07 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:08:19 - 195609436 - Result: Redemption request failed
+2026-12-19 10:08:20 - Processing K1266-196209781 [302/349] for code: VIP1219
+2026-12-19 10:08:20 - 196209781 - Result: Requires in-game purchase
+2026-12-19 10:08:21 - Processing K1266-197077736 [303/349] for code: VIP1219
+2026-12-19 10:08:21 - 197077736 - Result: Requires in-game purchase
+2026-12-19 10:08:23 - Processing K1266-197748881 [304/349] for code: VIP1219
+2026-12-19 10:08:23 - 197748881 - Result: Requires in-game purchase
+2026-12-19 10:08:24 - Processing K1266-199766078 [305/349] for code: VIP1219
+2026-12-19 10:08:24 - 199766078 - Result: Requires in-game purchase
+2026-12-19 10:08:26 - Processing K1266-202789741 [306/349] for code: VIP1219
+2026-12-19 10:08:26 - 202789741 - Result: Requires in-game purchase
+2026-12-19 10:08:27 - Processing K1266-208469366 [307/349] for code: VIP1219
+2026-12-19 10:08:27 - 208469366 - Result: Requires in-game purchase
+2026-12-19 10:08:28 - Processing K1266-209741428 [308/349] for code: VIP1219
+2026-12-19 10:08:29 - 209741428 - Result: Requires in-game purchase
+2026-12-19 10:08:30 - Processing K1266-211074389 [309/349] for code: VIP1219
+2026-12-19 10:08:30 - 211074389 - Result: Requires in-game purchase
+2026-12-19 10:08:31 - Processing K1266-215719460 [310/349] for code: VIP1219
+2026-12-19 10:08:31 - 215719460 - Result: Requires in-game purchase
+2026-12-19 10:08:32 - Processing K1266-216820126 [311/349] for code: VIP1219
+2026-12-19 10:08:32 - 216820126 - Result: Requires in-game purchase
+2026-12-19 10:08:33 - Processing K1266-219382121 [312/349] for code: VIP1219
+2026-12-19 10:08:33 - 219382121 - Result: Requires in-game purchase
+2026-12-19 10:08:35 - Processing K1266-221299698 [313/349] for code: VIP1219
+2026-12-19 10:08:35 - 221299698 - Result: Requires in-game purchase
+2026-12-19 10:08:36 - Processing K1266-221309318 [314/349] for code: VIP1219
+2026-12-19 10:08:36 - 221309318 - Result: Requires in-game purchase
+2026-12-19 10:08:37 - Processing K1266-221445787 [315/349] for code: VIP1219
+2026-12-19 10:08:37 - 221445787 - Result: Requires in-game purchase
+2026-12-19 10:08:39 - Processing K1266-221883902 [316/349] for code: VIP1219
+2026-12-19 10:08:39 - 221883902 - Result: Requires in-game purchase
+2026-12-19 10:08:40 - Processing K1266-222531402 [317/349] for code: VIP1219
+2026-12-19 10:08:40 - 222531402 - Result: Requires in-game purchase
+2026-12-19 10:08:41 - Processing K1266-226209236 [318/349] for code: VIP1219
+2026-12-19 10:08:42 - 226209236 - Result: Requires in-game purchase
+2026-12-19 10:08:43 - Processing K1266-226703897 [319/349] for code: VIP1219
+2026-12-19 10:08:43 - 226703897 - Result: Requires in-game purchase
+2026-12-19 10:08:44 - Processing K1266-227970815 [320/349] for code: VIP1219
+2026-12-19 10:08:44 - 227970815 - Result: Requires in-game purchase
+2026-12-19 10:08:46 - Processing K1266-230653160 [321/349] for code: VIP1219
+2026-12-19 10:08:46 - 230653160 - Result: Requires in-game purchase
+2026-12-19 10:08:47 - Processing K1266-232510086 [322/349] for code: VIP1219
+2026-12-19 10:08:47 - 232510086 - Result: Requires in-game purchase
+2026-12-19 10:08:48 - Processing K1266-240864609 [323/349] for code: VIP1219
+2026-12-19 10:08:48 - 240864609 - Result: Requires in-game purchase
+2026-12-19 10:08:50 - Processing K1266-247760465 [324/349] for code: VIP1219
+2026-12-19 10:08:50 - 247760465 - Result: Requires in-game purchase
+2026-12-19 10:08:51 - Processing K1266-257078077 [325/349] for code: VIP1219
+2026-12-19 10:08:51 - 257078077 - Result: Requires in-game purchase
+2026-12-19 10:08:52 - Processing K1266-264813011 [326/349] for code: VIP1219
+2026-12-19 10:08:52 - 264813011 - Result: Requires in-game purchase
+2026-12-19 10:08:53 - Processing K1266-264853160 [327/349] for code: VIP1219
+2026-12-19 10:08:53 - 264853160 - Result: Requires in-game purchase
+2026-12-19 10:08:55 - Processing K1266-270896390 [328/349] for code: VIP1219
+2026-12-19 10:08:55 - 270896390 - Result: Requires in-game purchase
+2026-12-19 10:08:56 - Processing K1266-278604391 [329/349] for code: VIP1219
+2026-12-19 10:08:56 - 278604391 - Result: Requires in-game purchase
+2026-12-19 10:08:57 - Processing K1266-279842790 [330/349] for code: VIP1219
+2026-12-19 10:08:58 - 279842790 - Result: Requires in-game purchase
+2026-12-19 10:08:59 - Processing K1266-300404990 [331/349] for code: VIP1219
+2026-12-19 10:08:59 - 300404990 - Result: Requires in-game purchase
+2026-12-19 10:09:00 - Processing K1266-302154974 [332/349] for code: VIP1219
+2026-12-19 10:09:01 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:09:05 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:09:13 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-19 10:09:25 - 302154974 - Result: Redemption request failed
+2026-12-19 10:09:26 - Processing K1266-305821193 [333/349] for code: VIP1219
+2026-12-19 10:09:26 - 305821193 - Result: Requires in-game purchase
+2026-12-19 10:09:27 - Processing K1266-306565391 [334/349] for code: VIP1219
+2026-12-19 10:09:27 - 306565391 - Result: Requires in-game purchase
+2026-12-19 10:09:29 - Processing K1266-331800134 [335/349] for code: VIP1219
+2026-12-19 10:09:29 - 331800134 - Result: Requires in-game purchase
+2026-12-19 10:09:30 - Processing K1266-377584801 [336/349] for code: VIP1219
+2026-12-19 10:09:30 - 377584801 - Result: Requires in-game purchase
+2026-12-19 10:09:32 - Processing K1266-378518775 [337/349] for code: VIP1219
+2026-12-19 10:09:32 - 378518775 - Result: Requires in-game purchase
+2026-12-19 10:09:33 - Processing K1266-381967745 [338/349] for code: VIP1219
+2026-12-19 10:09:33 - 381967745 - Result: Requires in-game purchase
+2026-12-19 10:09:34 - Processing K1266-402165713 [339/349] for code: VIP1219
+2026-12-19 10:09:34 - 402165713 - Result: Requires in-game purchase
+2026-12-19 10:09:36 - Processing K1266-413620551 [340/349] for code: VIP1219
+2026-12-19 10:09:36 - 413620551 - Result: Requires in-game purchase
+2026-12-19 10:09:37 - Processing K1266-419418577 [341/349] for code: VIP1219
+2026-12-19 10:09:37 - 419418577 - Result: Requires in-game purchase
+2026-12-19 10:09:38 - Processing K1266-423438308 [342/349] for code: VIP1219
+2026-12-19 10:09:39 - 423438308 - Result: Requires in-game purchase
+2026-12-19 10:09:40 - Processing K1266-428192624 [343/349] for code: VIP1219
+2026-12-19 10:09:40 - 428192624 - Result: Requires in-game purchase
+2026-12-19 10:09:41 - Processing K1266-428783906 [344/349] for code: VIP1219
+2026-12-19 10:09:41 - 428783906 - Result: Requires in-game purchase
+2026-12-19 10:09:43 - Processing K1266-429292382 [345/349] for code: VIP1219
+2026-12-19 10:09:43 - 429292382 - Result: Requires in-game purchase
+2026-12-19 10:09:44 - Processing K1266-430872448 [346/349] for code: VIP1219
+2026-12-19 10:09:44 - 430872448 - Result: Requires in-game purchase
+2026-12-19 10:09:46 - Processing K1266-436199125 [347/349] for code: VIP1219
+2026-12-19 10:09:46 - 436199125 - Result: Requires in-game purchase
+2026-12-19 10:09:47 - Processing K1266-440301202 [348/349] for code: VIP1219
+2026-12-19 10:09:47 - 440301202 - Result: Requires in-game purchase
+2026-12-19 10:09:49 - Processing K1266-448271166 [349/349] for code: VIP1219
+2026-12-19 10:09:49 - 448271166 - Result: Requires in-game purchase
+2026-12-19 10:09:50 - --- Cycle finished. Total processed: 349/349 ---
+2026-12-19 10:09:50 - 
+========================= Redemption Summary =========================
+2026-12-19 10:09:50 - Code Redeemed: VIP1219
+2026-12-19 10:09:50 - Total Unique Player IDs Found: 349
+2026-12-19 10:09:50 - Total Player IDs Processed: 349
+2026-12-19 10:09:50 - Successfully redeemed: 9
+2026-12-19 10:09:50 - Already redeemed: 6
+2026-12-19 10:09:50 - Wrong kingdom: 0
+2026-12-19 10:09:50 - Other Errors/Failures: 334
+2026-12-19 10:09:50 - Rate Limit Events: 0
+2026-12-19 10:09:50 - Total execution time: 00:12:20
+2026-12-19 10:09:50 - ======================================================================
+2026-12-19 10:09:50 - Marked 'VIP1219' as known.
+
+2026-12-19 10:09:50 - 
+=== Starting redemption for gift code: n4xkXb7wd ===
+2026-12-19 10:09:50 - Total unique player IDs to process: 349
+2026-12-19 10:09:50 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-19 10:09:50 - Processing K1266-134948830 [1/349] for code: n4xkXb7wd
+2026-12-19 10:09:50 - 134948830 - Result: Claim limit reached, unable to claim
+2026-12-19 10:09:50 - 
+ *** Claim limit reached, unable to claim! Stopping further processing. ***
+2026-12-19 10:09:50 - --- Cycle finished. Total processed: 1/349 ---
+2026-12-19 10:09:50 - 
+========================= Redemption Summary =========================
+2026-12-19 10:09:50 - Code Redeemed: n4xkXb7wd
+2026-12-19 10:09:50 - Total Unique Player IDs Found: 349
+2026-12-19 10:09:50 - Total Player IDs Processed: 1
+2026-12-19 10:09:50 - Successfully redeemed: 0
+2026-12-19 10:09:50 - Already redeemed: 0
+2026-12-19 10:09:50 - Wrong kingdom: 0
+2026-12-19 10:09:50 - Other Errors/Failures: 0
+2026-12-19 10:09:50 - Rate Limit Events: 0
+2026-12-19 10:09:50 - Total execution time: 00:00:00
+2026-12-19 10:09:50 - ======================================================================
+2026-12-19 10:09:50 - Marked 'n4xkXb7wd' as known.
+
