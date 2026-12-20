@@ -65562,3 +65562,762 @@
 2026-12-20 02:45:03 - Fetched 7 total codes from all sources.
 2026-12-20 02:45:03 - Found 0 new codes.
 2026-12-20 02:45:03 - Nothing to redeem.
+2026-12-20 09:41:58 - Starting manual redemption for code: WINTER1220
+2026-12-20 09:41:58 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2026-12-20 09:41:58 - Total unique player IDs to process: 349
+2026-12-20 09:41:58 - 
+=== Starting redemption for gift code: WINTER1220 ===
+2026-12-20 09:41:58 - Total unique player IDs to process: 349
+2026-12-20 09:41:58 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-20 09:41:58 - Processing K1266-134948830 [1/349] for code: WINTER1220
+2026-12-20 09:41:58 - 134948830 - Result: Successfully redeemed
+2026-12-20 09:41:59 - Processing K1266-137881550 [2/349] for code: WINTER1220
+2026-12-20 09:42:00 - 137881550 - Result: Successfully redeemed
+2026-12-20 09:42:01 - Processing K1266-138078147 [3/349] for code: WINTER1220
+2026-12-20 09:42:01 - 138078147 - Result: Successfully redeemed
+2026-12-20 09:42:02 - Processing K1266-159388060 [4/349] for code: WINTER1220
+2026-12-20 09:42:03 - 159388060 - Result: Successfully redeemed
+2026-12-20 09:42:04 - Processing K1266-159437876 [5/349] for code: WINTER1220
+2026-12-20 09:42:04 - 159437876 - Result: Successfully redeemed
+2026-12-20 09:42:05 - Processing K1266-160141562 [6/349] for code: WINTER1220
+2026-12-20 09:42:05 - 160141562 - Result: Successfully redeemed
+2026-12-20 09:42:07 - Processing K1266-160289155 [7/349] for code: WINTER1220
+2026-12-20 09:42:07 - 160289155 - Result: Successfully redeemed
+2026-12-20 09:42:08 - Processing K1266-160387420 [8/349] for code: WINTER1220
+2026-12-20 09:42:08 - 160387420 - Result: Successfully redeemed
+2026-12-20 09:42:10 - Processing K1266-160617102 [9/349] for code: WINTER1220
+2026-12-20 09:42:10 - 160617102 - Result: Successfully redeemed
+2026-12-20 09:42:11 - Processing K1266-160961411 [10/349] for code: WINTER1220
+2026-12-20 09:42:11 - 160961411 - Result: Successfully redeemed
+2026-12-20 09:42:12 - Processing K1266-160977214 [11/349] for code: WINTER1220
+2026-12-20 09:42:13 - 160977214 - Result: Successfully redeemed
+2026-12-20 09:42:14 - Processing K1266-161174001 [12/349] for code: WINTER1220
+2026-12-20 09:42:14 - 161174001 - Result: Successfully redeemed
+2026-12-20 09:42:15 - Processing K1266-161223459 [13/349] for code: WINTER1220
+2026-12-20 09:42:15 - 161223459 - Result: Successfully redeemed
+2026-12-20 09:42:17 - Processing K1266-161321233 [14/349] for code: WINTER1220
+2026-12-20 09:42:17 - 161321233 - Result: Successfully redeemed
+2026-12-20 09:42:18 - Processing K1266-161387367 [15/349] for code: WINTER1220
+2026-12-20 09:42:18 - 161387367 - Result: Successfully redeemed
+2026-12-20 09:42:19 - Processing K1266-161600251 [16/349] for code: WINTER1220
+2026-12-20 09:42:19 - 161600251 - Result: Successfully redeemed
+2026-12-20 09:42:21 - Processing K1266-161616297 [17/349] for code: WINTER1220
+2026-12-20 09:42:21 - 161616297 - Result: Successfully redeemed
+2026-12-20 09:42:22 - Processing K1266-162042375 [18/349] for code: WINTER1220
+2026-12-20 09:42:22 - 162042375 - Result: Successfully redeemed
+2026-12-20 09:42:24 - Processing K1266-162402979 [19/349] for code: WINTER1220
+2026-12-20 09:42:24 - 162402979 - Result: Successfully redeemed
+2026-12-20 09:42:25 - Processing K1266-162501078 [20/349] for code: WINTER1220
+2026-12-20 09:42:25 - 162501078 - Result: Successfully redeemed
+2026-12-20 09:42:26 - Processing K1266-162812562 [21/349] for code: WINTER1220
+2026-12-20 09:42:26 - 162812562 - Result: Successfully redeemed
+2026-12-20 09:42:27 - Processing K1266-162910751 [22/349] for code: WINTER1220
+2026-12-20 09:42:27 - 162910751 - Result: Successfully redeemed
+2026-12-20 09:42:29 - Processing K1266-163042051 [23/349] for code: WINTER1220
+2026-12-20 09:42:29 - 163042051 - Result: Successfully redeemed
+2026-12-20 09:42:30 - Processing K1266-163385778 [24/349] for code: WINTER1220
+2026-12-20 09:42:30 - 163385778 - Result: Successfully redeemed
+2026-12-20 09:42:31 - Processing K1266-166002850 [25/349] for code: WINTER1220
+2026-12-20 09:42:31 - 166002850 - Result: Successfully redeemed
+2026-12-20 09:42:32 - Processing K1266-168075619 [26/349] for code: WINTER1220
+2026-12-20 09:42:32 - 168075619 - Result: Successfully redeemed
+2026-12-20 09:42:34 - Processing K1266-171034082 [27/349] for code: WINTER1220
+2026-12-20 09:42:34 - 171034082 - Result: Successfully redeemed
+2026-12-20 09:42:35 - Processing K1266-171492491 [28/349] for code: WINTER1220
+2026-12-20 09:42:35 - 171492491 - Result: Successfully redeemed
+2026-12-20 09:42:36 - Processing K1266-171738442 [29/349] for code: WINTER1220
+2026-12-20 09:42:36 - 171738442 - Result: Successfully redeemed
+2026-12-20 09:42:37 - Processing K1266-176448172 [30/349] for code: WINTER1220
+2026-12-20 09:42:37 - 176448172 - Result: Successfully redeemed
+2026-12-20 09:42:39 - Processing K1266-176742470 [31/349] for code: WINTER1220
+2026-12-20 09:42:39 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:42:43 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:42:51 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:43:03 - 176742470 - Result: Redemption request failed
+2026-12-20 09:43:04 - Processing K1266-176939042 [32/349] for code: WINTER1220
+2026-12-20 09:43:04 - 176939042 - Result: Successfully redeemed
+2026-12-20 09:43:06 - Processing K1266-176955954 [33/349] for code: WINTER1220
+2026-12-20 09:43:06 - 176955954 - Result: Successfully redeemed
+2026-12-20 09:43:07 - Processing K1266-177004482 [34/349] for code: WINTER1220
+2026-12-20 09:43:07 - 177004482 - Result: Successfully redeemed
+2026-12-20 09:43:08 - Processing K1266-177430530 [35/349] for code: WINTER1220
+2026-12-20 09:43:08 - 177430530 - Result: Successfully redeemed
+2026-12-20 09:43:10 - Processing K1266-177578072 [36/349] for code: WINTER1220
+2026-12-20 09:43:10 - 177578072 - Result: Successfully redeemed
+2026-12-20 09:43:11 - Processing K1266-177594975 [37/349] for code: WINTER1220
+2026-12-20 09:43:11 - 177594975 - Result: Successfully redeemed
+2026-12-20 09:43:12 - Processing K1266-177643662 [38/349] for code: WINTER1220
+2026-12-20 09:43:12 - 177643662 - Result: Successfully redeemed
+2026-12-20 09:43:13 - Processing K1266-177741835 [39/349] for code: WINTER1220
+2026-12-20 09:43:13 - 177741835 - Result: Successfully redeemed
+2026-12-20 09:43:15 - Processing K1266-177742515 [40/349] for code: WINTER1220
+2026-12-20 09:43:15 - 177742515 - Result: Successfully redeemed
+2026-12-20 09:43:16 - Processing K1266-177758431 [41/349] for code: WINTER1220
+2026-12-20 09:43:16 - 177758431 - Result: Successfully redeemed
+2026-12-20 09:43:17 - Processing K1266-177889207 [42/349] for code: WINTER1220
+2026-12-20 09:43:17 - 177889207 - Result: Successfully redeemed
+2026-12-20 09:43:19 - Processing K1266-177889304 [43/349] for code: WINTER1220
+2026-12-20 09:43:19 - 177889304 - Result: Successfully redeemed
+2026-12-20 09:43:20 - Processing K1266-178003863 [44/349] for code: WINTER1220
+2026-12-20 09:43:20 - 178003863 - Result: Successfully redeemed
+2026-12-20 09:43:21 - Processing K1266-178167737 [45/349] for code: WINTER1220
+2026-12-20 09:43:21 - 178167737 - Result: Successfully redeemed
+2026-12-20 09:43:22 - Processing K1266-178282383 [46/349] for code: WINTER1220
+2026-12-20 09:43:22 - 178282383 - Result: Successfully redeemed
+2026-12-20 09:43:24 - Processing K1266-178298638 [47/349] for code: WINTER1220
+2026-12-20 09:43:24 - 178298638 - Result: Already redeemed
+2026-12-20 09:43:25 - Processing K1266-178298685 [48/349] for code: WINTER1220
+2026-12-20 09:43:25 - 178298685 - Result: Successfully redeemed
+2026-12-20 09:43:26 - Processing K1266-178828379 [49/349] for code: WINTER1220
+2026-12-20 09:43:26 - 178828379 - Result: Successfully redeemed
+2026-12-20 09:43:27 - Processing K1266-178872530 [50/349] for code: WINTER1220
+2026-12-20 09:43:28 - 178872530 - Result: Successfully redeemed
+2026-12-20 09:43:29 - Processing K1266-179107716 [51/349] for code: WINTER1220
+2026-12-20 09:43:29 - 179107716 - Result: Successfully redeemed
+2026-12-20 09:43:30 - Processing K1266-179216885 [52/349] for code: WINTER1220
+2026-12-20 09:43:30 - 179216885 - Result: Successfully redeemed
+2026-12-20 09:43:31 - Processing K1266-179515454 [53/349] for code: WINTER1220
+2026-12-20 09:43:31 - 179515454 - Result: Successfully redeemed
+2026-12-20 09:43:33 - Processing K1266-179675357 [54/349] for code: WINTER1220
+2026-12-20 09:43:33 - 179675357 - Result: Successfully redeemed
+2026-12-20 09:43:34 - Processing K1266-179691958 [55/349] for code: WINTER1220
+2026-12-20 09:43:34 - 179691958 - Result: Successfully redeemed
+2026-12-20 09:43:35 - Processing K1266-179937381 [56/349] for code: WINTER1220
+2026-12-20 09:43:35 - 179937381 - Result: Successfully redeemed
+2026-12-20 09:43:36 - Processing K1266-180084701 [57/349] for code: WINTER1220
+2026-12-20 09:43:37 - 180084701 - Result: Already redeemed
+2026-12-20 09:43:38 - Processing K1266-180347034 [58/349] for code: WINTER1220
+2026-12-20 09:43:38 - 180347034 - Result: Successfully redeemed
+2026-12-20 09:43:39 - Processing K1266-180368647 [59/349] for code: WINTER1220
+2026-12-20 09:43:39 - 180368647 - Result: Successfully redeemed
+2026-12-20 09:43:40 - Processing K1266-180369159 [60/349] for code: WINTER1220
+2026-12-20 09:43:41 - 180369159 - Result: Successfully redeemed
+2026-12-20 09:43:42 - Processing K1266-180385375 [61/349] for code: WINTER1220
+2026-12-20 09:43:42 - 180385375 - Result: Successfully redeemed
+2026-12-20 09:43:43 - Processing K1266-180385792 [62/349] for code: WINTER1220
+2026-12-20 09:43:43 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:43:47 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:43:55 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:44:07 - 180385792 - Result: Redemption request failed
+2026-12-20 09:44:08 - Processing K1266-180418498 [63/349] for code: WINTER1220
+2026-12-20 09:44:09 - 180418498 - Result: Successfully redeemed
+2026-12-20 09:44:10 - Processing K1266-180434357 [64/349] for code: WINTER1220
+2026-12-20 09:44:10 - 180434357 - Result: Successfully redeemed
+2026-12-20 09:44:11 - Processing K1266-180451010 [65/349] for code: WINTER1220
+2026-12-20 09:44:11 - 180451010 - Result: Successfully redeemed
+2026-12-20 09:44:12 - Processing K1266-180483302 [66/349] for code: WINTER1220
+2026-12-20 09:44:12 - 180483302 - Result: Successfully redeemed
+2026-12-20 09:44:14 - Processing K1266-180516559 [67/349] for code: WINTER1220
+2026-12-20 09:44:14 - 180516559 - Result: Successfully redeemed
+2026-12-20 09:44:15 - Processing K1266-180565782 [68/349] for code: WINTER1220
+2026-12-20 09:44:16 - 180565782 - Result: Successfully redeemed
+2026-12-20 09:44:17 - Processing K1266-180581975 [69/349] for code: WINTER1220
+2026-12-20 09:44:17 - 180581975 - Result: Already redeemed
+2026-12-20 09:44:18 - Processing K1266-180582116 [70/349] for code: WINTER1220
+2026-12-20 09:44:18 - 180582116 - Result: Successfully redeemed
+2026-12-20 09:44:19 - Processing K1266-180588134 [71/349] for code: WINTER1220
+2026-12-20 09:44:20 - 180588134 - Result: Successfully redeemed
+2026-12-20 09:44:21 - Processing K1266-180598416 [72/349] for code: WINTER1220
+2026-12-20 09:44:21 - 180598416 - Result: Successfully redeemed
+2026-12-20 09:44:22 - Processing K1266-180614319 [73/349] for code: WINTER1220
+2026-12-20 09:44:22 - 180614319 - Result: Successfully redeemed
+2026-12-20 09:44:23 - Processing K1266-180636958 [74/349] for code: WINTER1220
+2026-12-20 09:44:23 - 180636958 - Result: Already redeemed
+2026-12-20 09:44:24 - Processing K1266-180647291 [75/349] for code: WINTER1220
+2026-12-20 09:44:24 - 180647291 - Result: Successfully redeemed
+2026-12-20 09:44:26 - Processing K1266-180647824 [76/349] for code: WINTER1220
+2026-12-20 09:44:26 - 180647824 - Result: Successfully redeemed
+2026-12-20 09:44:27 - Processing K1266-180669914 [77/349] for code: WINTER1220
+2026-12-20 09:44:27 - 180669914 - Result: Successfully redeemed
+2026-12-20 09:44:28 - Processing K1266-180696652 [78/349] for code: WINTER1220
+2026-12-20 09:44:28 - 180696652 - Result: Successfully redeemed
+2026-12-20 09:44:30 - Processing K1266-180729920 [79/349] for code: WINTER1220
+2026-12-20 09:44:30 - 180729920 - Result: Already redeemed
+2026-12-20 09:44:31 - Processing K1266-180778760 [80/349] for code: WINTER1220
+2026-12-20 09:44:31 - 180778760 - Result: Successfully redeemed
+2026-12-20 09:44:32 - Processing K1266-180779049 [81/349] for code: WINTER1220
+2026-12-20 09:44:32 - 180779049 - Result: Successfully redeemed
+2026-12-20 09:44:33 - Processing K1266-180827986 [82/349] for code: WINTER1220
+2026-12-20 09:44:34 - 180827986 - Result: Successfully redeemed
+2026-12-20 09:44:35 - Processing K1266-180893684 [83/349] for code: WINTER1220
+2026-12-20 09:44:35 - 180893684 - Result: Successfully redeemed
+2026-12-20 09:44:36 - Processing K1266-180893765 [84/349] for code: WINTER1220
+2026-12-20 09:44:36 - 180893765 - Result: Successfully redeemed
+2026-12-20 09:44:38 - Processing K1266-180909451 [85/349] for code: WINTER1220
+2026-12-20 09:44:38 - 180909451 - Result: Successfully redeemed
+2026-12-20 09:44:39 - Processing K1266-180959009 [86/349] for code: WINTER1220
+2026-12-20 09:44:39 - 180959009 - Result: Successfully redeemed
+2026-12-20 09:44:40 - Processing K1266-180975047 [87/349] for code: WINTER1220
+2026-12-20 09:44:40 - 180975047 - Result: Successfully redeemed
+2026-12-20 09:44:41 - Processing K1266-180975180 [88/349] for code: WINTER1220
+2026-12-20 09:44:41 - 180975180 - Result: Already redeemed
+2026-12-20 09:44:43 - Processing K1266-181008488 [89/349] for code: WINTER1220
+2026-12-20 09:44:43 - 181008488 - Result: Successfully redeemed
+2026-12-20 09:44:44 - Processing K1266-181024577 [90/349] for code: WINTER1220
+2026-12-20 09:44:44 - 181024577 - Result: Successfully redeemed
+2026-12-20 09:44:46 - Processing K1266-181090100 [91/349] for code: WINTER1220
+2026-12-20 09:44:46 - 181090100 - Result: Successfully redeemed
+2026-12-20 09:44:47 - Processing K1266-181106609 [92/349] for code: WINTER1220
+2026-12-20 09:44:47 - 181106609 - Result: Successfully redeemed
+2026-12-20 09:44:48 - Processing K1266-181122260 [93/349] for code: WINTER1220
+2026-12-20 09:44:48 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:44:52 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:45:00 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:45:12 - 181122260 - Result: Redemption request failed
+2026-12-20 09:45:14 - Processing K1266-181128922 [94/349] for code: WINTER1220
+2026-12-20 09:45:14 - 181128922 - Result: Successfully redeemed
+2026-12-20 09:45:15 - Processing K1266-181139114 [95/349] for code: WINTER1220
+2026-12-20 09:45:15 - 181139114 - Result: Successfully redeemed
+2026-12-20 09:45:16 - Processing K1266-181171461 [96/349] for code: WINTER1220
+2026-12-20 09:45:16 - 181171461 - Result: Successfully redeemed
+2026-12-20 09:45:18 - Processing K1266-181335322 [97/349] for code: WINTER1220
+2026-12-20 09:45:18 - 181335322 - Result: Already redeemed
+2026-12-20 09:45:19 - Processing K1266-181340930 [98/349] for code: WINTER1220
+2026-12-20 09:45:19 - 181340930 - Result: Successfully redeemed
+2026-12-20 09:45:20 - Processing K1266-181351852 [99/349] for code: WINTER1220
+2026-12-20 09:45:20 - 181351852 - Result: Successfully redeemed
+2026-12-20 09:45:22 - Processing K1266-181374419 [100/349] for code: WINTER1220
+2026-12-20 09:45:22 - 181374419 - Result: Successfully redeemed
+2026-12-20 09:45:23 - Processing K1266-181384836 [101/349] for code: WINTER1220
+2026-12-20 09:45:23 - 181384836 - Result: Successfully redeemed
+2026-12-20 09:45:25 - Processing K1266-181385198 [102/349] for code: WINTER1220
+2026-12-20 09:45:25 - 181385198 - Result: Successfully redeemed
+2026-12-20 09:45:26 - Processing K1266-181401589 [103/349] for code: WINTER1220
+2026-12-20 09:45:26 - 181401589 - Result: Successfully redeemed
+2026-12-20 09:45:28 - Processing K1266-181407057 [104/349] for code: WINTER1220
+2026-12-20 09:45:28 - 181407057 - Result: Successfully redeemed
+2026-12-20 09:45:29 - Processing K1266-181433954 [105/349] for code: WINTER1220
+2026-12-20 09:45:29 - 181433954 - Result: Successfully redeemed
+2026-12-20 09:45:31 - Processing K1266-181466879 [106/349] for code: WINTER1220
+2026-12-20 09:45:31 - 181466879 - Result: Successfully redeemed
+2026-12-20 09:45:32 - Processing K1266-181482560 [107/349] for code: WINTER1220
+2026-12-20 09:45:32 - 181482560 - Result: Successfully redeemed
+2026-12-20 09:45:33 - Processing K1266-181515253 [108/349] for code: WINTER1220
+2026-12-20 09:45:33 - 181515253 - Result: Successfully redeemed
+2026-12-20 09:45:35 - Processing K1266-181516335 [109/349] for code: WINTER1220
+2026-12-20 09:45:35 - 181516335 - Result: Successfully redeemed
+2026-12-20 09:45:36 - Processing K1266-181521367 [110/349] for code: WINTER1220
+2026-12-20 09:45:36 - 181521367 - Result: Successfully redeemed
+2026-12-20 09:45:37 - Processing K1266-181531678 [111/349] for code: WINTER1220
+2026-12-20 09:45:38 - 181531678 - Result: Successfully redeemed
+2026-12-20 09:45:39 - Processing K1266-181548141 [112/349] for code: WINTER1220
+2026-12-20 09:45:39 - 181548141 - Result: Successfully redeemed
+2026-12-20 09:45:40 - Processing K1266-181614011 [113/349] for code: WINTER1220
+2026-12-20 09:45:40 - 181614011 - Result: Already redeemed
+2026-12-20 09:45:41 - Processing K1266-181663028 [114/349] for code: WINTER1220
+2026-12-20 09:45:41 - 181663028 - Result: Successfully redeemed
+2026-12-20 09:45:43 - Processing K1266-181712653 [115/349] for code: WINTER1220
+2026-12-20 09:45:43 - 181712653 - Result: Successfully redeemed
+2026-12-20 09:45:44 - Processing K1266-181728933 [116/349] for code: WINTER1220
+2026-12-20 09:45:44 - 181728933 - Result: Successfully redeemed
+2026-12-20 09:45:45 - Processing K1266-181734398 [117/349] for code: WINTER1220
+2026-12-20 09:45:45 - 181734398 - Result: Successfully redeemed
+2026-12-20 09:45:47 - Processing K1266-181761437 [118/349] for code: WINTER1220
+2026-12-20 09:45:47 - 181761437 - Result: Successfully redeemed
+2026-12-20 09:45:48 - Processing K1266-181794115 [119/349] for code: WINTER1220
+2026-12-20 09:45:48 - 181794115 - Result: Successfully redeemed
+2026-12-20 09:45:49 - Processing K1266-181816445 [120/349] for code: WINTER1220
+2026-12-20 09:45:50 - 181816445 - Result: Successfully redeemed
+2026-12-20 09:45:51 - Processing K1266-181859892 [121/349] for code: WINTER1220
+2026-12-20 09:45:51 - 181859892 - Result: Successfully redeemed
+2026-12-20 09:45:52 - Processing K1266-181859948 [122/349] for code: WINTER1220
+2026-12-20 09:45:52 - 181859948 - Result: Successfully redeemed
+2026-12-20 09:45:54 - Processing K1266-181860336 [123/349] for code: WINTER1220
+2026-12-20 09:45:54 - 181860336 - Result: Successfully redeemed
+2026-12-20 09:45:55 - Processing K1266-181882185 [124/349] for code: WINTER1220
+2026-12-20 09:45:55 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:45:59 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:46:07 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:46:19 - 181882185 - Result: Redemption request failed
+2026-12-20 09:46:20 - Processing K1266-181892750 [125/349] for code: WINTER1220
+2026-12-20 09:46:20 - 181892750 - Result: Successfully redeemed
+2026-12-20 09:46:22 - Processing K1266-181941995 [126/349] for code: WINTER1220
+2026-12-20 09:46:22 - 181941995 - Result: Successfully redeemed
+2026-12-20 09:46:23 - Processing K1266-181958341 [127/349] for code: WINTER1220
+2026-12-20 09:46:23 - 181958341 - Result: Successfully redeemed
+2026-12-20 09:46:24 - Processing K1266-181958534 [128/349] for code: WINTER1220
+2026-12-20 09:46:24 - 181958534 - Result: Successfully redeemed
+2026-12-20 09:46:25 - Processing K1266-182007379 [129/349] for code: WINTER1220
+2026-12-20 09:46:25 - 182007379 - Result: Successfully redeemed
+2026-12-20 09:46:27 - Processing K1266-182013382 [130/349] for code: WINTER1220
+2026-12-20 09:46:27 - 182013382 - Result: Successfully redeemed
+2026-12-20 09:46:28 - Processing K1266-182022970 [131/349] for code: WINTER1220
+2026-12-20 09:46:28 - 182022970 - Result: Successfully redeemed
+2026-12-20 09:46:29 - Processing K1266-182046115 [132/349] for code: WINTER1220
+2026-12-20 09:46:29 - 182046115 - Result: Successfully redeemed
+2026-12-20 09:46:31 - Processing K1266-182072645 [133/349] for code: WINTER1220
+2026-12-20 09:46:31 - 182072645 - Result: Successfully redeemed
+2026-12-20 09:46:32 - Processing K1266-182138227 [134/349] for code: WINTER1220
+2026-12-20 09:46:32 - 182138227 - Result: Successfully redeemed
+2026-12-20 09:46:33 - Processing K1266-182144355 [135/349] for code: WINTER1220
+2026-12-20 09:46:33 - 182144355 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-20 09:46:36 - 182144355 - Result: Successfully redeemed
+2026-12-20 09:46:37 - Processing K1266-182203508 [136/349] for code: WINTER1220
+2026-12-20 09:46:37 - 182203508 - Result: Successfully redeemed
+2026-12-20 09:46:38 - Processing K1266-182203900 [137/349] for code: WINTER1220
+2026-12-20 09:46:38 - 182203900 - Result: Successfully redeemed
+2026-12-20 09:46:40 - Processing K1266-182203950 [138/349] for code: WINTER1220
+2026-12-20 09:46:40 - 182203950 - Result: Successfully redeemed
+2026-12-20 09:46:41 - Processing K1266-182220426 [139/349] for code: WINTER1220
+2026-12-20 09:46:41 - 182220426 - Result: Successfully redeemed
+2026-12-20 09:46:42 - Processing K1266-182220585 [140/349] for code: WINTER1220
+2026-12-20 09:46:42 - 182220585 - Result: Successfully redeemed
+2026-12-20 09:46:44 - Processing K1266-182269737 [141/349] for code: WINTER1220
+2026-12-20 09:46:44 - 182269737 - Result: Successfully redeemed
+2026-12-20 09:46:45 - Processing K1266-182286440 [142/349] for code: WINTER1220
+2026-12-20 09:46:45 - 182286440 - Result: Successfully redeemed
+2026-12-20 09:46:47 - Processing K1266-182302366 [143/349] for code: WINTER1220
+2026-12-20 09:46:47 - 182302366 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-20 09:46:49 - 182302366 - Result: Successfully redeemed
+2026-12-20 09:46:50 - Processing K1266-182318888 [144/349] for code: WINTER1220
+2026-12-20 09:46:50 - 182318888 - Result: Successfully redeemed
+2026-12-20 09:46:52 - Processing K1266-182318938 [145/349] for code: WINTER1220
+2026-12-20 09:46:52 - 182318938 - Result: Successfully redeemed
+2026-12-20 09:46:53 - Processing K1266-182318966 [146/349] for code: WINTER1220
+2026-12-20 09:46:53 - 182318966 - Result: Successfully redeemed
+2026-12-20 09:46:55 - Processing K1266-182318992 [147/349] for code: WINTER1220
+2026-12-20 09:46:55 - 182318992 - Result: Successfully redeemed
+2026-12-20 09:46:56 - Processing K1266-182334781 [148/349] for code: WINTER1220
+2026-12-20 09:46:56 - 182334781 - Result: Successfully redeemed
+2026-12-20 09:46:57 - Processing K1266-182335566 [149/349] for code: WINTER1220
+2026-12-20 09:46:57 - 182335566 - Result: Successfully redeemed
+2026-12-20 09:46:59 - Processing K1266-182351447 [150/349] for code: WINTER1220
+2026-12-20 09:46:59 - 182351447 - Result: Already redeemed
+2026-12-20 09:47:00 - Processing K1266-182390223 [151/349] for code: WINTER1220
+2026-12-20 09:47:00 - 182390223 - Result: Successfully redeemed
+2026-12-20 09:47:01 - Processing K1266-182400586 [152/349] for code: WINTER1220
+2026-12-20 09:47:01 - 182400586 - Result: Successfully redeemed
+2026-12-20 09:47:02 - Processing K1266-182449206 [153/349] for code: WINTER1220
+2026-12-20 09:47:02 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:47:07 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:47:15 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:47:27 - 182449206 - Result: Redemption request failed
+2026-12-20 09:47:28 - Processing K1266-182450074 [154/349] for code: WINTER1220
+2026-12-20 09:47:28 - 182450074 - Result: Successfully redeemed
+2026-12-20 09:47:29 - Processing K1266-182472038 [155/349] for code: WINTER1220
+2026-12-20 09:47:29 - 182472038 - Result: Successfully redeemed
+2026-12-20 09:47:30 - Processing K1266-182488759 [156/349] for code: WINTER1220
+2026-12-20 09:47:31 - 182488759 - Result: Successfully redeemed
+2026-12-20 09:47:32 - Processing K1266-182531700 [157/349] for code: WINTER1220
+2026-12-20 09:47:32 - 182531700 - Result: Successfully redeemed
+2026-12-20 09:47:33 - Processing K1266-182646613 [158/349] for code: WINTER1220
+2026-12-20 09:47:33 - 182646613 - Result: Already redeemed
+2026-12-20 09:47:34 - Processing K1266-182668737 [159/349] for code: WINTER1220
+2026-12-20 09:47:34 - 182668737 - Result: Successfully redeemed
+2026-12-20 09:47:35 - Processing K1266-182679587 [160/349] for code: WINTER1220
+2026-12-20 09:47:36 - 182679587 - Result: Successfully redeemed
+2026-12-20 09:47:37 - Processing K1266-182717899 [161/349] for code: WINTER1220
+2026-12-20 09:47:37 - 182717899 - Result: Successfully redeemed
+2026-12-20 09:47:38 - Processing K1266-182767010 [162/349] for code: WINTER1220
+2026-12-20 09:47:38 - 182767010 - Result: Successfully redeemed
+2026-12-20 09:47:39 - Processing K1266-182810221 [163/349] for code: WINTER1220
+2026-12-20 09:47:39 - 182810221 - Result: Successfully redeemed
+2026-12-20 09:47:41 - Processing K1266-182842833 [164/349] for code: WINTER1220
+2026-12-20 09:47:41 - 182842833 - Result: Successfully redeemed
+2026-12-20 09:47:42 - Processing K1266-182848942 [165/349] for code: WINTER1220
+2026-12-20 09:47:42 - 182848942 - Result: Successfully redeemed
+2026-12-20 09:47:43 - Processing K1266-182849233 [166/349] for code: WINTER1220
+2026-12-20 09:47:43 - 182849233 - Result: Successfully redeemed
+2026-12-20 09:47:44 - Processing K1266-182858998 [167/349] for code: WINTER1220
+2026-12-20 09:47:44 - 182858998 - Result: Successfully redeemed
+2026-12-20 09:47:46 - Processing K1266-182859667 [168/349] for code: WINTER1220
+2026-12-20 09:47:46 - 182859667 - Result: Successfully redeemed
+2026-12-20 09:47:47 - Processing K1266-182892217 [169/349] for code: WINTER1220
+2026-12-20 09:47:47 - 182892217 - Result: Successfully redeemed
+2026-12-20 09:47:48 - Processing K1266-182898057 [170/349] for code: WINTER1220
+2026-12-20 09:47:49 - 182898057 - Result: Successfully redeemed
+2026-12-20 09:47:50 - Processing K1266-182908483 [171/349] for code: WINTER1220
+2026-12-20 09:47:50 - 182908483 - Result: Successfully redeemed
+2026-12-20 09:47:51 - Processing K1266-182941162 [172/349] for code: WINTER1220
+2026-12-20 09:47:51 - 182941162 - Result: Successfully redeemed
+2026-12-20 09:47:52 - Processing K1266-182941502 [173/349] for code: WINTER1220
+2026-12-20 09:47:53 - 182941502 - Result: Successfully redeemed
+2026-12-20 09:47:54 - Processing K1266-182957878 [174/349] for code: WINTER1220
+2026-12-20 09:47:54 - 182957878 - Result: Successfully redeemed
+2026-12-20 09:47:55 - Processing K1266-182990423 [175/349] for code: WINTER1220
+2026-12-20 09:47:55 - 182990423 - Result: Successfully redeemed
+2026-12-20 09:47:56 - Processing K1266-183028805 [176/349] for code: WINTER1220
+2026-12-20 09:47:56 - 183028805 - Result: Successfully redeemed
+2026-12-20 09:47:57 - Processing K1266-183029342 [177/349] for code: WINTER1220
+2026-12-20 09:47:57 - 183029342 - Result: Successfully redeemed
+2026-12-20 09:47:58 - Processing K1266-183039758 [178/349] for code: WINTER1220
+2026-12-20 09:47:59 - 183039758 - Result: Successfully redeemed
+2026-12-20 09:48:00 - Processing K1266-183072824 [179/349] for code: WINTER1220
+2026-12-20 09:48:00 - 183072824 - Result: Successfully redeemed
+2026-12-20 09:48:01 - Processing K1266-183089209 [180/349] for code: WINTER1220
+2026-12-20 09:48:01 - 183089209 - Result: Successfully redeemed
+2026-12-20 09:48:02 - Processing K1266-183104870 [181/349] for code: WINTER1220
+2026-12-20 09:48:03 - 183104870 - Result: Successfully redeemed
+2026-12-20 09:48:04 - Processing K1266-183121113 [182/349] for code: WINTER1220
+2026-12-20 09:48:04 - 183121113 - Result: Successfully redeemed
+2026-12-20 09:48:06 - Processing K1266-183121451 [183/349] for code: WINTER1220
+2026-12-20 09:48:06 - 183121451 - Result: Already redeemed
+2026-12-20 09:48:07 - Processing K1266-183137287 [184/349] for code: WINTER1220
+2026-12-20 09:48:07 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:48:11 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:48:19 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:48:31 - 183137287 - Result: Redemption request failed
+2026-12-20 09:48:32 - Processing K1266-183154303 [185/349] for code: WINTER1220
+2026-12-20 09:48:32 - 183154303 - Result: Successfully redeemed
+2026-12-20 09:48:34 - Processing K1266-183154798 [186/349] for code: WINTER1220
+2026-12-20 09:48:34 - 183154798 - Result: Successfully redeemed
+2026-12-20 09:48:35 - Processing K1266-183170657 [187/349] for code: WINTER1220
+2026-12-20 09:48:35 - 183170657 - Result: Successfully redeemed
+2026-12-20 09:48:36 - Processing K1266-183219343 [188/349] for code: WINTER1220
+2026-12-20 09:48:36 - 183219343 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-20 09:48:38 - 183219343 - Result: Successfully redeemed
+2026-12-20 09:48:40 - Processing K1266-183285360 [189/349] for code: WINTER1220
+2026-12-20 09:48:40 - 183285360 - Result: Successfully redeemed
+2026-12-20 09:48:41 - Processing K1266-183317601 [190/349] for code: WINTER1220
+2026-12-20 09:48:41 - 183317601 - Result: Successfully redeemed
+2026-12-20 09:48:42 - Processing K1266-183350823 [191/349] for code: WINTER1220
+2026-12-20 09:48:42 - 183350823 - Result: Successfully redeemed
+2026-12-20 09:48:43 - Processing K1266-183366693 [192/349] for code: WINTER1220
+2026-12-20 09:48:44 - 183366693 - Result: Successfully redeemed
+2026-12-20 09:48:45 - Processing K1266-183367342 [193/349] for code: WINTER1220
+2026-12-20 09:48:45 - 183367342 - Result: Successfully redeemed
+2026-12-20 09:48:46 - Processing K1266-183383666 [194/349] for code: WINTER1220
+2026-12-20 09:48:46 - 183383666 - Result: Successfully redeemed
+2026-12-20 09:48:47 - Processing K1266-183384158 [195/349] for code: WINTER1220
+2026-12-20 09:48:47 - 183384158 - Result: Successfully redeemed
+2026-12-20 09:48:48 - Processing K1266-183455373 [196/349] for code: WINTER1220
+2026-12-20 09:48:48 - 183455373 - Result: Successfully redeemed
+2026-12-20 09:48:50 - Processing K1266-183498033 [197/349] for code: WINTER1220
+2026-12-20 09:48:50 - 183498033 - Result: Already redeemed
+2026-12-20 09:48:51 - Processing K1266-183531242 [198/349] for code: WINTER1220
+2026-12-20 09:48:51 - 183531242 - Result: Successfully redeemed
+2026-12-20 09:48:52 - Processing K1266-183563334 [199/349] for code: WINTER1220
+2026-12-20 09:48:52 - 183563334 - Result: Successfully redeemed
+2026-12-20 09:48:54 - Processing K1266-183579641 [200/349] for code: WINTER1220
+2026-12-20 09:48:54 - 183579641 - Result: Successfully redeemed
+2026-12-20 09:48:55 - Processing K1266-183602956 [201/349] for code: WINTER1220
+2026-12-20 09:48:55 - 183602956 - Result: Successfully redeemed
+2026-12-20 09:48:56 - Processing K1266-183635567 [202/349] for code: WINTER1220
+2026-12-20 09:48:56 - 183635567 - Result: Successfully redeemed
+2026-12-20 09:48:58 - Processing K1266-183662249 [203/349] for code: WINTER1220
+2026-12-20 09:48:58 - 183662249 - Result: Successfully redeemed
+2026-12-20 09:48:59 - Processing K1266-183678347 [204/349] for code: WINTER1220
+2026-12-20 09:48:59 - 183678347 - Result: Successfully redeemed
+2026-12-20 09:49:01 - Processing K1266-183695044 [205/349] for code: WINTER1220
+2026-12-20 09:49:01 - 183695044 - Result: Successfully redeemed
+2026-12-20 09:49:02 - Processing K1266-183744074 [206/349] for code: WINTER1220
+2026-12-20 09:49:02 - 183744074 - Result: Successfully redeemed
+2026-12-20 09:49:03 - Processing K1266-183760133 [207/349] for code: WINTER1220
+2026-12-20 09:49:04 - 183760133 - Result: Successfully redeemed
+2026-12-20 09:49:05 - Processing K1266-183776526 [208/349] for code: WINTER1220
+2026-12-20 09:49:05 - 183776526 - Result: Successfully redeemed
+2026-12-20 09:49:06 - Processing K1266-183799231 [209/349] for code: WINTER1220
+2026-12-20 09:49:06 - 183799231 - Result: Successfully redeemed
+2026-12-20 09:49:08 - Processing K1266-183809202 [210/349] for code: WINTER1220
+2026-12-20 09:49:08 - 183809202 - Result: Successfully redeemed
+2026-12-20 09:49:09 - Processing K1266-183826046 [211/349] for code: WINTER1220
+2026-12-20 09:49:09 - 183826046 - Result: Successfully redeemed
+2026-12-20 09:49:10 - Processing K1266-183826363 [212/349] for code: WINTER1220
+2026-12-20 09:49:10 - 183826363 - Result: Successfully redeemed
+2026-12-20 09:49:11 - Processing K1266-183842707 [213/349] for code: WINTER1220
+2026-12-20 09:49:12 - 183842707 - Result: Successfully redeemed
+2026-12-20 09:49:13 - Processing K1266-183864332 [214/349] for code: WINTER1220
+2026-12-20 09:49:13 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:49:17 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:49:25 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:49:37 - 183864332 - Result: Redemption request failed
+2026-12-20 09:49:39 - Processing K1266-183897678 [215/349] for code: WINTER1220
+2026-12-20 09:49:39 - 183897678 - Result: Successfully redeemed
+2026-12-20 09:49:40 - Processing K1266-183907791 [216/349] for code: WINTER1220
+2026-12-20 09:49:40 - 183907791 - Result: Successfully redeemed
+2026-12-20 09:49:42 - Processing K1266-183907855 [217/349] for code: WINTER1220
+2026-12-20 09:49:42 - 183907855 - Result: Successfully redeemed
+2026-12-20 09:49:43 - Processing K1266-183924658 [218/349] for code: WINTER1220
+2026-12-20 09:49:43 - 183924658 - Result: Successfully redeemed
+2026-12-20 09:49:44 - Processing K1266-183924660 [219/349] for code: WINTER1220
+2026-12-20 09:49:45 - 183924660 - Result: Successfully redeemed
+2026-12-20 09:49:46 - Processing K1266-183940809 [220/349] for code: WINTER1220
+2026-12-20 09:49:46 - 183940809 - Result: Successfully redeemed
+2026-12-20 09:49:47 - Processing K1266-183940867 [221/349] for code: WINTER1220
+2026-12-20 09:49:47 - 183940867 - Result: Already redeemed
+2026-12-20 09:49:48 - Processing K1266-183946385 [222/349] for code: WINTER1220
+2026-12-20 09:49:48 - 183946385 - Result: Successfully redeemed
+2026-12-20 09:49:50 - Processing K1266-183946804 [223/349] for code: WINTER1220
+2026-12-20 09:49:50 - 183946804 - Result: Successfully redeemed
+2026-12-20 09:49:51 - Processing K1266-183973904 [224/349] for code: WINTER1220
+2026-12-20 09:49:51 - 183973904 - Result: Already redeemed
+2026-12-20 09:49:52 - Processing K1266-183996371 [225/349] for code: WINTER1220
+2026-12-20 09:49:52 - 183996371 - Result: Successfully redeemed
+2026-12-20 09:49:54 - Processing K1266-184005794 [226/349] for code: WINTER1220
+2026-12-20 09:49:54 - 184005794 - Result: Successfully redeemed
+2026-12-20 09:49:55 - Processing K1266-184038545 [227/349] for code: WINTER1220
+2026-12-20 09:49:55 - 184038545 - Result: Successfully redeemed
+2026-12-20 09:49:56 - Processing K1266-184071743 [228/349] for code: WINTER1220
+2026-12-20 09:49:57 - 184071743 - Result: Successfully redeemed
+2026-12-20 09:49:58 - Processing K1266-184088377 [229/349] for code: WINTER1220
+2026-12-20 09:49:58 - 184088377 - Result: Successfully redeemed
+2026-12-20 09:49:59 - Processing K1266-184137674 [230/349] for code: WINTER1220
+2026-12-20 09:49:59 - 184137674 - Result: Successfully redeemed
+2026-12-20 09:50:00 - Processing K1266-184153916 [231/349] for code: WINTER1220
+2026-12-20 09:50:01 - 184153916 - Result: Successfully redeemed
+2026-12-20 09:50:02 - Processing K1266-184159552 [232/349] for code: WINTER1220
+2026-12-20 09:50:02 - 184159552 - Result: Successfully redeemed
+2026-12-20 09:50:03 - Processing K1266-184169916 [233/349] for code: WINTER1220
+2026-12-20 09:50:03 - 184169916 - Result: Successfully redeemed
+2026-12-20 09:50:04 - Processing K1266-184170263 [234/349] for code: WINTER1220
+2026-12-20 09:50:04 - 184170263 - Result: Successfully redeemed
+2026-12-20 09:50:06 - Processing K1266-184175883 [235/349] for code: WINTER1220
+2026-12-20 09:50:06 - 184175883 - Result: Successfully redeemed
+2026-12-20 09:50:07 - Processing K1266-184186546 [236/349] for code: WINTER1220
+2026-12-20 09:50:07 - 184186546 - Result: Successfully redeemed
+2026-12-20 09:50:08 - Processing K1266-184202442 [237/349] for code: WINTER1220
+2026-12-20 09:50:09 - 184202442 - Result: Successfully redeemed
+2026-12-20 09:50:10 - Processing K1266-184202684 [238/349] for code: WINTER1220
+2026-12-20 09:50:10 - 184202684 - Result: Successfully redeemed
+2026-12-20 09:50:11 - Processing K1266-184219240 [239/349] for code: WINTER1220
+2026-12-20 09:50:11 - 184219240 - Result: Successfully redeemed
+2026-12-20 09:50:12 - Processing K1266-184235170 [240/349] for code: WINTER1220
+2026-12-20 09:50:12 - 184235170 - Result: Already redeemed
+2026-12-20 09:50:14 - Processing K1266-184252103 [241/349] for code: WINTER1220
+2026-12-20 09:50:14 - 184252103 - Result: Successfully redeemed
+2026-12-20 09:50:15 - Processing K1266-184257548 [242/349] for code: WINTER1220
+2026-12-20 09:50:15 - 184257548 - Result: Successfully redeemed
+2026-12-20 09:50:17 - Processing K1266-184268236 [243/349] for code: WINTER1220
+2026-12-20 09:50:17 - 184268236 - Result: Successfully redeemed
+2026-12-20 09:50:18 - Processing K1266-184268332 [244/349] for code: WINTER1220
+2026-12-20 09:50:18 - 184268332 - Result: Successfully redeemed
+2026-12-20 09:50:20 - Processing K1266-184300583 [245/349] for code: WINTER1220
+2026-12-20 09:50:20 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:50:24 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:50:32 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:50:44 - 184300583 - Result: Redemption request failed
+2026-12-20 09:50:45 - Processing K1266-184301120 [246/349] for code: WINTER1220
+2026-12-20 09:50:45 - 184301120 - Result: Successfully redeemed
+2026-12-20 09:50:46 - Processing K1266-184301482 [247/349] for code: WINTER1220
+2026-12-20 09:50:46 - 184301482 - Result: Successfully redeemed
+2026-12-20 09:50:48 - Processing K1266-184306709 [248/349] for code: WINTER1220
+2026-12-20 09:50:48 - 184306709 - Result: Successfully redeemed
+2026-12-20 09:50:49 - Processing K1266-184323165 [249/349] for code: WINTER1220
+2026-12-20 09:50:49 - 184323165 - Result: Successfully redeemed
+2026-12-20 09:50:51 - Processing K1266-184334160 [250/349] for code: WINTER1220
+2026-12-20 09:50:51 - 184334160 - Result: Successfully redeemed
+2026-12-20 09:50:52 - Processing K1266-184334326 [251/349] for code: WINTER1220
+2026-12-20 09:50:52 - 184334326 - Result: Successfully redeemed
+2026-12-20 09:50:53 - Processing K1266-184355782 [252/349] for code: WINTER1220
+2026-12-20 09:50:53 - 184355782 - Result: Successfully redeemed
+2026-12-20 09:50:54 - Processing K1266-184355850 [253/349] for code: WINTER1220
+2026-12-20 09:50:55 - 184355850 - Result: Successfully redeemed
+2026-12-20 09:50:56 - Processing K1266-184366301 [254/349] for code: WINTER1220
+2026-12-20 09:50:56 - 184366301 - Result: Successfully redeemed
+2026-12-20 09:50:57 - Processing K1266-184366770 [255/349] for code: WINTER1220
+2026-12-20 09:50:57 - 184366770 - Result: Successfully redeemed
+2026-12-20 09:50:59 - Processing K1266-184382529 [256/349] for code: WINTER1220
+2026-12-20 09:50:59 - 184382529 - Result: Successfully redeemed
+2026-12-20 09:51:00 - Processing K1266-184398957 [257/349] for code: WINTER1220
+2026-12-20 09:51:00 - 184398957 - Result: Successfully redeemed
+2026-12-20 09:51:01 - Processing K1266-184448668 [258/349] for code: WINTER1220
+2026-12-20 09:51:02 - 184448668 - Result: Successfully redeemed
+2026-12-20 09:51:03 - Processing K1266-184481446 [259/349] for code: WINTER1220
+2026-12-20 09:51:03 - 184481446 - Result: Successfully redeemed
+2026-12-20 09:51:04 - Processing K1266-184497430 [260/349] for code: WINTER1220
+2026-12-20 09:51:05 - 184497430 - Result: Successfully redeemed
+2026-12-20 09:51:06 - Processing K1266-185033617 [261/349] for code: WINTER1220
+2026-12-20 09:51:06 - 185033617 - Result: Successfully redeemed
+2026-12-20 09:51:07 - Processing K1266-185122678 [262/349] for code: WINTER1220
+2026-12-20 09:51:07 - 185122678 - Result: Successfully redeemed
+2026-12-20 09:51:09 - Processing K1266-185164978 [263/349] for code: WINTER1220
+2026-12-20 09:51:09 - 185164978 - Result: Already redeemed
+2026-12-20 09:51:10 - Processing K1266-185214402 [264/349] for code: WINTER1220
+2026-12-20 09:51:10 - 185214402 - Result: Already redeemed
+2026-12-20 09:51:11 - Processing K1266-185284726 [265/349] for code: WINTER1220
+2026-12-20 09:51:11 - 185284726 - Result: Already redeemed
+2026-12-20 09:51:12 - Processing K1266-185410447 [266/349] for code: WINTER1220
+2026-12-20 09:51:13 - 185410447 - Result: Successfully redeemed
+2026-12-20 09:51:14 - Processing K1266-185480245 [267/349] for code: WINTER1220
+2026-12-20 09:51:14 - 185480245 - Result: Successfully redeemed
+2026-12-20 09:51:15 - Processing K1266-185673013 [268/349] for code: WINTER1220
+2026-12-20 09:51:15 - 185673013 - Result: Already redeemed
+2026-12-20 09:51:16 - Processing K1266-185918037 [269/349] for code: WINTER1220
+2026-12-20 09:51:16 - 185918037 - Result: Successfully redeemed
+2026-12-20 09:51:18 - Processing K1266-186458869 [270/349] for code: WINTER1220
+2026-12-20 09:51:18 - 186458869 - Result: Successfully redeemed
+2026-12-20 09:51:19 - Processing K1266-186459593 [271/349] for code: WINTER1220
+2026-12-20 09:51:19 - 186459593 - Result: Successfully redeemed
+2026-12-20 09:51:20 - Processing K1266-186524489 [272/349] for code: WINTER1220
+2026-12-20 09:51:20 - 186524489 - Result: Successfully redeemed
+2026-12-20 09:51:21 - Processing K1266-186672006 [273/349] for code: WINTER1220
+2026-12-20 09:51:21 - 186672006 - Result: Successfully redeemed
+2026-12-20 09:51:23 - Processing K1266-186966675 [274/349] for code: WINTER1220
+2026-12-20 09:51:23 - 186966675 - Result: Already redeemed
+2026-12-20 09:51:24 - Processing K1266-186967524 [275/349] for code: WINTER1220
+2026-12-20 09:51:24 - 186967524 - Result: Already redeemed
+2026-12-20 09:51:25 - Processing K1266-187028067 [276/349] for code: WINTER1220
+2026-12-20 09:51:25 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:51:29 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:51:37 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:51:49 - 187028067 - Result: Redemption request failed
+2026-12-20 09:51:51 - Processing K1266-187102768 [277/349] for code: WINTER1220
+2026-12-20 09:51:51 - 187102768 - Result: Successfully redeemed
+2026-12-20 09:51:52 - Processing K1266-187115851 [278/349] for code: WINTER1220
+2026-12-20 09:51:52 - 187115851 - Result: Successfully redeemed
+2026-12-20 09:51:53 - Processing K1266-187213112 [279/349] for code: WINTER1220
+2026-12-20 09:51:53 - 187213112 - Result: Already redeemed
+2026-12-20 09:51:54 - Processing K1266-187409290 [280/349] for code: WINTER1220
+2026-12-20 09:51:54 - 187409290 - Result: Already redeemed
+2026-12-20 09:51:56 - Processing K1266-187557134 [281/349] for code: WINTER1220
+2026-12-20 09:51:56 - 187557134 - Result: Successfully redeemed
+2026-12-20 09:51:57 - Processing K1266-187589555 [282/349] for code: WINTER1220
+2026-12-20 09:51:57 - 187589555 - Result: Successfully redeemed
+2026-12-20 09:51:59 - Processing K1266-187753702 [283/349] for code: WINTER1220
+2026-12-20 09:51:59 - 187753702 - Result: Already redeemed
+2026-12-20 09:52:00 - Processing K1266-187950439 [284/349] for code: WINTER1220
+2026-12-20 09:52:00 - 187950439 - Result: Successfully redeemed
+2026-12-20 09:52:01 - Processing K1266-188087741 [285/349] for code: WINTER1220
+2026-12-20 09:52:02 - 188087741 - Result: Successfully redeemed
+2026-12-20 09:52:03 - Processing K1266-188147152 [286/349] for code: WINTER1220
+2026-12-20 09:52:03 - 188147152 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-20 09:52:05 - 188147152 - Result: Successfully redeemed
+2026-12-20 09:52:06 - Processing K1266-188343144 [287/349] for code: WINTER1220
+2026-12-20 09:52:07 - 188343144 - Result: Already redeemed
+2026-12-20 09:52:08 - Processing K1266-188409270 [288/349] for code: WINTER1220
+2026-12-20 09:52:08 - 188409270 - Result: Successfully redeemed
+2026-12-20 09:52:09 - Processing K1266-188458046 [289/349] for code: WINTER1220
+2026-12-20 09:52:09 - 188458046 - Result: Successfully redeemed
+2026-12-20 09:52:10 - Processing K1266-188470196 [290/349] for code: WINTER1220
+2026-12-20 09:52:10 - 188470196 - Result: Successfully redeemed
+2026-12-20 09:52:12 - Processing K1266-188862376 [291/349] for code: WINTER1220
+2026-12-20 09:52:12 - 188862376 - Result: Successfully redeemed
+2026-12-20 09:52:13 - Processing K1266-189063297 [292/349] for code: WINTER1220
+2026-12-20 09:52:13 - 189063297 - Result: Successfully redeemed
+2026-12-20 09:52:14 - Processing K1266-189666103 [293/349] for code: WINTER1220
+2026-12-20 09:52:14 - 189666103 - Result: Successfully redeemed
+2026-12-20 09:52:15 - Processing K1266-190234418 [294/349] for code: WINTER1220
+2026-12-20 09:52:16 - 190234418 - Result: Successfully redeemed
+2026-12-20 09:52:17 - Processing K1266-190553232 [295/349] for code: WINTER1220
+2026-12-20 09:52:17 - 190553232 - Result: Successfully redeemed
+2026-12-20 09:52:18 - Processing K1266-190573918 [296/349] for code: WINTER1220
+2026-12-20 09:52:18 - 190573918 - Result: Successfully redeemed
+2026-12-20 09:52:19 - Processing K1266-192400838 [297/349] for code: WINTER1220
+2026-12-20 09:52:20 - 192400838 - Result: Successfully redeemed
+2026-12-20 09:52:21 - Processing K1266-193616382 [298/349] for code: WINTER1220
+2026-12-20 09:52:21 - 193616382 - Result: Successfully redeemed
+2026-12-20 09:52:22 - Processing K1266-194020665 [299/349] for code: WINTER1220
+2026-12-20 09:52:23 - 194020665 - Result: Successfully redeemed
+2026-12-20 09:52:24 - Processing K1266-194962807 [300/349] for code: WINTER1220
+2026-12-20 09:52:24 - 194962807 - Result: Successfully redeemed
+2026-12-20 09:52:25 - Processing K1266-195609436 [301/349] for code: WINTER1220
+2026-12-20 09:52:25 - 195609436 - Result: Successfully redeemed
+2026-12-20 09:52:26 - Processing K1266-196209781 [302/349] for code: WINTER1220
+2026-12-20 09:52:26 - 196209781 - Result: Already redeemed
+2026-12-20 09:52:28 - Processing K1266-197077736 [303/349] for code: WINTER1220
+2026-12-20 09:52:28 - 197077736 - Result: Successfully redeemed
+2026-12-20 09:52:29 - Processing K1266-197748881 [304/349] for code: WINTER1220
+2026-12-20 09:52:29 - 197748881 - Result: Successfully redeemed
+2026-12-20 09:52:30 - Processing K1266-199766078 [305/349] for code: WINTER1220
+2026-12-20 09:52:30 - 199766078 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-20 09:52:32 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:52:37 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:52:45 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:52:57 - 199766078 - Result: Redemption request failed
+2026-12-20 09:52:58 - Processing K1266-202789741 [306/349] for code: WINTER1220
+2026-12-20 09:52:58 - 202789741 - Result: Successfully redeemed
+2026-12-20 09:52:59 - Processing K1266-208469366 [307/349] for code: WINTER1220
+2026-12-20 09:53:00 - 208469366 - Result: Successfully redeemed
+2026-12-20 09:53:01 - Processing K1266-209741428 [308/349] for code: WINTER1220
+2026-12-20 09:53:01 - 209741428 - Result: Successfully redeemed
+2026-12-20 09:53:02 - Processing K1266-211074389 [309/349] for code: WINTER1220
+2026-12-20 09:53:02 - 211074389 - Result: Successfully redeemed
+2026-12-20 09:53:03 - Processing K1266-215719460 [310/349] for code: WINTER1220
+2026-12-20 09:53:03 - 215719460 - Result: Successfully redeemed
+2026-12-20 09:53:05 - Processing K1266-216820126 [311/349] for code: WINTER1220
+2026-12-20 09:53:05 - 216820126 - Result: Successfully redeemed
+2026-12-20 09:53:06 - Processing K1266-219382121 [312/349] for code: WINTER1220
+2026-12-20 09:53:06 - 219382121 - Result: Successfully redeemed
+2026-12-20 09:53:07 - Processing K1266-221299698 [313/349] for code: WINTER1220
+2026-12-20 09:53:07 - 221299698 - Result: Successfully redeemed
+2026-12-20 09:53:08 - Processing K1266-221309318 [314/349] for code: WINTER1220
+2026-12-20 09:53:09 - 221309318 - Result: Successfully redeemed
+2026-12-20 09:53:10 - Processing K1266-221445787 [315/349] for code: WINTER1220
+2026-12-20 09:53:10 - 221445787 - Result: Successfully redeemed
+2026-12-20 09:53:11 - Processing K1266-221883902 [316/349] for code: WINTER1220
+2026-12-20 09:53:11 - 221883902 - Result: Successfully redeemed
+2026-12-20 09:53:12 - Processing K1266-222531402 [317/349] for code: WINTER1220
+2026-12-20 09:53:12 - 222531402 - Result: Successfully redeemed
+2026-12-20 09:53:14 - Processing K1266-226209236 [318/349] for code: WINTER1220
+2026-12-20 09:53:14 - 226209236 - Result: Successfully redeemed
+2026-12-20 09:53:15 - Processing K1266-226703897 [319/349] for code: WINTER1220
+2026-12-20 09:53:15 - 226703897 - Result: Successfully redeemed
+2026-12-20 09:53:16 - Processing K1266-227970815 [320/349] for code: WINTER1220
+2026-12-20 09:53:16 - 227970815 - Result: Successfully redeemed
+2026-12-20 09:53:17 - Processing K1266-230653160 [321/349] for code: WINTER1220
+2026-12-20 09:53:18 - 230653160 - Result: Successfully redeemed
+2026-12-20 09:53:19 - Processing K1266-232510086 [322/349] for code: WINTER1220
+2026-12-20 09:53:19 - 232510086 - Result: Successfully redeemed
+2026-12-20 09:53:20 - Processing K1266-240864609 [323/349] for code: WINTER1220
+2026-12-20 09:53:20 - 240864609 - Result: Successfully redeemed
+2026-12-20 09:53:21 - Processing K1266-247760465 [324/349] for code: WINTER1220
+2026-12-20 09:53:22 - 247760465 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-20 09:53:24 - 247760465 - Result: Successfully redeemed
+2026-12-20 09:53:25 - Processing K1266-257078077 [325/349] for code: WINTER1220
+2026-12-20 09:53:25 - 257078077 - Result: Successfully redeemed
+2026-12-20 09:53:26 - Processing K1266-264813011 [326/349] for code: WINTER1220
+2026-12-20 09:53:26 - 264813011 - Result: Successfully redeemed
+2026-12-20 09:53:28 - Processing K1266-264853160 [327/349] for code: WINTER1220
+2026-12-20 09:53:28 - 264853160 - Result: Successfully redeemed
+2026-12-20 09:53:29 - Processing K1266-270896390 [328/349] for code: WINTER1220
+2026-12-20 09:53:29 - 270896390 - Result: Successfully redeemed
+2026-12-20 09:53:30 - Processing K1266-278604391 [329/349] for code: WINTER1220
+2026-12-20 09:53:30 - 278604391 - Result: Successfully redeemed
+2026-12-20 09:53:32 - Processing K1266-279842790 [330/349] for code: WINTER1220
+2026-12-20 09:53:32 - 279842790 - Result: Successfully redeemed
+2026-12-20 09:53:33 - Processing K1266-300404990 [331/349] for code: WINTER1220
+2026-12-20 09:53:33 - 300404990 - Result: Successfully redeemed
+2026-12-20 09:53:34 - Processing K1266-302154974 [332/349] for code: WINTER1220
+2026-12-20 09:53:34 - 302154974 - Result: Successfully redeemed
+2026-12-20 09:53:36 - Processing K1266-305821193 [333/349] for code: WINTER1220
+2026-12-20 09:53:36 - 305821193 - Result: Already redeemed
+2026-12-20 09:53:37 - Processing K1266-306565391 [334/349] for code: WINTER1220
+2026-12-20 09:53:38 - 306565391 - Result: Already redeemed
+2026-12-20 09:53:39 - Processing K1266-331800134 [335/349] for code: WINTER1220
+2026-12-20 09:53:39 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:53:43 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:53:51 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-20 09:54:03 - 331800134 - Result: Redemption request failed
+2026-12-20 09:54:04 - Processing K1266-377584801 [336/349] for code: WINTER1220
+2026-12-20 09:54:04 - 377584801 - Result: Already redeemed
+2026-12-20 09:54:06 - Processing K1266-378518775 [337/349] for code: WINTER1220
+2026-12-20 09:54:06 - 378518775 - Result: Successfully redeemed
+2026-12-20 09:54:07 - Processing K1266-381967745 [338/349] for code: WINTER1220
+2026-12-20 09:54:07 - 381967745 - Result: Successfully redeemed
+2026-12-20 09:54:09 - Processing K1266-402165713 [339/349] for code: WINTER1220
+2026-12-20 09:54:09 - 402165713 - Result: Already redeemed
+2026-12-20 09:54:10 - Processing K1266-413620551 [340/349] for code: WINTER1220
+2026-12-20 09:54:10 - 413620551 - Result: Successfully redeemed
+2026-12-20 09:54:11 - Processing K1266-419418577 [341/349] for code: WINTER1220
+2026-12-20 09:54:11 - 419418577 - Result: Successfully redeemed
+2026-12-20 09:54:12 - Processing K1266-423438308 [342/349] for code: WINTER1220
+2026-12-20 09:54:12 - 423438308 - Result: Already redeemed
+2026-12-20 09:54:14 - Processing K1266-428192624 [343/349] for code: WINTER1220
+2026-12-20 09:54:14 - 428192624 - Result: Successfully redeemed
+2026-12-20 09:54:15 - Processing K1266-428783906 [344/349] for code: WINTER1220
+2026-12-20 09:54:15 - 428783906 - Result: Successfully redeemed
+2026-12-20 09:54:16 - Processing K1266-429292382 [345/349] for code: WINTER1220
+2026-12-20 09:54:16 - 429292382 - Result: Successfully redeemed
+2026-12-20 09:54:17 - Processing K1266-430872448 [346/349] for code: WINTER1220
+2026-12-20 09:54:18 - 430872448 - Result: Successfully redeemed
+2026-12-20 09:54:19 - Processing K1266-436199125 [347/349] for code: WINTER1220
+2026-12-20 09:54:19 - 436199125 - Result: Already redeemed
+2026-12-20 09:54:20 - Processing K1266-440301202 [348/349] for code: WINTER1220
+2026-12-20 09:54:20 - 440301202 - Result: Already redeemed
+2026-12-20 09:54:21 - Processing K1266-448271166 [349/349] for code: WINTER1220
+2026-12-20 09:54:22 - 448271166 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-20 09:54:24 - 448271166 - Result: Successfully redeemed
+2026-12-20 09:54:25 - --- Cycle finished. Total processed: 349/349 ---
+2026-12-20 09:54:25 - 
+========================= Redemption Summary =========================
+2026-12-20 09:54:25 - Code Redeemed: WINTER1220
+2026-12-20 09:54:25 - Total Unique Player IDs Found: 349
+2026-12-20 09:54:25 - Total Player IDs Processed: 349
+2026-12-20 09:54:25 - Successfully redeemed: 305
+2026-12-20 09:54:25 - Already redeemed: 33
+2026-12-20 09:54:25 - Wrong kingdom: 0
+2026-12-20 09:54:25 - Other Errors/Failures: 11
+2026-12-20 09:54:25 - Rate Limit Events: 0
+2026-12-20 09:54:25 - Total execution time: 00:12:27
+2026-12-20 09:54:25 - ======================================================================
