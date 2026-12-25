@@ -68891,3 +68891,757 @@
 2026-12-25 12:55:07 - Rate Limit Events: 0
 2026-12-25 12:55:07 - Total execution time: 00:16:04
 2026-12-25 12:55:07 - ======================================================================
+2026-12-25 13:23:24 - Starting manual redemption for code: SANTAHEARD
+2026-12-25 13:23:24 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2026-12-25 13:23:24 - Total unique player IDs to process: 349
+2026-12-25 13:23:24 - 
+=== Starting redemption for gift code: SANTAHEARD ===
+2026-12-25 13:23:24 - Total unique player IDs to process: 349
+2026-12-25 13:23:24 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-25 13:23:24 - Processing K1266-134948830 [1/349] for code: SANTAHEARD
+2026-12-25 13:23:25 - 134948830 - Result: Already redeemed
+2026-12-25 13:23:26 - Processing K1266-137881550 [2/349] for code: SANTAHEARD
+2026-12-25 13:23:26 - 137881550 - Result: Already redeemed
+2026-12-25 13:23:27 - Processing K1266-138078147 [3/349] for code: SANTAHEARD
+2026-12-25 13:23:27 - 138078147 - Result: Already redeemed
+2026-12-25 13:23:29 - Processing K1266-159388060 [4/349] for code: SANTAHEARD
+2026-12-25 13:23:29 - 159388060 - Result: Already redeemed
+2026-12-25 13:23:30 - Processing K1266-159437876 [5/349] for code: SANTAHEARD
+2026-12-25 13:23:30 - 159437876 - Result: Already redeemed
+2026-12-25 13:23:31 - Processing K1266-160141562 [6/349] for code: SANTAHEARD
+2026-12-25 13:23:32 - 160141562 - Result: Already redeemed
+2026-12-25 13:23:33 - Processing K1266-160289155 [7/349] for code: SANTAHEARD
+2026-12-25 13:23:33 - 160289155 - Result: Already redeemed
+2026-12-25 13:23:34 - Processing K1266-160387420 [8/349] for code: SANTAHEARD
+2026-12-25 13:23:34 - 160387420 - Result: Already redeemed
+2026-12-25 13:23:35 - Processing K1266-160617102 [9/349] for code: SANTAHEARD
+2026-12-25 13:23:35 - 160617102 - Result: Already redeemed
+2026-12-25 13:23:37 - Processing K1266-160961411 [10/349] for code: SANTAHEARD
+2026-12-25 13:23:37 - 160961411 - Result: Already redeemed
+2026-12-25 13:23:38 - Processing K1266-160977214 [11/349] for code: SANTAHEARD
+2026-12-25 13:23:38 - 160977214 - Result: Already redeemed
+2026-12-25 13:23:40 - Processing K1266-161174001 [12/349] for code: SANTAHEARD
+2026-12-25 13:23:40 - 161174001 - Result: Already redeemed
+2026-12-25 13:23:41 - Processing K1266-161223459 [13/349] for code: SANTAHEARD
+2026-12-25 13:23:41 - 161223459 - Result: Already redeemed
+2026-12-25 13:23:43 - Processing K1266-161321233 [14/349] for code: SANTAHEARD
+2026-12-25 13:23:43 - 161321233 - Result: Already redeemed
+2026-12-25 13:23:44 - Processing K1266-161387367 [15/349] for code: SANTAHEARD
+2026-12-25 13:23:44 - 161387367 - Result: Already redeemed
+2026-12-25 13:23:45 - Processing K1266-161600251 [16/349] for code: SANTAHEARD
+2026-12-25 13:23:45 - 161600251 - Result: Already redeemed
+2026-12-25 13:23:46 - Processing K1266-161616297 [17/349] for code: SANTAHEARD
+2026-12-25 13:23:47 - 161616297 - Result: Already redeemed
+2026-12-25 13:23:48 - Processing K1266-162042375 [18/349] for code: SANTAHEARD
+2026-12-25 13:23:48 - 162042375 - Result: Already redeemed
+2026-12-25 13:23:49 - Processing K1266-162402979 [19/349] for code: SANTAHEARD
+2026-12-25 13:23:49 - 162402979 - Result: Already redeemed
+2026-12-25 13:23:50 - Processing K1266-162501078 [20/349] for code: SANTAHEARD
+2026-12-25 13:23:50 - 162501078 - Result: Already redeemed
+2026-12-25 13:23:52 - Processing K1266-162812562 [21/349] for code: SANTAHEARD
+2026-12-25 13:23:52 - 162812562 - Result: Already redeemed
+2026-12-25 13:23:53 - Processing K1266-162910751 [22/349] for code: SANTAHEARD
+2026-12-25 13:23:53 - 162910751 - Result: Already redeemed
+2026-12-25 13:23:54 - Processing K1266-163042051 [23/349] for code: SANTAHEARD
+2026-12-25 13:23:55 - 163042051 - Result: Successfully redeemed
+2026-12-25 13:23:56 - Processing K1266-163385778 [24/349] for code: SANTAHEARD
+2026-12-25 13:23:56 - 163385778 - Result: Already redeemed
+2026-12-25 13:23:57 - Processing K1266-166002850 [25/349] for code: SANTAHEARD
+2026-12-25 13:23:57 - 166002850 - Result: Already redeemed
+2026-12-25 13:23:58 - Processing K1266-168075619 [26/349] for code: SANTAHEARD
+2026-12-25 13:23:58 - 168075619 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-25 13:24:00 - 168075619 - Result: Successfully redeemed
+2026-12-25 13:24:02 - Processing K1266-171034082 [27/349] for code: SANTAHEARD
+2026-12-25 13:24:02 - 171034082 - Result: Already redeemed
+2026-12-25 13:24:03 - Processing K1266-171492491 [28/349] for code: SANTAHEARD
+2026-12-25 13:24:03 - 171492491 - Result: Already redeemed
+2026-12-25 13:24:04 - Processing K1266-171738442 [29/349] for code: SANTAHEARD
+2026-12-25 13:24:04 - 171738442 - Result: Successfully redeemed
+2026-12-25 13:24:05 - Processing K1266-176448172 [30/349] for code: SANTAHEARD
+2026-12-25 13:24:05 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:24:09 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:24:18 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:24:30 - 176448172 - Result: Redemption request failed
+2026-12-25 13:24:31 - Processing K1266-176742470 [31/349] for code: SANTAHEARD
+2026-12-25 13:24:31 - 176742470 - Result: Already redeemed
+2026-12-25 13:24:32 - Processing K1266-176939042 [32/349] for code: SANTAHEARD
+2026-12-25 13:24:32 - 176939042 - Result: Already redeemed
+2026-12-25 13:24:34 - Processing K1266-176955954 [33/349] for code: SANTAHEARD
+2026-12-25 13:24:34 - 176955954 - Result: Already redeemed
+2026-12-25 13:24:35 - Processing K1266-177004482 [34/349] for code: SANTAHEARD
+2026-12-25 13:24:35 - 177004482 - Result: Already redeemed
+2026-12-25 13:24:37 - Processing K1266-177430530 [35/349] for code: SANTAHEARD
+2026-12-25 13:24:37 - 177430530 - Result: Already redeemed
+2026-12-25 13:24:38 - Processing K1266-177578072 [36/349] for code: SANTAHEARD
+2026-12-25 13:24:38 - 177578072 - Result: Already redeemed
+2026-12-25 13:24:39 - Processing K1266-177594975 [37/349] for code: SANTAHEARD
+2026-12-25 13:24:39 - 177594975 - Result: Already redeemed
+2026-12-25 13:24:40 - Processing K1266-177643662 [38/349] for code: SANTAHEARD
+2026-12-25 13:24:41 - 177643662 - Result: Already redeemed
+2026-12-25 13:24:42 - Processing K1266-177741835 [39/349] for code: SANTAHEARD
+2026-12-25 13:24:42 - 177741835 - Result: Already redeemed
+2026-12-25 13:24:43 - Processing K1266-177742515 [40/349] for code: SANTAHEARD
+2026-12-25 13:24:43 - 177742515 - Result: Already redeemed
+2026-12-25 13:24:44 - Processing K1266-177758431 [41/349] for code: SANTAHEARD
+2026-12-25 13:24:45 - 177758431 - Result: Already redeemed
+2026-12-25 13:24:46 - Processing K1266-177889207 [42/349] for code: SANTAHEARD
+2026-12-25 13:24:46 - 177889207 - Result: Already redeemed
+2026-12-25 13:24:47 - Processing K1266-177889304 [43/349] for code: SANTAHEARD
+2026-12-25 13:24:47 - 177889304 - Result: Already redeemed
+2026-12-25 13:24:48 - Processing K1266-178003863 [44/349] for code: SANTAHEARD
+2026-12-25 13:24:49 - 178003863 - Result: Already redeemed
+2026-12-25 13:24:50 - Processing K1266-178167737 [45/349] for code: SANTAHEARD
+2026-12-25 13:24:50 - 178167737 - Result: Already redeemed
+2026-12-25 13:24:51 - Processing K1266-178282383 [46/349] for code: SANTAHEARD
+2026-12-25 13:24:51 - 178282383 - Result: Already redeemed
+2026-12-25 13:24:53 - Processing K1266-178298638 [47/349] for code: SANTAHEARD
+2026-12-25 13:24:53 - 178298638 - Result: Already redeemed
+2026-12-25 13:24:54 - Processing K1266-178298685 [48/349] for code: SANTAHEARD
+2026-12-25 13:24:54 - 178298685 - Result: Already redeemed
+2026-12-25 13:24:55 - Processing K1266-178828379 [49/349] for code: SANTAHEARD
+2026-12-25 13:24:55 - 178828379 - Result: Already redeemed
+2026-12-25 13:24:57 - Processing K1266-178872530 [50/349] for code: SANTAHEARD
+2026-12-25 13:24:57 - 178872530 - Result: Already redeemed
+2026-12-25 13:24:58 - Processing K1266-179107716 [51/349] for code: SANTAHEARD
+2026-12-25 13:24:58 - 179107716 - Result: Already redeemed
+2026-12-25 13:24:59 - Processing K1266-179216885 [52/349] for code: SANTAHEARD
+2026-12-25 13:24:59 - 179216885 - Result: Already redeemed
+2026-12-25 13:25:01 - Processing K1266-179515454 [53/349] for code: SANTAHEARD
+2026-12-25 13:25:01 - 179515454 - Result: Already redeemed
+2026-12-25 13:25:02 - Processing K1266-179675357 [54/349] for code: SANTAHEARD
+2026-12-25 13:25:02 - 179675357 - Result: Already redeemed
+2026-12-25 13:25:03 - Processing K1266-179691958 [55/349] for code: SANTAHEARD
+2026-12-25 13:25:04 - 179691958 - Result: Already redeemed
+2026-12-25 13:25:05 - Processing K1266-179937381 [56/349] for code: SANTAHEARD
+2026-12-25 13:25:05 - 179937381 - Result: Already redeemed
+2026-12-25 13:25:06 - Processing K1266-180084701 [57/349] for code: SANTAHEARD
+2026-12-25 13:25:06 - 180084701 - Result: Already redeemed
+2026-12-25 13:25:07 - Processing K1266-180347034 [58/349] for code: SANTAHEARD
+2026-12-25 13:25:07 - 180347034 - Result: Already redeemed
+2026-12-25 13:25:09 - Processing K1266-180368647 [59/349] for code: SANTAHEARD
+2026-12-25 13:25:09 - 180368647 - Result: Already redeemed
+2026-12-25 13:25:10 - Processing K1266-180369159 [60/349] for code: SANTAHEARD
+2026-12-25 13:25:10 - 180369159 - Result: Already redeemed
+2026-12-25 13:25:11 - Processing K1266-180385375 [61/349] for code: SANTAHEARD
+2026-12-25 13:25:11 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:25:15 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:25:23 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:25:35 - 180385375 - Result: Redemption request failed
+2026-12-25 13:25:37 - Processing K1266-180385792 [62/349] for code: SANTAHEARD
+2026-12-25 13:25:37 - 180385792 - Result: Already redeemed
+2026-12-25 13:25:38 - Processing K1266-180418498 [63/349] for code: SANTAHEARD
+2026-12-25 13:25:38 - 180418498 - Result: Already redeemed
+2026-12-25 13:25:39 - Processing K1266-180434357 [64/349] for code: SANTAHEARD
+2026-12-25 13:25:39 - 180434357 - Result: Already redeemed
+2026-12-25 13:25:40 - Processing K1266-180451010 [65/349] for code: SANTAHEARD
+2026-12-25 13:25:41 - 180451010 - Result: Already redeemed
+2026-12-25 13:25:42 - Processing K1266-180483302 [66/349] for code: SANTAHEARD
+2026-12-25 13:25:42 - 180483302 - Result: Already redeemed
+2026-12-25 13:25:43 - Processing K1266-180516559 [67/349] for code: SANTAHEARD
+2026-12-25 13:25:43 - 180516559 - Result: Already redeemed
+2026-12-25 13:25:45 - Processing K1266-180565782 [68/349] for code: SANTAHEARD
+2026-12-25 13:25:45 - 180565782 - Result: Already redeemed
+2026-12-25 13:25:46 - Processing K1266-180581975 [69/349] for code: SANTAHEARD
+2026-12-25 13:25:46 - 180581975 - Result: Already redeemed
+2026-12-25 13:25:48 - Processing K1266-180582116 [70/349] for code: SANTAHEARD
+2026-12-25 13:25:48 - 180582116 - Result: Already redeemed
+2026-12-25 13:25:49 - Processing K1266-180588134 [71/349] for code: SANTAHEARD
+2026-12-25 13:25:49 - 180588134 - Result: Already redeemed
+2026-12-25 13:25:50 - Processing K1266-180598416 [72/349] for code: SANTAHEARD
+2026-12-25 13:25:51 - 180598416 - Result: Already redeemed
+2026-12-25 13:25:52 - Processing K1266-180614319 [73/349] for code: SANTAHEARD
+2026-12-25 13:25:52 - 180614319 - Result: Already redeemed
+2026-12-25 13:25:54 - Processing K1266-180636958 [74/349] for code: SANTAHEARD
+2026-12-25 13:25:54 - 180636958 - Result: Already redeemed
+2026-12-25 13:25:55 - Processing K1266-180647291 [75/349] for code: SANTAHEARD
+2026-12-25 13:25:55 - 180647291 - Result: Already redeemed
+2026-12-25 13:25:56 - Processing K1266-180647824 [76/349] for code: SANTAHEARD
+2026-12-25 13:25:56 - 180647824 - Result: Already redeemed
+2026-12-25 13:25:58 - Processing K1266-180669914 [77/349] for code: SANTAHEARD
+2026-12-25 13:25:58 - 180669914 - Result: Already redeemed
+2026-12-25 13:25:59 - Processing K1266-180696652 [78/349] for code: SANTAHEARD
+2026-12-25 13:25:59 - 180696652 - Result: Already redeemed
+2026-12-25 13:26:00 - Processing K1266-180729920 [79/349] for code: SANTAHEARD
+2026-12-25 13:26:01 - 180729920 - Result: Already redeemed
+2026-12-25 13:26:02 - Processing K1266-180778760 [80/349] for code: SANTAHEARD
+2026-12-25 13:26:02 - 180778760 - Result: Already redeemed
+2026-12-25 13:26:03 - Processing K1266-180779049 [81/349] for code: SANTAHEARD
+2026-12-25 13:26:03 - 180779049 - Result: Already redeemed
+2026-12-25 13:26:05 - Processing K1266-180827986 [82/349] for code: SANTAHEARD
+2026-12-25 13:26:05 - 180827986 - Result: Already redeemed
+2026-12-25 13:26:06 - Processing K1266-180893684 [83/349] for code: SANTAHEARD
+2026-12-25 13:26:06 - 180893684 - Result: Already redeemed
+2026-12-25 13:26:07 - Processing K1266-180893765 [84/349] for code: SANTAHEARD
+2026-12-25 13:26:08 - 180893765 - Result: Already redeemed
+2026-12-25 13:26:09 - Processing K1266-180909451 [85/349] for code: SANTAHEARD
+2026-12-25 13:26:09 - 180909451 - Result: Already redeemed
+2026-12-25 13:26:10 - Processing K1266-180959009 [86/349] for code: SANTAHEARD
+2026-12-25 13:26:10 - 180959009 - Result: Already redeemed
+2026-12-25 13:26:11 - Processing K1266-180975047 [87/349] for code: SANTAHEARD
+2026-12-25 13:26:12 - 180975047 - Result: Already redeemed
+2026-12-25 13:26:13 - Processing K1266-180975180 [88/349] for code: SANTAHEARD
+2026-12-25 13:26:13 - 180975180 - Result: Already redeemed
+2026-12-25 13:26:14 - Processing K1266-181008488 [89/349] for code: SANTAHEARD
+2026-12-25 13:26:14 - 181008488 - Result: Already redeemed
+2026-12-25 13:26:16 - Processing K1266-181024577 [90/349] for code: SANTAHEARD
+2026-12-25 13:26:16 - 181024577 - Result: Already redeemed
+2026-12-25 13:26:17 - Processing K1266-181090100 [91/349] for code: SANTAHEARD
+2026-12-25 13:26:17 - 181090100 - Result: Already redeemed
+2026-12-25 13:26:18 - Processing K1266-181106609 [92/349] for code: SANTAHEARD
+2026-12-25 13:26:18 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:26:22 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:26:30 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:26:42 - 181106609 - Result: Redemption request failed
+2026-12-25 13:26:44 - Processing K1266-181122260 [93/349] for code: SANTAHEARD
+2026-12-25 13:26:44 - 181122260 - Result: Already redeemed
+2026-12-25 13:26:45 - Processing K1266-181128922 [94/349] for code: SANTAHEARD
+2026-12-25 13:26:45 - 181128922 - Result: Already redeemed
+2026-12-25 13:26:46 - Processing K1266-181139114 [95/349] for code: SANTAHEARD
+2026-12-25 13:26:46 - 181139114 - Result: Already redeemed
+2026-12-25 13:26:48 - Processing K1266-181171461 [96/349] for code: SANTAHEARD
+2026-12-25 13:26:48 - 181171461 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-25 13:26:50 - 181171461 - Result: Successfully redeemed
+2026-12-25 13:26:51 - Processing K1266-181335322 [97/349] for code: SANTAHEARD
+2026-12-25 13:26:51 - 181335322 - Result: Already redeemed
+2026-12-25 13:26:53 - Processing K1266-181340930 [98/349] for code: SANTAHEARD
+2026-12-25 13:26:53 - 181340930 - Result: Already redeemed
+2026-12-25 13:26:54 - Processing K1266-181351852 [99/349] for code: SANTAHEARD
+2026-12-25 13:26:54 - 181351852 - Result: Already redeemed
+2026-12-25 13:26:55 - Processing K1266-181374419 [100/349] for code: SANTAHEARD
+2026-12-25 13:26:55 - 181374419 - Result: Already redeemed
+2026-12-25 13:26:57 - Processing K1266-181384836 [101/349] for code: SANTAHEARD
+2026-12-25 13:26:57 - 181384836 - Result: Already redeemed
+2026-12-25 13:26:58 - Processing K1266-181385198 [102/349] for code: SANTAHEARD
+2026-12-25 13:26:58 - 181385198 - Result: Already redeemed
+2026-12-25 13:26:59 - Processing K1266-181401589 [103/349] for code: SANTAHEARD
+2026-12-25 13:26:59 - 181401589 - Result: Already redeemed
+2026-12-25 13:27:00 - Processing K1266-181407057 [104/349] for code: SANTAHEARD
+2026-12-25 13:27:01 - 181407057 - Result: Already redeemed
+2026-12-25 13:27:02 - Processing K1266-181433954 [105/349] for code: SANTAHEARD
+2026-12-25 13:27:02 - 181433954 - Result: Already redeemed
+2026-12-25 13:27:03 - Processing K1266-181466879 [106/349] for code: SANTAHEARD
+2026-12-25 13:27:03 - 181466879 - Result: Already redeemed
+2026-12-25 13:27:04 - Processing K1266-181482560 [107/349] for code: SANTAHEARD
+2026-12-25 13:27:04 - 181482560 - Result: Already redeemed
+2026-12-25 13:27:06 - Processing K1266-181515253 [108/349] for code: SANTAHEARD
+2026-12-25 13:27:06 - 181515253 - Result: Already redeemed
+2026-12-25 13:27:07 - Processing K1266-181516335 [109/349] for code: SANTAHEARD
+2026-12-25 13:27:07 - 181516335 - Result: Already redeemed
+2026-12-25 13:27:08 - Processing K1266-181521367 [110/349] for code: SANTAHEARD
+2026-12-25 13:27:08 - 181521367 - Result: Successfully redeemed
+2026-12-25 13:27:10 - Processing K1266-181531678 [111/349] for code: SANTAHEARD
+2026-12-25 13:27:10 - 181531678 - Result: Already redeemed
+2026-12-25 13:27:11 - Processing K1266-181548141 [112/349] for code: SANTAHEARD
+2026-12-25 13:27:11 - 181548141 - Result: Already redeemed
+2026-12-25 13:27:12 - Processing K1266-181614011 [113/349] for code: SANTAHEARD
+2026-12-25 13:27:12 - 181614011 - Result: Already redeemed
+2026-12-25 13:27:14 - Processing K1266-181663028 [114/349] for code: SANTAHEARD
+2026-12-25 13:27:14 - 181663028 - Result: Already redeemed
+2026-12-25 13:27:15 - Processing K1266-181712653 [115/349] for code: SANTAHEARD
+2026-12-25 13:27:15 - 181712653 - Result: Already redeemed
+2026-12-25 13:27:16 - Processing K1266-181728933 [116/349] for code: SANTAHEARD
+2026-12-25 13:27:16 - 181728933 - Result: Already redeemed
+2026-12-25 13:27:18 - Processing K1266-181734398 [117/349] for code: SANTAHEARD
+2026-12-25 13:27:18 - 181734398 - Result: Already redeemed
+2026-12-25 13:27:19 - Processing K1266-181761437 [118/349] for code: SANTAHEARD
+2026-12-25 13:27:19 - 181761437 - Result: Already redeemed
+2026-12-25 13:27:21 - Processing K1266-181794115 [119/349] for code: SANTAHEARD
+2026-12-25 13:27:21 - 181794115 - Result: Already redeemed
+2026-12-25 13:27:22 - Processing K1266-181816445 [120/349] for code: SANTAHEARD
+2026-12-25 13:27:22 - 181816445 - Result: Already redeemed
+2026-12-25 13:27:23 - Processing K1266-181859892 [121/349] for code: SANTAHEARD
+2026-12-25 13:27:23 - 181859892 - Result: Already redeemed
+2026-12-25 13:27:25 - Processing K1266-181859948 [122/349] for code: SANTAHEARD
+2026-12-25 13:27:25 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:27:29 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:27:37 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:27:49 - 181859948 - Result: Redemption request failed
+2026-12-25 13:27:50 - Processing K1266-181860336 [123/349] for code: SANTAHEARD
+2026-12-25 13:27:50 - 181860336 - Result: Already redeemed
+2026-12-25 13:27:51 - Processing K1266-181882185 [124/349] for code: SANTAHEARD
+2026-12-25 13:27:51 - 181882185 - Result: Already redeemed
+2026-12-25 13:27:52 - Processing K1266-181892750 [125/349] for code: SANTAHEARD
+2026-12-25 13:27:52 - 181892750 - Result: Already redeemed
+2026-12-25 13:27:53 - Processing K1266-181941995 [126/349] for code: SANTAHEARD
+2026-12-25 13:27:54 - 181941995 - Result: Already redeemed
+2026-12-25 13:27:55 - Processing K1266-181958341 [127/349] for code: SANTAHEARD
+2026-12-25 13:27:55 - 181958341 - Result: Already redeemed
+2026-12-25 13:27:56 - Processing K1266-181958534 [128/349] for code: SANTAHEARD
+2026-12-25 13:27:56 - 181958534 - Result: Already redeemed
+2026-12-25 13:27:58 - Processing K1266-182007379 [129/349] for code: SANTAHEARD
+2026-12-25 13:27:58 - 182007379 - Result: Already redeemed
+2026-12-25 13:27:59 - Processing K1266-182013382 [130/349] for code: SANTAHEARD
+2026-12-25 13:27:59 - 182013382 - Result: Already redeemed
+2026-12-25 13:28:01 - Processing K1266-182022970 [131/349] for code: SANTAHEARD
+2026-12-25 13:28:01 - 182022970 - Result: Already redeemed
+2026-12-25 13:28:02 - Processing K1266-182046115 [132/349] for code: SANTAHEARD
+2026-12-25 13:28:02 - 182046115 - Result: Already redeemed
+2026-12-25 13:28:03 - Processing K1266-182072645 [133/349] for code: SANTAHEARD
+2026-12-25 13:28:03 - 182072645 - Result: Already redeemed
+2026-12-25 13:28:05 - Processing K1266-182138227 [134/349] for code: SANTAHEARD
+2026-12-25 13:28:05 - 182138227 - Result: Already redeemed
+2026-12-25 13:28:06 - Processing K1266-182144355 [135/349] for code: SANTAHEARD
+2026-12-25 13:28:06 - 182144355 - Result: Already redeemed
+2026-12-25 13:28:07 - Processing K1266-182203508 [136/349] for code: SANTAHEARD
+2026-12-25 13:28:07 - 182203508 - Result: Successfully redeemed
+2026-12-25 13:28:09 - Processing K1266-182203900 [137/349] for code: SANTAHEARD
+2026-12-25 13:28:09 - 182203900 - Result: Already redeemed
+2026-12-25 13:28:10 - Processing K1266-182203950 [138/349] for code: SANTAHEARD
+2026-12-25 13:28:10 - 182203950 - Result: Already redeemed
+2026-12-25 13:28:11 - Processing K1266-182220426 [139/349] for code: SANTAHEARD
+2026-12-25 13:28:11 - 182220426 - Result: Already redeemed
+2026-12-25 13:28:12 - Processing K1266-182220585 [140/349] for code: SANTAHEARD
+2026-12-25 13:28:13 - 182220585 - Result: Already redeemed
+2026-12-25 13:28:14 - Processing K1266-182269737 [141/349] for code: SANTAHEARD
+2026-12-25 13:28:14 - 182269737 - Result: Already redeemed
+2026-12-25 13:28:15 - Processing K1266-182286440 [142/349] for code: SANTAHEARD
+2026-12-25 13:28:15 - 182286440 - Result: Already redeemed
+2026-12-25 13:28:17 - Processing K1266-182302366 [143/349] for code: SANTAHEARD
+2026-12-25 13:28:17 - 182302366 - Result: Already redeemed
+2026-12-25 13:28:18 - Processing K1266-182318888 [144/349] for code: SANTAHEARD
+2026-12-25 13:28:18 - 182318888 - Result: Already redeemed
+2026-12-25 13:28:19 - Processing K1266-182318938 [145/349] for code: SANTAHEARD
+2026-12-25 13:28:19 - 182318938 - Result: Already redeemed
+2026-12-25 13:28:20 - Processing K1266-182318966 [146/349] for code: SANTAHEARD
+2026-12-25 13:28:21 - 182318966 - Result: Already redeemed
+2026-12-25 13:28:22 - Processing K1266-182318992 [147/349] for code: SANTAHEARD
+2026-12-25 13:28:22 - 182318992 - Result: Already redeemed
+2026-12-25 13:28:23 - Processing K1266-182334781 [148/349] for code: SANTAHEARD
+2026-12-25 13:28:23 - 182334781 - Result: Already redeemed
+2026-12-25 13:28:25 - Processing K1266-182335566 [149/349] for code: SANTAHEARD
+2026-12-25 13:28:25 - 182335566 - Result: Already redeemed
+2026-12-25 13:28:26 - Processing K1266-182351447 [150/349] for code: SANTAHEARD
+2026-12-25 13:28:26 - 182351447 - Result: Already redeemed
+2026-12-25 13:28:28 - Processing K1266-182390223 [151/349] for code: SANTAHEARD
+2026-12-25 13:28:28 - 182390223 - Result: Already redeemed
+2026-12-25 13:28:29 - Processing K1266-182400586 [152/349] for code: SANTAHEARD
+2026-12-25 13:28:29 - 182400586 - Result: Already redeemed
+2026-12-25 13:28:30 - Processing K1266-182449206 [153/349] for code: SANTAHEARD
+2026-12-25 13:28:30 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:28:35 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:28:43 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:28:55 - 182449206 - Result: Redemption request failed
+2026-12-25 13:28:56 - Processing K1266-182450074 [154/349] for code: SANTAHEARD
+2026-12-25 13:28:56 - 182450074 - Result: Already redeemed
+2026-12-25 13:28:57 - Processing K1266-182472038 [155/349] for code: SANTAHEARD
+2026-12-25 13:28:57 - 182472038 - Result: Already redeemed
+2026-12-25 13:28:59 - Processing K1266-182488759 [156/349] for code: SANTAHEARD
+2026-12-25 13:28:59 - 182488759 - Result: Already redeemed
+2026-12-25 13:29:00 - Processing K1266-182531700 [157/349] for code: SANTAHEARD
+2026-12-25 13:29:00 - 182531700 - Result: Already redeemed
+2026-12-25 13:29:02 - Processing K1266-182646613 [158/349] for code: SANTAHEARD
+2026-12-25 13:29:02 - 182646613 - Result: Already redeemed
+2026-12-25 13:29:03 - Processing K1266-182668737 [159/349] for code: SANTAHEARD
+2026-12-25 13:29:03 - 182668737 - Result: Already redeemed
+2026-12-25 13:29:05 - Processing K1266-182679587 [160/349] for code: SANTAHEARD
+2026-12-25 13:29:05 - 182679587 - Result: Already redeemed
+2026-12-25 13:29:06 - Processing K1266-182717899 [161/349] for code: SANTAHEARD
+2026-12-25 13:29:06 - 182717899 - Result: Already redeemed
+2026-12-25 13:29:07 - Processing K1266-182767010 [162/349] for code: SANTAHEARD
+2026-12-25 13:29:07 - 182767010 - Result: Already redeemed
+2026-12-25 13:29:09 - Processing K1266-182810221 [163/349] for code: SANTAHEARD
+2026-12-25 13:29:09 - 182810221 - Result: Already redeemed
+2026-12-25 13:29:10 - Processing K1266-182842833 [164/349] for code: SANTAHEARD
+2026-12-25 13:29:10 - 182842833 - Result: Already redeemed
+2026-12-25 13:29:11 - Processing K1266-182848942 [165/349] for code: SANTAHEARD
+2026-12-25 13:29:11 - 182848942 - Result: Already redeemed
+2026-12-25 13:29:13 - Processing K1266-182849233 [166/349] for code: SANTAHEARD
+2026-12-25 13:29:13 - 182849233 - Result: Already redeemed
+2026-12-25 13:29:14 - Processing K1266-182858998 [167/349] for code: SANTAHEARD
+2026-12-25 13:29:14 - 182858998 - Result: Already redeemed
+2026-12-25 13:29:15 - Processing K1266-182859667 [168/349] for code: SANTAHEARD
+2026-12-25 13:29:15 - 182859667 - Result: Already redeemed
+2026-12-25 13:29:16 - Processing K1266-182892217 [169/349] for code: SANTAHEARD
+2026-12-25 13:29:17 - 182892217 - Result: Already redeemed
+2026-12-25 13:29:18 - Processing K1266-182898057 [170/349] for code: SANTAHEARD
+2026-12-25 13:29:18 - 182898057 - Result: Already redeemed
+2026-12-25 13:29:19 - Processing K1266-182908483 [171/349] for code: SANTAHEARD
+2026-12-25 13:29:19 - 182908483 - Result: Already redeemed
+2026-12-25 13:29:20 - Processing K1266-182941162 [172/349] for code: SANTAHEARD
+2026-12-25 13:29:20 - 182941162 - Result: Already redeemed
+2026-12-25 13:29:21 - Processing K1266-182941502 [173/349] for code: SANTAHEARD
+2026-12-25 13:29:22 - 182941502 - Result: Already redeemed
+2026-12-25 13:29:23 - Processing K1266-182957878 [174/349] for code: SANTAHEARD
+2026-12-25 13:29:23 - 182957878 - Result: Successfully redeemed
+2026-12-25 13:29:25 - Processing K1266-182990423 [175/349] for code: SANTAHEARD
+2026-12-25 13:29:25 - 182990423 - Result: Already redeemed
+2026-12-25 13:29:26 - Processing K1266-183028805 [176/349] for code: SANTAHEARD
+2026-12-25 13:29:26 - 183028805 - Result: Already redeemed
+2026-12-25 13:29:27 - Processing K1266-183029342 [177/349] for code: SANTAHEARD
+2026-12-25 13:29:27 - 183029342 - Result: Already redeemed
+2026-12-25 13:29:28 - Processing K1266-183039758 [178/349] for code: SANTAHEARD
+2026-12-25 13:29:29 - 183039758 - Result: Already redeemed
+2026-12-25 13:29:30 - Processing K1266-183072824 [179/349] for code: SANTAHEARD
+2026-12-25 13:29:30 - 183072824 - Result: Successfully redeemed
+2026-12-25 13:29:31 - Processing K1266-183089209 [180/349] for code: SANTAHEARD
+2026-12-25 13:29:31 - 183089209 - Result: Already redeemed
+2026-12-25 13:29:32 - Processing K1266-183104870 [181/349] for code: SANTAHEARD
+2026-12-25 13:29:32 - 183104870 - Result: Already redeemed
+2026-12-25 13:29:33 - Processing K1266-183121113 [182/349] for code: SANTAHEARD
+2026-12-25 13:29:33 - 183121113 - Result: Already redeemed
+2026-12-25 13:29:35 - Processing K1266-183121451 [183/349] for code: SANTAHEARD
+2026-12-25 13:29:35 - 183121451 - Result: Already redeemed
+2026-12-25 13:29:36 - Processing K1266-183137287 [184/349] for code: SANTAHEARD
+2026-12-25 13:29:36 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:29:40 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:29:48 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:30:00 - 183137287 - Result: Redemption request failed
+2026-12-25 13:30:02 - Processing K1266-183154303 [185/349] for code: SANTAHEARD
+2026-12-25 13:30:02 - 183154303 - Result: Already redeemed
+2026-12-25 13:30:03 - Processing K1266-183154798 [186/349] for code: SANTAHEARD
+2026-12-25 13:30:03 - 183154798 - Result: Already redeemed
+2026-12-25 13:30:04 - Processing K1266-183170657 [187/349] for code: SANTAHEARD
+2026-12-25 13:30:04 - 183170657 - Result: Already redeemed
+2026-12-25 13:30:06 - Processing K1266-183219343 [188/349] for code: SANTAHEARD
+2026-12-25 13:30:06 - 183219343 - Result: Already redeemed
+2026-12-25 13:30:07 - Processing K1266-183285360 [189/349] for code: SANTAHEARD
+2026-12-25 13:30:07 - 183285360 - Result: Already redeemed
+2026-12-25 13:30:08 - Processing K1266-183317601 [190/349] for code: SANTAHEARD
+2026-12-25 13:30:09 - 183317601 - Result: Already redeemed
+2026-12-25 13:30:10 - Processing K1266-183350823 [191/349] for code: SANTAHEARD
+2026-12-25 13:30:10 - 183350823 - Result: Already redeemed
+2026-12-25 13:30:11 - Processing K1266-183366693 [192/349] for code: SANTAHEARD
+2026-12-25 13:30:11 - 183366693 - Result: Already redeemed
+2026-12-25 13:30:12 - Processing K1266-183367342 [193/349] for code: SANTAHEARD
+2026-12-25 13:30:12 - 183367342 - Result: Already redeemed
+2026-12-25 13:30:13 - Processing K1266-183383666 [194/349] for code: SANTAHEARD
+2026-12-25 13:30:13 - 183383666 - Result: Already redeemed
+2026-12-25 13:30:15 - Processing K1266-183384158 [195/349] for code: SANTAHEARD
+2026-12-25 13:30:15 - 183384158 - Result: Already redeemed
+2026-12-25 13:30:16 - Processing K1266-183455373 [196/349] for code: SANTAHEARD
+2026-12-25 13:30:16 - 183455373 - Result: Already redeemed
+2026-12-25 13:30:17 - Processing K1266-183498033 [197/349] for code: SANTAHEARD
+2026-12-25 13:30:17 - 183498033 - Result: Already redeemed
+2026-12-25 13:30:18 - Processing K1266-183531242 [198/349] for code: SANTAHEARD
+2026-12-25 13:30:19 - 183531242 - Result: Already redeemed
+2026-12-25 13:30:20 - Processing K1266-183563334 [199/349] for code: SANTAHEARD
+2026-12-25 13:30:20 - 183563334 - Result: Already redeemed
+2026-12-25 13:30:21 - Processing K1266-183579641 [200/349] for code: SANTAHEARD
+2026-12-25 13:30:21 - 183579641 - Result: Already redeemed
+2026-12-25 13:30:23 - Processing K1266-183602956 [201/349] for code: SANTAHEARD
+2026-12-25 13:30:23 - 183602956 - Result: Already redeemed
+2026-12-25 13:30:24 - Processing K1266-183635567 [202/349] for code: SANTAHEARD
+2026-12-25 13:30:24 - 183635567 - Result: Already redeemed
+2026-12-25 13:30:25 - Processing K1266-183662249 [203/349] for code: SANTAHEARD
+2026-12-25 13:30:26 - 183662249 - Result: Already redeemed
+2026-12-25 13:30:27 - Processing K1266-183678347 [204/349] for code: SANTAHEARD
+2026-12-25 13:30:27 - 183678347 - Result: Already redeemed
+2026-12-25 13:30:29 - Processing K1266-183695044 [205/349] for code: SANTAHEARD
+2026-12-25 13:30:29 - 183695044 - Result: Already redeemed
+2026-12-25 13:30:30 - Processing K1266-183744074 [206/349] for code: SANTAHEARD
+2026-12-25 13:30:30 - 183744074 - Result: Already redeemed
+2026-12-25 13:30:31 - Processing K1266-183760133 [207/349] for code: SANTAHEARD
+2026-12-25 13:30:31 - 183760133 - Result: Already redeemed
+2026-12-25 13:30:33 - Processing K1266-183776526 [208/349] for code: SANTAHEARD
+2026-12-25 13:30:33 - 183776526 - Result: Already redeemed
+2026-12-25 13:30:34 - Processing K1266-183799231 [209/349] for code: SANTAHEARD
+2026-12-25 13:30:34 - 183799231 - Result: Successfully redeemed
+2026-12-25 13:30:35 - Processing K1266-183809202 [210/349] for code: SANTAHEARD
+2026-12-25 13:30:35 - 183809202 - Result: Already redeemed
+2026-12-25 13:30:37 - Processing K1266-183826046 [211/349] for code: SANTAHEARD
+2026-12-25 13:30:37 - 183826046 - Result: Already redeemed
+2026-12-25 13:30:38 - Processing K1266-183826363 [212/349] for code: SANTAHEARD
+2026-12-25 13:30:38 - 183826363 - Result: Successfully redeemed
+2026-12-25 13:30:39 - Processing K1266-183842707 [213/349] for code: SANTAHEARD
+2026-12-25 13:30:40 - 183842707 - Result: Already redeemed
+2026-12-25 13:30:41 - Processing K1266-183864332 [214/349] for code: SANTAHEARD
+2026-12-25 13:30:41 - 183864332 - Result: Already redeemed
+2026-12-25 13:30:42 - Processing K1266-183897678 [215/349] for code: SANTAHEARD
+2026-12-25 13:30:43 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:30:47 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:30:55 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:31:07 - 183897678 - Result: Redemption request failed
+2026-12-25 13:31:08 - Processing K1266-183907791 [216/349] for code: SANTAHEARD
+2026-12-25 13:31:08 - 183907791 - Result: Already redeemed
+2026-12-25 13:31:09 - Processing K1266-183907855 [217/349] for code: SANTAHEARD
+2026-12-25 13:31:09 - 183907855 - Result: Already redeemed
+2026-12-25 13:31:11 - Processing K1266-183924658 [218/349] for code: SANTAHEARD
+2026-12-25 13:31:11 - 183924658 - Result: Already redeemed
+2026-12-25 13:31:12 - Processing K1266-183924660 [219/349] for code: SANTAHEARD
+2026-12-25 13:31:12 - 183924660 - Result: Already redeemed
+2026-12-25 13:31:13 - Processing K1266-183940809 [220/349] for code: SANTAHEARD
+2026-12-25 13:31:13 - 183940809 - Result: Already redeemed
+2026-12-25 13:31:15 - Processing K1266-183940867 [221/349] for code: SANTAHEARD
+2026-12-25 13:31:15 - 183940867 - Result: Already redeemed
+2026-12-25 13:31:16 - Processing K1266-183946385 [222/349] for code: SANTAHEARD
+2026-12-25 13:31:16 - 183946385 - Result: Already redeemed
+2026-12-25 13:31:18 - Processing K1266-183946804 [223/349] for code: SANTAHEARD
+2026-12-25 13:31:18 - 183946804 - Result: Already redeemed
+2026-12-25 13:31:19 - Processing K1266-183973904 [224/349] for code: SANTAHEARD
+2026-12-25 13:31:19 - 183973904 - Result: Already redeemed
+2026-12-25 13:31:20 - Processing K1266-183996371 [225/349] for code: SANTAHEARD
+2026-12-25 13:31:20 - 183996371 - Result: Already redeemed
+2026-12-25 13:31:22 - Processing K1266-184005794 [226/349] for code: SANTAHEARD
+2026-12-25 13:31:22 - 184005794 - Result: Already redeemed
+2026-12-25 13:31:23 - Processing K1266-184038545 [227/349] for code: SANTAHEARD
+2026-12-25 13:31:23 - 184038545 - Result: Already redeemed
+2026-12-25 13:31:24 - Processing K1266-184071743 [228/349] for code: SANTAHEARD
+2026-12-25 13:31:24 - 184071743 - Result: Already redeemed
+2026-12-25 13:31:25 - Processing K1266-184088377 [229/349] for code: SANTAHEARD
+2026-12-25 13:31:25 - 184088377 - Result: Already redeemed
+2026-12-25 13:31:26 - Processing K1266-184137674 [230/349] for code: SANTAHEARD
+2026-12-25 13:31:27 - 184137674 - Result: Already redeemed
+2026-12-25 13:31:28 - Processing K1266-184153916 [231/349] for code: SANTAHEARD
+2026-12-25 13:31:28 - 184153916 - Result: Already redeemed
+2026-12-25 13:31:30 - Processing K1266-184159552 [232/349] for code: SANTAHEARD
+2026-12-25 13:31:30 - 184159552 - Result: Already redeemed
+2026-12-25 13:31:31 - Processing K1266-184169916 [233/349] for code: SANTAHEARD
+2026-12-25 13:31:31 - 184169916 - Result: Already redeemed
+2026-12-25 13:31:32 - Processing K1266-184170263 [234/349] for code: SANTAHEARD
+2026-12-25 13:31:32 - 184170263 - Result: Already redeemed
+2026-12-25 13:31:34 - Processing K1266-184175883 [235/349] for code: SANTAHEARD
+2026-12-25 13:31:34 - 184175883 - Result: Already redeemed
+2026-12-25 13:31:35 - Processing K1266-184186546 [236/349] for code: SANTAHEARD
+2026-12-25 13:31:35 - 184186546 - Result: Already redeemed
+2026-12-25 13:31:37 - Processing K1266-184202442 [237/349] for code: SANTAHEARD
+2026-12-25 13:31:37 - 184202442 - Result: Already redeemed
+2026-12-25 13:31:38 - Processing K1266-184202684 [238/349] for code: SANTAHEARD
+2026-12-25 13:31:38 - 184202684 - Result: Already redeemed
+2026-12-25 13:31:39 - Processing K1266-184219240 [239/349] for code: SANTAHEARD
+2026-12-25 13:31:39 - 184219240 - Result: Already redeemed
+2026-12-25 13:31:41 - Processing K1266-184235170 [240/349] for code: SANTAHEARD
+2026-12-25 13:31:41 - 184235170 - Result: Already redeemed
+2026-12-25 13:31:42 - Processing K1266-184252103 [241/349] for code: SANTAHEARD
+2026-12-25 13:31:42 - 184252103 - Result: Already redeemed
+2026-12-25 13:31:44 - Processing K1266-184257548 [242/349] for code: SANTAHEARD
+2026-12-25 13:31:44 - 184257548 - Result: Successfully redeemed
+2026-12-25 13:31:45 - Processing K1266-184268236 [243/349] for code: SANTAHEARD
+2026-12-25 13:31:45 - 184268236 - Result: Already redeemed
+2026-12-25 13:31:47 - Processing K1266-184268332 [244/349] for code: SANTAHEARD
+2026-12-25 13:31:47 - 184268332 - Result: Already redeemed
+2026-12-25 13:31:48 - Processing K1266-184300583 [245/349] for code: SANTAHEARD
+2026-12-25 13:31:48 - 184300583 - Result: Already redeemed
+2026-12-25 13:31:49 - Processing K1266-184301120 [246/349] for code: SANTAHEARD
+2026-12-25 13:31:49 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:31:53 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:32:02 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:32:14 - 184301120 - Result: Redemption request failed
+2026-12-25 13:32:15 - Processing K1266-184301482 [247/349] for code: SANTAHEARD
+2026-12-25 13:32:15 - 184301482 - Result: Already redeemed
+2026-12-25 13:32:16 - Processing K1266-184306709 [248/349] for code: SANTAHEARD
+2026-12-25 13:32:16 - 184306709 - Result: Already redeemed
+2026-12-25 13:32:17 - Processing K1266-184323165 [249/349] for code: SANTAHEARD
+2026-12-25 13:32:17 - 184323165 - Result: Already redeemed
+2026-12-25 13:32:18 - Processing K1266-184334160 [250/349] for code: SANTAHEARD
+2026-12-25 13:32:19 - 184334160 - Result: Already redeemed
+2026-12-25 13:32:20 - Processing K1266-184334326 [251/349] for code: SANTAHEARD
+2026-12-25 13:32:20 - 184334326 - Result: Already redeemed
+2026-12-25 13:32:21 - Processing K1266-184355782 [252/349] for code: SANTAHEARD
+2026-12-25 13:32:21 - 184355782 - Result: Already redeemed
+2026-12-25 13:32:23 - Processing K1266-184355850 [253/349] for code: SANTAHEARD
+2026-12-25 13:32:23 - 184355850 - Result: Already redeemed
+2026-12-25 13:32:24 - Processing K1266-184366301 [254/349] for code: SANTAHEARD
+2026-12-25 13:32:24 - 184366301 - Result: Already redeemed
+2026-12-25 13:32:25 - Processing K1266-184366770 [255/349] for code: SANTAHEARD
+2026-12-25 13:32:25 - 184366770 - Result: Already redeemed
+2026-12-25 13:32:27 - Processing K1266-184382529 [256/349] for code: SANTAHEARD
+2026-12-25 13:32:27 - 184382529 - Result: Already redeemed
+2026-12-25 13:32:28 - Processing K1266-184398957 [257/349] for code: SANTAHEARD
+2026-12-25 13:32:28 - 184398957 - Result: Already redeemed
+2026-12-25 13:32:29 - Processing K1266-184448668 [258/349] for code: SANTAHEARD
+2026-12-25 13:32:30 - 184448668 - Result: Already redeemed
+2026-12-25 13:32:31 - Processing K1266-184481446 [259/349] for code: SANTAHEARD
+2026-12-25 13:32:31 - 184481446 - Result: Already redeemed
+2026-12-25 13:32:32 - Processing K1266-184497430 [260/349] for code: SANTAHEARD
+2026-12-25 13:32:32 - 184497430 - Result: Already redeemed
+2026-12-25 13:32:34 - Processing K1266-185033617 [261/349] for code: SANTAHEARD
+2026-12-25 13:32:34 - 185033617 - Result: Already redeemed
+2026-12-25 13:32:35 - Processing K1266-185122678 [262/349] for code: SANTAHEARD
+2026-12-25 13:32:35 - 185122678 - Result: Successfully redeemed
+2026-12-25 13:32:37 - Processing K1266-185164978 [263/349] for code: SANTAHEARD
+2026-12-25 13:32:37 - 185164978 - Result: Already redeemed
+2026-12-25 13:32:38 - Processing K1266-185214402 [264/349] for code: SANTAHEARD
+2026-12-25 13:32:38 - 185214402 - Result: Already redeemed
+2026-12-25 13:32:39 - Processing K1266-185284726 [265/349] for code: SANTAHEARD
+2026-12-25 13:32:40 - 185284726 - Result: Already redeemed
+2026-12-25 13:32:41 - Processing K1266-185410447 [266/349] for code: SANTAHEARD
+2026-12-25 13:32:41 - 185410447 - Result: Already redeemed
+2026-12-25 13:32:42 - Processing K1266-185480245 [267/349] for code: SANTAHEARD
+2026-12-25 13:32:42 - 185480245 - Result: Already redeemed
+2026-12-25 13:32:43 - Processing K1266-185673013 [268/349] for code: SANTAHEARD
+2026-12-25 13:32:44 - 185673013 - Result: Already redeemed
+2026-12-25 13:32:45 - Processing K1266-185918037 [269/349] for code: SANTAHEARD
+2026-12-25 13:32:45 - 185918037 - Result: Already redeemed
+2026-12-25 13:32:46 - Processing K1266-186458869 [270/349] for code: SANTAHEARD
+2026-12-25 13:32:46 - 186458869 - Result: Successfully redeemed
+2026-12-25 13:32:48 - Processing K1266-186459593 [271/349] for code: SANTAHEARD
+2026-12-25 13:32:48 - 186459593 - Result: Already redeemed
+2026-12-25 13:32:49 - Processing K1266-186524489 [272/349] for code: SANTAHEARD
+2026-12-25 13:32:49 - 186524489 - Result: Already redeemed
+2026-12-25 13:32:50 - Processing K1266-186672006 [273/349] for code: SANTAHEARD
+2026-12-25 13:32:50 - 186672006 - Result: Already redeemed
+2026-12-25 13:32:51 - Processing K1266-186966675 [274/349] for code: SANTAHEARD
+2026-12-25 13:32:51 - 186966675 - Result: Already redeemed
+2026-12-25 13:32:52 - Processing K1266-186967524 [275/349] for code: SANTAHEARD
+2026-12-25 13:32:53 - 186967524 - Result: Successfully redeemed
+2026-12-25 13:32:54 - Processing K1266-187028067 [276/349] for code: SANTAHEARD
+2026-12-25 13:32:54 - 187028067 - Result: Already redeemed
+2026-12-25 13:32:55 - Processing K1266-187102768 [277/349] for code: SANTAHEARD
+2026-12-25 13:32:55 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:32:59 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:33:07 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:33:19 - 187102768 - Result: Redemption request failed
+2026-12-25 13:33:20 - Processing K1266-187115851 [278/349] for code: SANTAHEARD
+2026-12-25 13:33:21 - 187115851 - Result: Already redeemed
+2026-12-25 13:33:22 - Processing K1266-187213112 [279/349] for code: SANTAHEARD
+2026-12-25 13:33:22 - 187213112 - Result: Already redeemed
+2026-12-25 13:33:23 - Processing K1266-187409290 [280/349] for code: SANTAHEARD
+2026-12-25 13:33:24 - 187409290 - Result: Already redeemed
+2026-12-25 13:33:25 - Processing K1266-187557134 [281/349] for code: SANTAHEARD
+2026-12-25 13:33:25 - 187557134 - Result: Already redeemed
+2026-12-25 13:33:26 - Processing K1266-187589555 [282/349] for code: SANTAHEARD
+2026-12-25 13:33:26 - 187589555 - Result: Already redeemed
+2026-12-25 13:33:27 - Processing K1266-187753702 [283/349] for code: SANTAHEARD
+2026-12-25 13:33:28 - 187753702 - Result: Already redeemed
+2026-12-25 13:33:29 - Processing K1266-187950439 [284/349] for code: SANTAHEARD
+2026-12-25 13:33:29 - 187950439 - Result: Already redeemed
+2026-12-25 13:33:30 - Processing K1266-188087741 [285/349] for code: SANTAHEARD
+2026-12-25 13:33:30 - 188087741 - Result: Already redeemed
+2026-12-25 13:33:32 - Processing K1266-188147152 [286/349] for code: SANTAHEARD
+2026-12-25 13:33:32 - 188147152 - Result: Already redeemed
+2026-12-25 13:33:33 - Processing K1266-188343144 [287/349] for code: SANTAHEARD
+2026-12-25 13:33:33 - 188343144 - Result: Already redeemed
+2026-12-25 13:33:34 - Processing K1266-188409270 [288/349] for code: SANTAHEARD
+2026-12-25 13:33:35 - 188409270 - Result: Already redeemed
+2026-12-25 13:33:36 - Processing K1266-188458046 [289/349] for code: SANTAHEARD
+2026-12-25 13:33:36 - 188458046 - Result: Already redeemed
+2026-12-25 13:33:37 - Processing K1266-188470196 [290/349] for code: SANTAHEARD
+2026-12-25 13:33:37 - 188470196 - Result: Already redeemed
+2026-12-25 13:33:39 - Processing K1266-188862376 [291/349] for code: SANTAHEARD
+2026-12-25 13:33:39 - 188862376 - Result: Already redeemed
+2026-12-25 13:33:40 - Processing K1266-189063297 [292/349] for code: SANTAHEARD
+2026-12-25 13:33:40 - 189063297 - Result: Already redeemed
+2026-12-25 13:33:41 - Processing K1266-189666103 [293/349] for code: SANTAHEARD
+2026-12-25 13:33:42 - 189666103 - Result: Already redeemed
+2026-12-25 13:33:43 - Processing K1266-190234418 [294/349] for code: SANTAHEARD
+2026-12-25 13:33:43 - 190234418 - Result: Already redeemed
+2026-12-25 13:33:44 - Processing K1266-190553232 [295/349] for code: SANTAHEARD
+2026-12-25 13:33:44 - 190553232 - Result: Already redeemed
+2026-12-25 13:33:45 - Processing K1266-190573918 [296/349] for code: SANTAHEARD
+2026-12-25 13:33:45 - 190573918 - Result: Already redeemed
+2026-12-25 13:33:47 - Processing K1266-192400838 [297/349] for code: SANTAHEARD
+2026-12-25 13:33:47 - 192400838 - Result: Successfully redeemed
+2026-12-25 13:33:48 - Processing K1266-193616382 [298/349] for code: SANTAHEARD
+2026-12-25 13:33:48 - 193616382 - Result: Already redeemed
+2026-12-25 13:33:50 - Processing K1266-194020665 [299/349] for code: SANTAHEARD
+2026-12-25 13:33:50 - 194020665 - Result: Already redeemed
+2026-12-25 13:33:51 - Processing K1266-194962807 [300/349] for code: SANTAHEARD
+2026-12-25 13:33:51 - 194962807 - Result: Already redeemed
+2026-12-25 13:33:52 - Processing K1266-195609436 [301/349] for code: SANTAHEARD
+2026-12-25 13:33:52 - 195609436 - Result: Already redeemed
+2026-12-25 13:33:53 - Processing K1266-196209781 [302/349] for code: SANTAHEARD
+2026-12-25 13:33:53 - 196209781 - Result: Already redeemed
+2026-12-25 13:33:54 - Processing K1266-197077736 [303/349] for code: SANTAHEARD
+2026-12-25 13:33:54 - 197077736 - Result: Already redeemed
+2026-12-25 13:33:55 - Processing K1266-197748881 [304/349] for code: SANTAHEARD
+2026-12-25 13:33:56 - 197748881 - Result: Already redeemed
+2026-12-25 13:33:57 - Processing K1266-199766078 [305/349] for code: SANTAHEARD
+2026-12-25 13:33:57 - 199766078 - Result: Already redeemed
+2026-12-25 13:33:58 - Processing K1266-202789741 [306/349] for code: SANTAHEARD
+2026-12-25 13:33:58 - 202789741 - Result: Already redeemed
+2026-12-25 13:33:59 - Processing K1266-208469366 [307/349] for code: SANTAHEARD
+2026-12-25 13:33:59 - 208469366 - Result: Already redeemed
+2026-12-25 13:34:01 - Processing K1266-209741428 [308/349] for code: SANTAHEARD
+2026-12-25 13:34:01 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:34:05 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:34:13 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:34:25 - 209741428 - Result: Redemption request failed
+2026-12-25 13:34:27 - Processing K1266-211074389 [309/349] for code: SANTAHEARD
+2026-12-25 13:34:27 - 211074389 - Result: Already redeemed
+2026-12-25 13:34:28 - Processing K1266-215719460 [310/349] for code: SANTAHEARD
+2026-12-25 13:34:28 - 215719460 - Result: Already redeemed
+2026-12-25 13:34:29 - Processing K1266-216820126 [311/349] for code: SANTAHEARD
+2026-12-25 13:34:29 - 216820126 - Result: Already redeemed
+2026-12-25 13:34:30 - Processing K1266-219382121 [312/349] for code: SANTAHEARD
+2026-12-25 13:34:31 - 219382121 - Result: Already redeemed
+2026-12-25 13:34:32 - Processing K1266-221299698 [313/349] for code: SANTAHEARD
+2026-12-25 13:34:32 - 221299698 - Result: Already redeemed
+2026-12-25 13:34:33 - Processing K1266-221309318 [314/349] for code: SANTAHEARD
+2026-12-25 13:34:33 - 221309318 - Result: Already redeemed
+2026-12-25 13:34:34 - Processing K1266-221445787 [315/349] for code: SANTAHEARD
+2026-12-25 13:34:34 - 221445787 - Result: Already redeemed
+2026-12-25 13:34:35 - Processing K1266-221883902 [316/349] for code: SANTAHEARD
+2026-12-25 13:34:36 - 221883902 - Result: Already redeemed
+2026-12-25 13:34:37 - Processing K1266-222531402 [317/349] for code: SANTAHEARD
+2026-12-25 13:34:37 - 222531402 - Result: Already redeemed
+2026-12-25 13:34:38 - Processing K1266-226209236 [318/349] for code: SANTAHEARD
+2026-12-25 13:34:38 - 226209236 - Result: Already redeemed
+2026-12-25 13:34:39 - Processing K1266-226703897 [319/349] for code: SANTAHEARD
+2026-12-25 13:34:40 - 226703897 - Result: Already redeemed
+2026-12-25 13:34:41 - Processing K1266-227970815 [320/349] for code: SANTAHEARD
+2026-12-25 13:34:41 - 227970815 - Result: Already redeemed
+2026-12-25 13:34:42 - Processing K1266-230653160 [321/349] for code: SANTAHEARD
+2026-12-25 13:34:42 - 230653160 - Result: Already redeemed
+2026-12-25 13:34:43 - Processing K1266-232510086 [322/349] for code: SANTAHEARD
+2026-12-25 13:34:43 - 232510086 - Result: Already redeemed
+2026-12-25 13:34:45 - Processing K1266-240864609 [323/349] for code: SANTAHEARD
+2026-12-25 13:34:45 - 240864609 - Result: Already redeemed
+2026-12-25 13:34:46 - Processing K1266-247760465 [324/349] for code: SANTAHEARD
+2026-12-25 13:34:46 - 247760465 - Result: Already redeemed
+2026-12-25 13:34:47 - Processing K1266-257078077 [325/349] for code: SANTAHEARD
+2026-12-25 13:34:47 - 257078077 - Result: Already redeemed
+2026-12-25 13:34:49 - Processing K1266-264813011 [326/349] for code: SANTAHEARD
+2026-12-25 13:34:49 - 264813011 - Result: Already redeemed
+2026-12-25 13:34:50 - Processing K1266-264853160 [327/349] for code: SANTAHEARD
+2026-12-25 13:34:50 - 264853160 - Result: Successfully redeemed
+2026-12-25 13:34:51 - Processing K1266-270896390 [328/349] for code: SANTAHEARD
+2026-12-25 13:34:51 - 270896390 - Result: Already redeemed
+2026-12-25 13:34:52 - Processing K1266-278604391 [329/349] for code: SANTAHEARD
+2026-12-25 13:34:52 - 278604391 - Result: Already redeemed
+2026-12-25 13:34:53 - Processing K1266-279842790 [330/349] for code: SANTAHEARD
+2026-12-25 13:34:53 - 279842790 - Result: Already redeemed
+2026-12-25 13:34:55 - Processing K1266-300404990 [331/349] for code: SANTAHEARD
+2026-12-25 13:34:55 - 300404990 - Result: Already redeemed
+2026-12-25 13:34:56 - Processing K1266-302154974 [332/349] for code: SANTAHEARD
+2026-12-25 13:34:56 - 302154974 - Result: Already redeemed
+2026-12-25 13:34:58 - Processing K1266-305821193 [333/349] for code: SANTAHEARD
+2026-12-25 13:34:58 - 305821193 - Result: Already redeemed
+2026-12-25 13:34:59 - Processing K1266-306565391 [334/349] for code: SANTAHEARD
+2026-12-25 13:34:59 - 306565391 - Result: Already redeemed
+2026-12-25 13:35:00 - Processing K1266-331800134 [335/349] for code: SANTAHEARD
+2026-12-25 13:35:00 - 331800134 - Result: Already redeemed
+2026-12-25 13:35:01 - Processing K1266-377584801 [336/349] for code: SANTAHEARD
+2026-12-25 13:35:01 - 377584801 - Result: Already redeemed
+2026-12-25 13:35:03 - Processing K1266-378518775 [337/349] for code: SANTAHEARD
+2026-12-25 13:35:03 - 378518775 - Result: Already redeemed
+2026-12-25 13:35:04 - Processing K1266-381967745 [338/349] for code: SANTAHEARD
+2026-12-25 13:35:04 - 381967745 - Result: Already redeemed
+2026-12-25 13:35:05 - Processing K1266-402165713 [339/349] for code: SANTAHEARD
+2026-12-25 13:35:06 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:35:10 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:35:18 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-25 13:35:30 - 402165713 - Result: Redemption request failed
+2026-12-25 13:35:31 - Processing K1266-413620551 [340/349] for code: SANTAHEARD
+2026-12-25 13:35:31 - 413620551 - Result: Already redeemed
+2026-12-25 13:35:32 - Processing K1266-419418577 [341/349] for code: SANTAHEARD
+2026-12-25 13:35:33 - 419418577 - Result: Already redeemed
+2026-12-25 13:35:34 - Processing K1266-423438308 [342/349] for code: SANTAHEARD
+2026-12-25 13:35:34 - 423438308 - Result: Successfully redeemed
+2026-12-25 13:35:35 - Processing K1266-428192624 [343/349] for code: SANTAHEARD
+2026-12-25 13:35:35 - 428192624 - Result: Already redeemed
+2026-12-25 13:35:37 - Processing K1266-428783906 [344/349] for code: SANTAHEARD
+2026-12-25 13:35:37 - 428783906 - Result: Already redeemed
+2026-12-25 13:35:38 - Processing K1266-429292382 [345/349] for code: SANTAHEARD
+2026-12-25 13:35:38 - 429292382 - Result: Already redeemed
+2026-12-25 13:35:39 - Processing K1266-430872448 [346/349] for code: SANTAHEARD
+2026-12-25 13:35:39 - 430872448 - Result: Already redeemed
+2026-12-25 13:35:40 - Processing K1266-436199125 [347/349] for code: SANTAHEARD
+2026-12-25 13:35:41 - 436199125 - Result: Already redeemed
+2026-12-25 13:35:42 - Processing K1266-440301202 [348/349] for code: SANTAHEARD
+2026-12-25 13:35:42 - 440301202 - Result: Already redeemed
+2026-12-25 13:35:43 - Processing K1266-448271166 [349/349] for code: SANTAHEARD
+2026-12-25 13:35:43 - 448271166 - Result: Already redeemed
+2026-12-25 13:35:44 - --- Cycle finished. Total processed: 349/349 ---
+2026-12-25 13:35:44 - 
+========================= Redemption Summary =========================
+2026-12-25 13:35:44 - Code Redeemed: SANTAHEARD
+2026-12-25 13:35:44 - Total Unique Player IDs Found: 349
+2026-12-25 13:35:44 - Total Player IDs Processed: 349
+2026-12-25 13:35:44 - Successfully redeemed: 17
+2026-12-25 13:35:44 - Already redeemed: 321
+2026-12-25 13:35:44 - Wrong kingdom: 0
+2026-12-25 13:35:44 - Other Errors/Failures: 11
+2026-12-25 13:35:44 - Rate Limit Events: 0
+2026-12-25 13:35:44 - Total execution time: 00:12:19
+2026-12-25 13:35:44 - ======================================================================
