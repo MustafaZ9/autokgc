@@ -70487,3 +70487,14 @@
 2026-12-27 10:48:49 - Fetched 4 total codes from all sources.
 2026-12-27 10:48:49 - Found 0 new codes.
 2026-12-27 10:48:49 - Nothing to redeem.
+2026-12-27 17:37:41 - Starting auto gift code redeemer...
+2026-12-27 17:37:41 - Checking multiple sources for new gift codes...
+2026-12-27 17:37:41 -   [kingshot.net] Fetching https://kingshot.net/gift-codes...
+2026-12-27 17:37:41 -   [kingshot.net] Found 4 codes using selector: code.font-num.font-bold.text-cyan
+2026-12-27 17:37:41 -   [kingshot.net] contributed 4 codes
+2026-12-27 17:37:41 -   [kingshotmastery.com] Fetching https://kingshotmastery.com/gift-codes...
+2026-12-27 17:37:42 -   [kingshotmastery.com] Found 4 codes from JSON-LD structured data
+2026-12-27 17:37:42 -   [kingshotmastery.com] contributed 4 codes
+2026-12-27 17:37:42 - Fetched 4 total codes from all sources.
+2026-12-27 17:37:42 - Found 0 new codes.
+2026-12-27 17:37:42 - Nothing to redeem.
