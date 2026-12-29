@@ -72064,3 +72064,14 @@
 2026-12-29 11:49:51 - Fetched 5 total codes from all sources.
 2026-12-29 11:49:51 - Found 0 new codes.
 2026-12-29 11:49:51 - Nothing to redeem.
+2026-12-29 19:21:38 - Starting auto gift code redeemer...
+2026-12-29 19:21:38 - Checking multiple sources for new gift codes...
+2026-12-29 19:21:38 -   [kingshot.net] Fetching https://kingshot.net/gift-codes...
+2026-12-29 19:21:38 -   [kingshot.net] Found 5 codes using selector: code.font-num.font-bold.text-cyan
+2026-12-29 19:21:38 -   [kingshot.net] contributed 5 codes
+2026-12-29 19:21:38 -   [kingshotmastery.com] Fetching https://kingshotmastery.com/gift-codes...
+2026-12-29 19:21:38 -   [kingshotmastery.com] Found 5 codes from JSON-LD structured data
+2026-12-29 19:21:38 -   [kingshotmastery.com] contributed 5 codes
+2026-12-29 19:21:38 - Fetched 5 total codes from all sources.
+2026-12-29 19:21:38 - Found 0 new codes.
+2026-12-29 19:21:38 - Nothing to redeem.
