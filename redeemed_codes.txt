@@ -72086,3 +72086,770 @@
 2026-12-30 01:00:36 - Fetched 5 total codes from all sources.
 2026-12-30 01:00:36 - Found 0 new codes.
 2026-12-30 01:00:36 - Nothing to redeem.
+2026-12-30 09:28:47 - Starting manual redemption for code: KS2027
+2026-12-30 09:28:47 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2026-12-30 09:28:47 - Total unique player IDs to process: 349
+2026-12-30 09:28:47 - 
+=== Starting redemption for gift code: KS2027 ===
+2026-12-30 09:28:47 - Total unique player IDs to process: 349
+2026-12-30 09:28:47 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-30 09:28:47 - Processing K1266-134948830 [1/349] for code: KS2027
+2026-12-30 09:28:47 - 134948830 - Result: Successfully redeemed
+2026-12-30 09:28:48 - Processing K1266-137881550 [2/349] for code: KS2027
+2026-12-30 09:28:48 - 137881550 - Result: Successfully redeemed
+2026-12-30 09:28:50 - Processing K1266-138078147 [3/349] for code: KS2027
+2026-12-30 09:28:50 - 138078147 - Result: Successfully redeemed
+2026-12-30 09:28:51 - Processing K1266-159388060 [4/349] for code: KS2027
+2026-12-30 09:28:51 - 159388060 - Result: Successfully redeemed
+2026-12-30 09:28:52 - Processing K1266-159437876 [5/349] for code: KS2027
+2026-12-30 09:28:52 - 159437876 - Result: Successfully redeemed
+2026-12-30 09:28:54 - Processing K1266-160141562 [6/349] for code: KS2027
+2026-12-30 09:28:54 - 160141562 - Result: Successfully redeemed
+2026-12-30 09:28:55 - Processing K1266-160289155 [7/349] for code: KS2027
+2026-12-30 09:28:55 - 160289155 - Result: Successfully redeemed
+2026-12-30 09:28:56 - Processing K1266-160387420 [8/349] for code: KS2027
+2026-12-30 09:28:56 - 160387420 - Result: Successfully redeemed
+2026-12-30 09:28:57 - Processing K1266-160617102 [9/349] for code: KS2027
+2026-12-30 09:28:57 - 160617102 - Result: Successfully redeemed
+2026-12-30 09:28:59 - Processing K1266-160961411 [10/349] for code: KS2027
+2026-12-30 09:28:59 - 160961411 - Result: Successfully redeemed
+2026-12-30 09:29:00 - Processing K1266-160977214 [11/349] for code: KS2027
+2026-12-30 09:29:00 - 160977214 - Result: Successfully redeemed
+2026-12-30 09:29:01 - Processing K1266-161174001 [12/349] for code: KS2027
+2026-12-30 09:29:01 - 161174001 - Result: Successfully redeemed
+2026-12-30 09:29:02 - Processing K1266-161223459 [13/349] for code: KS2027
+2026-12-30 09:29:03 - 161223459 - Result: Successfully redeemed
+2026-12-30 09:29:04 - Processing K1266-161321233 [14/349] for code: KS2027
+2026-12-30 09:29:04 - 161321233 - Result: Successfully redeemed
+2026-12-30 09:29:05 - Processing K1266-161387367 [15/349] for code: KS2027
+2026-12-30 09:29:05 - 161387367 - Result: Successfully redeemed
+2026-12-30 09:29:07 - Processing K1266-161600251 [16/349] for code: KS2027
+2026-12-30 09:29:07 - 161600251 - Result: Successfully redeemed
+2026-12-30 09:29:08 - Processing K1266-161616297 [17/349] for code: KS2027
+2026-12-30 09:29:08 - 161616297 - Result: Successfully redeemed
+2026-12-30 09:29:10 - Processing K1266-162042375 [18/349] for code: KS2027
+2026-12-30 09:29:10 - 162042375 - Result: Successfully redeemed
+2026-12-30 09:29:11 - Processing K1266-162402979 [19/349] for code: KS2027
+2026-12-30 09:29:12 - 162402979 - Result: Successfully redeemed
+2026-12-30 09:29:13 - Processing K1266-162501078 [20/349] for code: KS2027
+2026-12-30 09:29:13 - 162501078 - Result: Successfully redeemed
+2026-12-30 09:29:14 - Processing K1266-162812562 [21/349] for code: KS2027
+2026-12-30 09:29:14 - 162812562 - Result: Successfully redeemed
+2026-12-30 09:29:15 - Processing K1266-162910751 [22/349] for code: KS2027
+2026-12-30 09:29:15 - 162910751 - Result: Successfully redeemed
+2026-12-30 09:29:17 - Processing K1266-163042051 [23/349] for code: KS2027
+2026-12-30 09:29:17 - 163042051 - Result: Successfully redeemed
+2026-12-30 09:29:18 - Processing K1266-163385778 [24/349] for code: KS2027
+2026-12-30 09:29:18 - 163385778 - Result: Successfully redeemed
+2026-12-30 09:29:19 - Processing K1266-166002850 [25/349] for code: KS2027
+2026-12-30 09:29:19 - 166002850 - Result: Successfully redeemed
+2026-12-30 09:29:20 - Processing K1266-168075619 [26/349] for code: KS2027
+2026-12-30 09:29:20 - 168075619 - Result: Successfully redeemed
+2026-12-30 09:29:21 - Processing K1266-171034082 [27/349] for code: KS2027
+2026-12-30 09:29:22 - 171034082 - Result: Successfully redeemed
+2026-12-30 09:29:23 - Processing K1266-171492491 [28/349] for code: KS2027
+2026-12-30 09:29:23 - 171492491 - Result: Successfully redeemed
+2026-12-30 09:29:24 - Processing K1266-171738442 [29/349] for code: KS2027
+2026-12-30 09:29:24 - 171738442 - Result: Successfully redeemed
+2026-12-30 09:29:26 - Processing K1266-176448172 [30/349] for code: KS2027
+2026-12-30 09:29:26 - 176448172 - Result: Successfully redeemed
+2026-12-30 09:29:27 - Processing K1266-176742470 [31/349] for code: KS2027
+2026-12-30 09:29:27 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:29:31 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:29:39 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:29:51 - 176742470 - Result: Redemption request failed
+2026-12-30 09:29:52 - Processing K1266-176939042 [32/349] for code: KS2027
+2026-12-30 09:29:52 - 176939042 - Result: Successfully redeemed
+2026-12-30 09:29:54 - Processing K1266-176955954 [33/349] for code: KS2027
+2026-12-30 09:29:54 - 176955954 - Result: Successfully redeemed
+2026-12-30 09:29:55 - Processing K1266-177004482 [34/349] for code: KS2027
+2026-12-30 09:29:55 - 177004482 - Result: Already redeemed
+2026-12-30 09:29:56 - Processing K1266-177430530 [35/349] for code: KS2027
+2026-12-30 09:29:56 - 177430530 - Result: Successfully redeemed
+2026-12-30 09:29:58 - Processing K1266-177578072 [36/349] for code: KS2027
+2026-12-30 09:29:58 - 177578072 - Result: Successfully redeemed
+2026-12-30 09:29:59 - Processing K1266-177594975 [37/349] for code: KS2027
+2026-12-30 09:29:59 - 177594975 - Result: Successfully redeemed
+2026-12-30 09:30:00 - Processing K1266-177643662 [38/349] for code: KS2027
+2026-12-30 09:30:00 - 177643662 - Result: Successfully redeemed
+2026-12-30 09:30:01 - Processing K1266-177741835 [39/349] for code: KS2027
+2026-12-30 09:30:01 - 177741835 - Result: Successfully redeemed
+2026-12-30 09:30:03 - Processing K1266-177742515 [40/349] for code: KS2027
+2026-12-30 09:30:03 - 177742515 - Result: Successfully redeemed
+2026-12-30 09:30:04 - Processing K1266-177758431 [41/349] for code: KS2027
+2026-12-30 09:30:04 - 177758431 - Result: Successfully redeemed
+2026-12-30 09:30:06 - Processing K1266-177889207 [42/349] for code: KS2027
+2026-12-30 09:30:06 - 177889207 - Result: Successfully redeemed
+2026-12-30 09:30:07 - Processing K1266-177889304 [43/349] for code: KS2027
+2026-12-30 09:30:07 - 177889304 - Result: Successfully redeemed
+2026-12-30 09:30:08 - Processing K1266-178003863 [44/349] for code: KS2027
+2026-12-30 09:30:08 - 178003863 - Result: Successfully redeemed
+2026-12-30 09:30:10 - Processing K1266-178167737 [45/349] for code: KS2027
+2026-12-30 09:30:10 - 178167737 - Result: Successfully redeemed
+2026-12-30 09:30:11 - Processing K1266-178282383 [46/349] for code: KS2027
+2026-12-30 09:30:11 - 178282383 - Result: Successfully redeemed
+2026-12-30 09:30:12 - Processing K1266-178298638 [47/349] for code: KS2027
+2026-12-30 09:30:12 - 178298638 - Result: Successfully redeemed
+2026-12-30 09:30:14 - Processing K1266-178298685 [48/349] for code: KS2027
+2026-12-30 09:30:14 - 178298685 - Result: Successfully redeemed
+2026-12-30 09:30:15 - Processing K1266-178828379 [49/349] for code: KS2027
+2026-12-30 09:30:15 - 178828379 - Result: Successfully redeemed
+2026-12-30 09:30:16 - Processing K1266-178872530 [50/349] for code: KS2027
+2026-12-30 09:30:16 - 178872530 - Result: Successfully redeemed
+2026-12-30 09:30:17 - Processing K1266-179107716 [51/349] for code: KS2027
+2026-12-30 09:30:17 - 179107716 - Result: Successfully redeemed
+2026-12-30 09:30:19 - Processing K1266-179216885 [52/349] for code: KS2027
+2026-12-30 09:30:19 - 179216885 - Result: Successfully redeemed
+2026-12-30 09:30:20 - Processing K1266-179515454 [53/349] for code: KS2027
+2026-12-30 09:30:20 - 179515454 - Result: Successfully redeemed
+2026-12-30 09:30:21 - Processing K1266-179675357 [54/349] for code: KS2027
+2026-12-30 09:30:21 - 179675357 - Result: Successfully redeemed
+2026-12-30 09:30:23 - Processing K1266-179691958 [55/349] for code: KS2027
+2026-12-30 09:30:23 - 179691958 - Result: Successfully redeemed
+2026-12-30 09:30:24 - Processing K1266-179937381 [56/349] for code: KS2027
+2026-12-30 09:30:24 - 179937381 - Result: Successfully redeemed
+2026-12-30 09:30:26 - Processing K1266-180084701 [57/349] for code: KS2027
+2026-12-30 09:30:26 - 180084701 - Result: Already redeemed
+2026-12-30 09:30:27 - Processing K1266-180347034 [58/349] for code: KS2027
+2026-12-30 09:30:27 - 180347034 - Result: Already redeemed
+2026-12-30 09:30:28 - Processing K1266-180368647 [59/349] for code: KS2027
+2026-12-30 09:30:28 - 180368647 - Result: Successfully redeemed
+2026-12-30 09:30:29 - Processing K1266-180369159 [60/349] for code: KS2027
+2026-12-30 09:30:29 - 180369159 - Result: Successfully redeemed
+2026-12-30 09:30:31 - Processing K1266-180385375 [61/349] for code: KS2027
+2026-12-30 09:30:31 - 180385375 - Result: Successfully redeemed
+2026-12-30 09:30:32 - Processing K1266-180385792 [62/349] for code: KS2027
+2026-12-30 09:30:32 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:30:36 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:30:44 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:30:56 - 180385792 - Result: Redemption request failed
+2026-12-30 09:30:57 - Processing K1266-180418498 [63/349] for code: KS2027
+2026-12-30 09:30:57 - 180418498 - Result: Successfully redeemed
+2026-12-30 09:30:59 - Processing K1266-180434357 [64/349] for code: KS2027
+2026-12-30 09:30:59 - 180434357 - Result: Successfully redeemed
+2026-12-30 09:31:00 - Processing K1266-180451010 [65/349] for code: KS2027
+2026-12-30 09:31:00 - 180451010 - Result: Successfully redeemed
+2026-12-30 09:31:02 - Processing K1266-180483302 [66/349] for code: KS2027
+2026-12-30 09:31:02 - 180483302 - Result: Successfully redeemed
+2026-12-30 09:31:03 - Processing K1266-180516559 [67/349] for code: KS2027
+2026-12-30 09:31:03 - 180516559 - Result: Successfully redeemed
+2026-12-30 09:31:04 - Processing K1266-180565782 [68/349] for code: KS2027
+2026-12-30 09:31:04 - 180565782 - Result: Successfully redeemed
+2026-12-30 09:31:05 - Processing K1266-180581975 [69/349] for code: KS2027
+2026-12-30 09:31:06 - 180581975 - Result: Already redeemed
+2026-12-30 09:31:07 - Processing K1266-180582116 [70/349] for code: KS2027
+2026-12-30 09:31:07 - 180582116 - Result: Successfully redeemed
+2026-12-30 09:31:08 - Processing K1266-180588134 [71/349] for code: KS2027
+2026-12-30 09:31:08 - 180588134 - Result: Successfully redeemed
+2026-12-30 09:31:09 - Processing K1266-180598416 [72/349] for code: KS2027
+2026-12-30 09:31:10 - 180598416 - Result: Successfully redeemed
+2026-12-30 09:31:11 - Processing K1266-180614319 [73/349] for code: KS2027
+2026-12-30 09:31:11 - 180614319 - Result: Successfully redeemed
+2026-12-30 09:31:12 - Processing K1266-180636958 [74/349] for code: KS2027
+2026-12-30 09:31:12 - 180636958 - Result: Already redeemed
+2026-12-30 09:31:13 - Processing K1266-180647291 [75/349] for code: KS2027
+2026-12-30 09:31:14 - 180647291 - Result: Successfully redeemed
+2026-12-30 09:31:15 - Processing K1266-180647824 [76/349] for code: KS2027
+2026-12-30 09:31:15 - 180647824 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:31:17 - 180647824 - Result: Successfully redeemed
+2026-12-30 09:31:18 - Processing K1266-180669914 [77/349] for code: KS2027
+2026-12-30 09:31:19 - 180669914 - Result: Successfully redeemed
+2026-12-30 09:31:20 - Processing K1266-180696652 [78/349] for code: KS2027
+2026-12-30 09:31:20 - 180696652 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:31:22 - 180696652 - Result: Successfully redeemed
+2026-12-30 09:31:23 - Processing K1266-180729920 [79/349] for code: KS2027
+2026-12-30 09:31:23 - 180729920 - Result: Successfully redeemed
+2026-12-30 09:31:25 - Processing K1266-180778760 [80/349] for code: KS2027
+2026-12-30 09:31:25 - 180778760 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:31:27 - 180778760 - Result: Successfully redeemed
+2026-12-30 09:31:28 - Processing K1266-180779049 [81/349] for code: KS2027
+2026-12-30 09:31:28 - 180779049 - Result: Successfully redeemed
+2026-12-30 09:31:30 - Processing K1266-180827986 [82/349] for code: KS2027
+2026-12-30 09:31:30 - 180827986 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:31:32 - 180827986 - Result: Successfully redeemed
+2026-12-30 09:31:33 - Processing K1266-180893684 [83/349] for code: KS2027
+2026-12-30 09:31:33 - 180893684 - Result: Successfully redeemed
+2026-12-30 09:31:34 - Processing K1266-180893765 [84/349] for code: KS2027
+2026-12-30 09:31:34 - 180893765 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:31:36 - 180893765 - Result: Successfully redeemed
+2026-12-30 09:31:37 - Processing K1266-180909451 [85/349] for code: KS2027
+2026-12-30 09:31:38 - 180909451 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:31:40 - 180909451 - Result: Successfully redeemed
+2026-12-30 09:31:41 - Processing K1266-180959009 [86/349] for code: KS2027
+2026-12-30 09:31:41 - 180959009 - Result: Successfully redeemed
+2026-12-30 09:31:42 - Processing K1266-180975047 [87/349] for code: KS2027
+2026-12-30 09:31:42 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:31:46 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:31:54 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:32:06 - 180975047 - Result: Redemption request failed
+2026-12-30 09:32:08 - Processing K1266-180975180 [88/349] for code: KS2027
+2026-12-30 09:32:08 - 180975180 - Result: Already redeemed
+2026-12-30 09:32:09 - Processing K1266-181008488 [89/349] for code: KS2027
+2026-12-30 09:32:09 - 181008488 - Result: Successfully redeemed
+2026-12-30 09:32:10 - Processing K1266-181024577 [90/349] for code: KS2027
+2026-12-30 09:32:10 - 181024577 - Result: Successfully redeemed
+2026-12-30 09:32:11 - Processing K1266-181090100 [91/349] for code: KS2027
+2026-12-30 09:32:11 - 181090100 - Result: Successfully redeemed
+2026-12-30 09:32:13 - Processing K1266-181106609 [92/349] for code: KS2027
+2026-12-30 09:32:13 - 181106609 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:32:15 - 181106609 - Result: Successfully redeemed
+2026-12-30 09:32:16 - Processing K1266-181122260 [93/349] for code: KS2027
+2026-12-30 09:32:16 - 181122260 - Result: Successfully redeemed
+2026-12-30 09:32:17 - Processing K1266-181128922 [94/349] for code: KS2027
+2026-12-30 09:32:17 - 181128922 - Result: Successfully redeemed
+2026-12-30 09:32:19 - Processing K1266-181139114 [95/349] for code: KS2027
+2026-12-30 09:32:19 - 181139114 - Result: Successfully redeemed
+2026-12-30 09:32:20 - Processing K1266-181171461 [96/349] for code: KS2027
+2026-12-30 09:32:20 - 181171461 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:32:22 - 181171461 - Result: Successfully redeemed
+2026-12-30 09:32:23 - Processing K1266-181335322 [97/349] for code: KS2027
+2026-12-30 09:32:23 - 181335322 - Result: Already redeemed
+2026-12-30 09:32:25 - Processing K1266-181340930 [98/349] for code: KS2027
+2026-12-30 09:32:25 - 181340930 - Result: Successfully redeemed
+2026-12-30 09:32:26 - Processing K1266-181351852 [99/349] for code: KS2027
+2026-12-30 09:32:26 - 181351852 - Result: Successfully redeemed
+2026-12-30 09:32:27 - Processing K1266-181374419 [100/349] for code: KS2027
+2026-12-30 09:32:27 - 181374419 - Result: Successfully redeemed
+2026-12-30 09:32:29 - Processing K1266-181384836 [101/349] for code: KS2027
+2026-12-30 09:32:29 - 181384836 - Result: Successfully redeemed
+2026-12-30 09:32:30 - Processing K1266-181385198 [102/349] for code: KS2027
+2026-12-30 09:32:30 - 181385198 - Result: Successfully redeemed
+2026-12-30 09:32:31 - Processing K1266-181401589 [103/349] for code: KS2027
+2026-12-30 09:32:31 - 181401589 - Result: Successfully redeemed
+2026-12-30 09:32:33 - Processing K1266-181407057 [104/349] for code: KS2027
+2026-12-30 09:32:33 - 181407057 - Result: Successfully redeemed
+2026-12-30 09:32:35 - Processing K1266-181433954 [105/349] for code: KS2027
+2026-12-30 09:32:35 - 181433954 - Result: Successfully redeemed
+2026-12-30 09:32:36 - Processing K1266-181466879 [106/349] for code: KS2027
+2026-12-30 09:32:36 - 181466879 - Result: Successfully redeemed
+2026-12-30 09:32:37 - Processing K1266-181482560 [107/349] for code: KS2027
+2026-12-30 09:32:37 - 181482560 - Result: Successfully redeemed
+2026-12-30 09:32:39 - Processing K1266-181515253 [108/349] for code: KS2027
+2026-12-30 09:32:39 - 181515253 - Result: Successfully redeemed
+2026-12-30 09:32:40 - Processing K1266-181516335 [109/349] for code: KS2027
+2026-12-30 09:32:40 - 181516335 - Result: Successfully redeemed
+2026-12-30 09:32:41 - Processing K1266-181521367 [110/349] for code: KS2027
+2026-12-30 09:32:42 - 181521367 - Result: Successfully redeemed
+2026-12-30 09:32:43 - Processing K1266-181531678 [111/349] for code: KS2027
+2026-12-30 09:32:43 - 181531678 - Result: Successfully redeemed
+2026-12-30 09:32:44 - Processing K1266-181548141 [112/349] for code: KS2027
+2026-12-30 09:32:44 - 181548141 - Result: Successfully redeemed
+2026-12-30 09:32:45 - Processing K1266-181614011 [113/349] for code: KS2027
+2026-12-30 09:32:45 - 181614011 - Result: Already redeemed
+2026-12-30 09:32:47 - Processing K1266-181663028 [114/349] for code: KS2027
+2026-12-30 09:32:47 - 181663028 - Result: Successfully redeemed
+2026-12-30 09:32:48 - Processing K1266-181712653 [115/349] for code: KS2027
+2026-12-30 09:32:48 - 181712653 - Result: Successfully redeemed
+2026-12-30 09:32:49 - Processing K1266-181728933 [116/349] for code: KS2027
+2026-12-30 09:32:49 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:32:53 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:33:01 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:33:13 - 181728933 - Result: Redemption request failed
+2026-12-30 09:33:15 - Processing K1266-181734398 [117/349] for code: KS2027
+2026-12-30 09:33:15 - 181734398 - Result: Successfully redeemed
+2026-12-30 09:33:16 - Processing K1266-181761437 [118/349] for code: KS2027
+2026-12-30 09:33:16 - 181761437 - Result: Successfully redeemed
+2026-12-30 09:33:17 - Processing K1266-181794115 [119/349] for code: KS2027
+2026-12-30 09:33:17 - 181794115 - Result: Successfully redeemed
+2026-12-30 09:33:18 - Processing K1266-181816445 [120/349] for code: KS2027
+2026-12-30 09:33:19 - 181816445 - Result: Successfully redeemed
+2026-12-30 09:33:20 - Processing K1266-181859892 [121/349] for code: KS2027
+2026-12-30 09:33:20 - 181859892 - Result: Successfully redeemed
+2026-12-30 09:33:21 - Processing K1266-181859948 [122/349] for code: KS2027
+2026-12-30 09:33:21 - 181859948 - Result: Successfully redeemed
+2026-12-30 09:33:23 - Processing K1266-181860336 [123/349] for code: KS2027
+2026-12-30 09:33:23 - 181860336 - Result: Successfully redeemed
+2026-12-30 09:33:24 - Processing K1266-181882185 [124/349] for code: KS2027
+2026-12-30 09:33:24 - 181882185 - Result: Successfully redeemed
+2026-12-30 09:33:25 - Processing K1266-181892750 [125/349] for code: KS2027
+2026-12-30 09:33:25 - 181892750 - Result: Successfully redeemed
+2026-12-30 09:33:27 - Processing K1266-181941995 [126/349] for code: KS2027
+2026-12-30 09:33:27 - 181941995 - Result: Successfully redeemed
+2026-12-30 09:33:28 - Processing K1266-181958341 [127/349] for code: KS2027
+2026-12-30 09:33:28 - 181958341 - Result: Successfully redeemed
+2026-12-30 09:33:29 - Processing K1266-181958534 [128/349] for code: KS2027
+2026-12-30 09:33:30 - 181958534 - Result: Successfully redeemed
+2026-12-30 09:33:31 - Processing K1266-182007379 [129/349] for code: KS2027
+2026-12-30 09:33:31 - 182007379 - Result: Successfully redeemed
+2026-12-30 09:33:32 - Processing K1266-182013382 [130/349] for code: KS2027
+2026-12-30 09:33:32 - 182013382 - Result: Successfully redeemed
+2026-12-30 09:33:34 - Processing K1266-182022970 [131/349] for code: KS2027
+2026-12-30 09:33:34 - 182022970 - Result: Successfully redeemed
+2026-12-30 09:33:35 - Processing K1266-182046115 [132/349] for code: KS2027
+2026-12-30 09:33:35 - 182046115 - Result: Successfully redeemed
+2026-12-30 09:33:36 - Processing K1266-182072645 [133/349] for code: KS2027
+2026-12-30 09:33:36 - 182072645 - Result: Successfully redeemed
+2026-12-30 09:33:38 - Processing K1266-182138227 [134/349] for code: KS2027
+2026-12-30 09:33:38 - 182138227 - Result: Successfully redeemed
+2026-12-30 09:33:39 - Processing K1266-182144355 [135/349] for code: KS2027
+2026-12-30 09:33:39 - 182144355 - Result: Successfully redeemed
+2026-12-30 09:33:40 - Processing K1266-182203508 [136/349] for code: KS2027
+2026-12-30 09:33:41 - 182203508 - Result: Successfully redeemed
+2026-12-30 09:33:42 - Processing K1266-182203900 [137/349] for code: KS2027
+2026-12-30 09:33:42 - 182203900 - Result: Successfully redeemed
+2026-12-30 09:33:43 - Processing K1266-182203950 [138/349] for code: KS2027
+2026-12-30 09:33:43 - 182203950 - Result: Successfully redeemed
+2026-12-30 09:33:44 - Processing K1266-182220426 [139/349] for code: KS2027
+2026-12-30 09:33:45 - 182220426 - Result: Successfully redeemed
+2026-12-30 09:33:46 - Processing K1266-182220585 [140/349] for code: KS2027
+2026-12-30 09:33:46 - 182220585 - Result: Successfully redeemed
+2026-12-30 09:33:47 - Processing K1266-182269737 [141/349] for code: KS2027
+2026-12-30 09:33:47 - 182269737 - Result: Successfully redeemed
+2026-12-30 09:33:48 - Processing K1266-182286440 [142/349] for code: KS2027
+2026-12-30 09:33:48 - 182286440 - Result: Successfully redeemed
+2026-12-30 09:33:49 - Processing K1266-182302366 [143/349] for code: KS2027
+2026-12-30 09:33:50 - 182302366 - Result: Successfully redeemed
+2026-12-30 09:33:51 - Processing K1266-182318888 [144/349] for code: KS2027
+2026-12-30 09:33:51 - 182318888 - Result: Successfully redeemed
+2026-12-30 09:33:52 - Processing K1266-182318938 [145/349] for code: KS2027
+2026-12-30 09:33:52 - 182318938 - Result: Successfully redeemed
+2026-12-30 09:33:54 - Processing K1266-182318966 [146/349] for code: KS2027
+2026-12-30 09:33:54 - 182318966 - Result: Successfully redeemed
+2026-12-30 09:33:55 - Processing K1266-182318992 [147/349] for code: KS2027
+2026-12-30 09:33:55 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:33:59 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:34:07 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:34:19 - 182318992 - Result: Redemption request failed
+2026-12-30 09:34:20 - Processing K1266-182334781 [148/349] for code: KS2027
+2026-12-30 09:34:20 - 182334781 - Result: Successfully redeemed
+2026-12-30 09:34:22 - Processing K1266-182335566 [149/349] for code: KS2027
+2026-12-30 09:34:22 - 182335566 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:34:24 - 182335566 - Result: Successfully redeemed
+2026-12-30 09:34:25 - Processing K1266-182351447 [150/349] for code: KS2027
+2026-12-30 09:34:25 - 182351447 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:34:27 - 182351447 - Result: Successfully redeemed
+2026-12-30 09:34:28 - Processing K1266-182390223 [151/349] for code: KS2027
+2026-12-30 09:34:28 - 182390223 - Result: Successfully redeemed
+2026-12-30 09:34:30 - Processing K1266-182400586 [152/349] for code: KS2027
+2026-12-30 09:34:30 - 182400586 - Result: Successfully redeemed
+2026-12-30 09:34:31 - Processing K1266-182449206 [153/349] for code: KS2027
+2026-12-30 09:34:31 - 182449206 - Result: Successfully redeemed
+2026-12-30 09:34:32 - Processing K1266-182450074 [154/349] for code: KS2027
+2026-12-30 09:34:32 - 182450074 - Result: Successfully redeemed
+2026-12-30 09:34:33 - Processing K1266-182472038 [155/349] for code: KS2027
+2026-12-30 09:34:33 - 182472038 - Result: Successfully redeemed
+2026-12-30 09:34:35 - Processing K1266-182488759 [156/349] for code: KS2027
+2026-12-30 09:34:35 - 182488759 - Result: Successfully redeemed
+2026-12-30 09:34:36 - Processing K1266-182531700 [157/349] for code: KS2027
+2026-12-30 09:34:36 - 182531700 - Result: Successfully redeemed
+2026-12-30 09:34:37 - Processing K1266-182646613 [158/349] for code: KS2027
+2026-12-30 09:34:37 - 182646613 - Result: Successfully redeemed
+2026-12-30 09:34:38 - Processing K1266-182668737 [159/349] for code: KS2027
+2026-12-30 09:34:38 - 182668737 - Result: Successfully redeemed
+2026-12-30 09:34:40 - Processing K1266-182679587 [160/349] for code: KS2027
+2026-12-30 09:34:40 - 182679587 - Result: Successfully redeemed
+2026-12-30 09:34:41 - Processing K1266-182717899 [161/349] for code: KS2027
+2026-12-30 09:34:41 - 182717899 - Result: Successfully redeemed
+2026-12-30 09:34:42 - Processing K1266-182767010 [162/349] for code: KS2027
+2026-12-30 09:34:43 - 182767010 - Result: Successfully redeemed
+2026-12-30 09:34:44 - Processing K1266-182810221 [163/349] for code: KS2027
+2026-12-30 09:34:44 - 182810221 - Result: Successfully redeemed
+2026-12-30 09:34:46 - Processing K1266-182842833 [164/349] for code: KS2027
+2026-12-30 09:34:46 - 182842833 - Result: Successfully redeemed
+2026-12-30 09:34:47 - Processing K1266-182848942 [165/349] for code: KS2027
+2026-12-30 09:34:47 - 182848942 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:34:49 - 182848942 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:34:53 - 182848942 - Result: Successfully redeemed
+2026-12-30 09:34:54 - Processing K1266-182849233 [166/349] for code: KS2027
+2026-12-30 09:34:54 - 182849233 - Result: Successfully redeemed
+2026-12-30 09:34:56 - Processing K1266-182858998 [167/349] for code: KS2027
+2026-12-30 09:34:56 - 182858998 - Result: Successfully redeemed
+2026-12-30 09:34:57 - Processing K1266-182859667 [168/349] for code: KS2027
+2026-12-30 09:34:57 - 182859667 - Result: Successfully redeemed
+2026-12-30 09:34:58 - Processing K1266-182892217 [169/349] for code: KS2027
+2026-12-30 09:34:58 - 182892217 - Result: Successfully redeemed
+2026-12-30 09:34:59 - Processing K1266-182898057 [170/349] for code: KS2027
+2026-12-30 09:34:59 - 182898057 - Result: Successfully redeemed
+2026-12-30 09:35:01 - Processing K1266-182908483 [171/349] for code: KS2027
+2026-12-30 09:35:01 - 182908483 - Result: Successfully redeemed
+2026-12-30 09:35:02 - Processing K1266-182941162 [172/349] for code: KS2027
+2026-12-30 09:35:02 - 182941162 - Result: Successfully redeemed
+2026-12-30 09:35:03 - Processing K1266-182941502 [173/349] for code: KS2027
+2026-12-30 09:35:03 - 182941502 - Result: Successfully redeemed
+2026-12-30 09:35:05 - Processing K1266-182957878 [174/349] for code: KS2027
+2026-12-30 09:35:05 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:35:09 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:35:17 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:35:29 - 182957878 - Result: Redemption request failed
+2026-12-30 09:35:30 - Processing K1266-182990423 [175/349] for code: KS2027
+2026-12-30 09:35:31 - 182990423 - Result: Successfully redeemed
+2026-12-30 09:35:32 - Processing K1266-183028805 [176/349] for code: KS2027
+2026-12-30 09:35:32 - 183028805 - Result: Successfully redeemed
+2026-12-30 09:35:33 - Processing K1266-183029342 [177/349] for code: KS2027
+2026-12-30 09:35:33 - 183029342 - Result: Successfully redeemed
+2026-12-30 09:35:35 - Processing K1266-183039758 [178/349] for code: KS2027
+2026-12-30 09:35:35 - 183039758 - Result: Successfully redeemed
+2026-12-30 09:35:36 - Processing K1266-183072824 [179/349] for code: KS2027
+2026-12-30 09:35:36 - 183072824 - Result: Successfully redeemed
+2026-12-30 09:35:38 - Processing K1266-183089209 [180/349] for code: KS2027
+2026-12-30 09:35:38 - 183089209 - Result: Successfully redeemed
+2026-12-30 09:35:39 - Processing K1266-183104870 [181/349] for code: KS2027
+2026-12-30 09:35:39 - 183104870 - Result: Successfully redeemed
+2026-12-30 09:35:40 - Processing K1266-183121113 [182/349] for code: KS2027
+2026-12-30 09:35:40 - 183121113 - Result: Successfully redeemed
+2026-12-30 09:35:41 - Processing K1266-183121451 [183/349] for code: KS2027
+2026-12-30 09:35:41 - 183121451 - Result: Already redeemed
+2026-12-30 09:35:43 - Processing K1266-183137287 [184/349] for code: KS2027
+2026-12-30 09:35:43 - 183137287 - Result: Already redeemed
+2026-12-30 09:35:44 - Processing K1266-183154303 [185/349] for code: KS2027
+2026-12-30 09:35:44 - 183154303 - Result: Successfully redeemed
+2026-12-30 09:35:45 - Processing K1266-183154798 [186/349] for code: KS2027
+2026-12-30 09:35:45 - 183154798 - Result: Successfully redeemed
+2026-12-30 09:35:47 - Processing K1266-183170657 [187/349] for code: KS2027
+2026-12-30 09:35:47 - 183170657 - Result: Successfully redeemed
+2026-12-30 09:35:48 - Processing K1266-183219343 [188/349] for code: KS2027
+2026-12-30 09:35:48 - 183219343 - Result: Successfully redeemed
+2026-12-30 09:35:49 - Processing K1266-183285360 [189/349] for code: KS2027
+2026-12-30 09:35:49 - 183285360 - Result: Successfully redeemed
+2026-12-30 09:35:50 - Processing K1266-183317601 [190/349] for code: KS2027
+2026-12-30 09:35:50 - 183317601 - Result: Successfully redeemed
+2026-12-30 09:35:52 - Processing K1266-183350823 [191/349] for code: KS2027
+2026-12-30 09:35:52 - 183350823 - Result: Successfully redeemed
+2026-12-30 09:35:53 - Processing K1266-183366693 [192/349] for code: KS2027
+2026-12-30 09:35:53 - 183366693 - Result: Successfully redeemed
+2026-12-30 09:35:54 - Processing K1266-183367342 [193/349] for code: KS2027
+2026-12-30 09:35:54 - 183367342 - Result: Successfully redeemed
+2026-12-30 09:35:56 - Processing K1266-183383666 [194/349] for code: KS2027
+2026-12-30 09:35:56 - 183383666 - Result: Successfully redeemed
+2026-12-30 09:35:57 - Processing K1266-183384158 [195/349] for code: KS2027
+2026-12-30 09:35:57 - 183384158 - Result: Successfully redeemed
+2026-12-30 09:35:58 - Processing K1266-183455373 [196/349] for code: KS2027
+2026-12-30 09:35:58 - 183455373 - Result: Successfully redeemed
+2026-12-30 09:36:00 - Processing K1266-183498033 [197/349] for code: KS2027
+2026-12-30 09:36:00 - 183498033 - Result: Successfully redeemed
+2026-12-30 09:36:01 - Processing K1266-183531242 [198/349] for code: KS2027
+2026-12-30 09:36:02 - 183531242 - Result: Successfully redeemed
+2026-12-30 09:36:03 - Processing K1266-183563334 [199/349] for code: KS2027
+2026-12-30 09:36:03 - 183563334 - Result: Successfully redeemed
+2026-12-30 09:36:04 - Processing K1266-183579641 [200/349] for code: KS2027
+2026-12-30 09:36:04 - 183579641 - Result: Successfully redeemed
+2026-12-30 09:36:05 - Processing K1266-183602956 [201/349] for code: KS2027
+2026-12-30 09:36:05 - 183602956 - Result: Successfully redeemed
+2026-12-30 09:36:07 - Processing K1266-183635567 [202/349] for code: KS2027
+2026-12-30 09:36:07 - 183635567 - Result: Successfully redeemed
+2026-12-30 09:36:08 - Processing K1266-183662249 [203/349] for code: KS2027
+2026-12-30 09:36:08 - 183662249 - Result: Successfully redeemed
+2026-12-30 09:36:09 - Processing K1266-183678347 [204/349] for code: KS2027
+2026-12-30 09:36:10 - 183678347 - Result: Successfully redeemed
+2026-12-30 09:36:11 - Processing K1266-183695044 [205/349] for code: KS2027
+2026-12-30 09:36:11 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:36:15 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:36:23 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:36:35 - 183695044 - Result: Redemption request failed
+2026-12-30 09:36:37 - Processing K1266-183744074 [206/349] for code: KS2027
+2026-12-30 09:36:37 - 183744074 - Result: Successfully redeemed
+2026-12-30 09:36:38 - Processing K1266-183760133 [207/349] for code: KS2027
+2026-12-30 09:36:38 - 183760133 - Result: Successfully redeemed
+2026-12-30 09:36:39 - Processing K1266-183776526 [208/349] for code: KS2027
+2026-12-30 09:36:39 - 183776526 - Result: Successfully redeemed
+2026-12-30 09:36:40 - Processing K1266-183799231 [209/349] for code: KS2027
+2026-12-30 09:36:40 - 183799231 - Result: Successfully redeemed
+2026-12-30 09:36:42 - Processing K1266-183809202 [210/349] for code: KS2027
+2026-12-30 09:36:42 - 183809202 - Result: Successfully redeemed
+2026-12-30 09:36:43 - Processing K1266-183826046 [211/349] for code: KS2027
+2026-12-30 09:36:43 - 183826046 - Result: Successfully redeemed
+2026-12-30 09:36:44 - Processing K1266-183826363 [212/349] for code: KS2027
+2026-12-30 09:36:44 - 183826363 - Result: Successfully redeemed
+2026-12-30 09:36:45 - Processing K1266-183842707 [213/349] for code: KS2027
+2026-12-30 09:36:46 - 183842707 - Result: Successfully redeemed
+2026-12-30 09:36:47 - Processing K1266-183864332 [214/349] for code: KS2027
+2026-12-30 09:36:47 - 183864332 - Result: Successfully redeemed
+2026-12-30 09:36:48 - Processing K1266-183897678 [215/349] for code: KS2027
+2026-12-30 09:36:48 - 183897678 - Result: Successfully redeemed
+2026-12-30 09:36:49 - Processing K1266-183907791 [216/349] for code: KS2027
+2026-12-30 09:36:49 - 183907791 - Result: Successfully redeemed
+2026-12-30 09:36:51 - Processing K1266-183907855 [217/349] for code: KS2027
+2026-12-30 09:36:51 - 183907855 - Result: Successfully redeemed
+2026-12-30 09:36:52 - Processing K1266-183924658 [218/349] for code: KS2027
+2026-12-30 09:36:52 - 183924658 - Result: Successfully redeemed
+2026-12-30 09:36:53 - Processing K1266-183924660 [219/349] for code: KS2027
+2026-12-30 09:36:53 - 183924660 - Result: Successfully redeemed
+2026-12-30 09:36:55 - Processing K1266-183940809 [220/349] for code: KS2027
+2026-12-30 09:36:55 - 183940809 - Result: Successfully redeemed
+2026-12-30 09:36:56 - Processing K1266-183940867 [221/349] for code: KS2027
+2026-12-30 09:36:56 - 183940867 - Result: Already redeemed
+2026-12-30 09:36:57 - Processing K1266-183946385 [222/349] for code: KS2027
+2026-12-30 09:36:57 - 183946385 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:36:59 - 183946385 - Result: Successfully redeemed
+2026-12-30 09:37:01 - Processing K1266-183946804 [223/349] for code: KS2027
+2026-12-30 09:37:01 - 183946804 - Result: Successfully redeemed
+2026-12-30 09:37:02 - Processing K1266-183973904 [224/349] for code: KS2027
+2026-12-30 09:37:02 - 183973904 - Result: Already redeemed
+2026-12-30 09:37:03 - Processing K1266-183996371 [225/349] for code: KS2027
+2026-12-30 09:37:03 - 183996371 - Result: Successfully redeemed
+2026-12-30 09:37:04 - Processing K1266-184005794 [226/349] for code: KS2027
+2026-12-30 09:37:04 - 184005794 - Result: Successfully redeemed
+2026-12-30 09:37:06 - Processing K1266-184038545 [227/349] for code: KS2027
+2026-12-30 09:37:06 - 184038545 - Result: Successfully redeemed
+2026-12-30 09:37:07 - Processing K1266-184071743 [228/349] for code: KS2027
+2026-12-30 09:37:07 - 184071743 - Result: Successfully redeemed
+2026-12-30 09:37:08 - Processing K1266-184088377 [229/349] for code: KS2027
+2026-12-30 09:37:09 - 184088377 - Result: Successfully redeemed
+2026-12-30 09:37:10 - Processing K1266-184137674 [230/349] for code: KS2027
+2026-12-30 09:37:10 - 184137674 - Result: Successfully redeemed
+2026-12-30 09:37:11 - Processing K1266-184153916 [231/349] for code: KS2027
+2026-12-30 09:37:11 - 184153916 - Result: Successfully redeemed
+2026-12-30 09:37:13 - Processing K1266-184159552 [232/349] for code: KS2027
+2026-12-30 09:37:13 - 184159552 - Result: Successfully redeemed
+2026-12-30 09:37:14 - Processing K1266-184169916 [233/349] for code: KS2027
+2026-12-30 09:37:14 - 184169916 - Result: Successfully redeemed
+2026-12-30 09:37:15 - Processing K1266-184170263 [234/349] for code: KS2027
+2026-12-30 09:37:16 - 184170263 - Result: Successfully redeemed
+2026-12-30 09:37:17 - Processing K1266-184175883 [235/349] for code: KS2027
+2026-12-30 09:37:17 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:37:21 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:37:29 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:37:41 - 184175883 - Result: Redemption request failed
+2026-12-30 09:37:42 - Processing K1266-184186546 [236/349] for code: KS2027
+2026-12-30 09:37:42 - 184186546 - Result: Successfully redeemed
+2026-12-30 09:37:44 - Processing K1266-184202442 [237/349] for code: KS2027
+2026-12-30 09:37:44 - 184202442 - Result: Successfully redeemed
+2026-12-30 09:37:45 - Processing K1266-184202684 [238/349] for code: KS2027
+2026-12-30 09:37:45 - 184202684 - Result: Successfully redeemed
+2026-12-30 09:37:46 - Processing K1266-184219240 [239/349] for code: KS2027
+2026-12-30 09:37:46 - 184219240 - Result: Successfully redeemed
+2026-12-30 09:37:48 - Processing K1266-184235170 [240/349] for code: KS2027
+2026-12-30 09:37:48 - 184235170 - Result: Successfully redeemed
+2026-12-30 09:37:49 - Processing K1266-184252103 [241/349] for code: KS2027
+2026-12-30 09:37:49 - 184252103 - Result: Successfully redeemed
+2026-12-30 09:37:51 - Processing K1266-184257548 [242/349] for code: KS2027
+2026-12-30 09:37:51 - 184257548 - Result: Successfully redeemed
+2026-12-30 09:37:52 - Processing K1266-184268236 [243/349] for code: KS2027
+2026-12-30 09:37:52 - 184268236 - Result: Successfully redeemed
+2026-12-30 09:37:53 - Processing K1266-184268332 [244/349] for code: KS2027
+2026-12-30 09:37:53 - 184268332 - Result: Successfully redeemed
+2026-12-30 09:37:55 - Processing K1266-184300583 [245/349] for code: KS2027
+2026-12-30 09:37:55 - 184300583 - Result: Successfully redeemed
+2026-12-30 09:37:56 - Processing K1266-184301120 [246/349] for code: KS2027
+2026-12-30 09:37:56 - 184301120 - Result: Successfully redeemed
+2026-12-30 09:37:57 - Processing K1266-184301482 [247/349] for code: KS2027
+2026-12-30 09:37:58 - 184301482 - Result: Successfully redeemed
+2026-12-30 09:37:59 - Processing K1266-184306709 [248/349] for code: KS2027
+2026-12-30 09:37:59 - 184306709 - Result: Successfully redeemed
+2026-12-30 09:38:00 - Processing K1266-184323165 [249/349] for code: KS2027
+2026-12-30 09:38:00 - 184323165 - Result: Successfully redeemed
+2026-12-30 09:38:02 - Processing K1266-184334160 [250/349] for code: KS2027
+2026-12-30 09:38:02 - 184334160 - Result: Successfully redeemed
+2026-12-30 09:38:03 - Processing K1266-184334326 [251/349] for code: KS2027
+2026-12-30 09:38:03 - 184334326 - Result: Successfully redeemed
+2026-12-30 09:38:05 - Processing K1266-184355782 [252/349] for code: KS2027
+2026-12-30 09:38:05 - 184355782 - Result: Successfully redeemed
+2026-12-30 09:38:06 - Processing K1266-184355850 [253/349] for code: KS2027
+2026-12-30 09:38:06 - 184355850 - Result: Successfully redeemed
+2026-12-30 09:38:08 - Processing K1266-184366301 [254/349] for code: KS2027
+2026-12-30 09:38:08 - 184366301 - Result: Successfully redeemed
+2026-12-30 09:38:09 - Processing K1266-184366770 [255/349] for code: KS2027
+2026-12-30 09:38:09 - 184366770 - Result: Successfully redeemed
+2026-12-30 09:38:10 - Processing K1266-184382529 [256/349] for code: KS2027
+2026-12-30 09:38:11 - 184382529 - Result: Successfully redeemed
+2026-12-30 09:38:12 - Processing K1266-184398957 [257/349] for code: KS2027
+2026-12-30 09:38:12 - 184398957 - Result: Successfully redeemed
+2026-12-30 09:38:13 - Processing K1266-184448668 [258/349] for code: KS2027
+2026-12-30 09:38:13 - 184448668 - Result: Successfully redeemed
+2026-12-30 09:38:15 - Processing K1266-184481446 [259/349] for code: KS2027
+2026-12-30 09:38:15 - 184481446 - Result: Successfully redeemed
+2026-12-30 09:38:16 - Processing K1266-184497430 [260/349] for code: KS2027
+2026-12-30 09:38:16 - 184497430 - Result: Successfully redeemed
+2026-12-30 09:38:17 - Processing K1266-185033617 [261/349] for code: KS2027
+2026-12-30 09:38:17 - 185033617 - Result: Successfully redeemed
+2026-12-30 09:38:18 - Processing K1266-185122678 [262/349] for code: KS2027
+2026-12-30 09:38:18 - 185122678 - Result: Successfully redeemed
+2026-12-30 09:38:19 - Processing K1266-185164978 [263/349] for code: KS2027
+2026-12-30 09:38:20 - 185164978 - Result: Already redeemed
+2026-12-30 09:38:21 - Processing K1266-185214402 [264/349] for code: KS2027
+2026-12-30 09:38:21 - 185214402 - Result: Successfully redeemed
+2026-12-30 09:38:22 - Processing K1266-185284726 [265/349] for code: KS2027
+2026-12-30 09:38:22 - 185284726 - Result: Already redeemed
+2026-12-30 09:38:23 - Processing K1266-185410447 [266/349] for code: KS2027
+2026-12-30 09:38:23 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:38:27 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:38:35 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:38:47 - 185410447 - Result: Redemption request failed
+2026-12-30 09:38:48 - Processing K1266-185480245 [267/349] for code: KS2027
+2026-12-30 09:38:48 - 185480245 - Result: Successfully redeemed
+2026-12-30 09:38:49 - Processing K1266-185673013 [268/349] for code: KS2027
+2026-12-30 09:38:49 - 185673013 - Result: Successfully redeemed
+2026-12-30 09:38:51 - Processing K1266-185918037 [269/349] for code: KS2027
+2026-12-30 09:38:51 - 185918037 - Result: Successfully redeemed
+2026-12-30 09:38:52 - Processing K1266-186458869 [270/349] for code: KS2027
+2026-12-30 09:38:53 - 186458869 - Result: Successfully redeemed
+2026-12-30 09:38:54 - Processing K1266-186459593 [271/349] for code: KS2027
+2026-12-30 09:38:54 - 186459593 - Result: Successfully redeemed
+2026-12-30 09:38:55 - Processing K1266-186524489 [272/349] for code: KS2027
+2026-12-30 09:38:56 - 186524489 - Result: Successfully redeemed
+2026-12-30 09:38:57 - Processing K1266-186672006 [273/349] for code: KS2027
+2026-12-30 09:38:57 - 186672006 - Result: Successfully redeemed
+2026-12-30 09:38:58 - Processing K1266-186966675 [274/349] for code: KS2027
+2026-12-30 09:38:58 - 186966675 - Result: Successfully redeemed
+2026-12-30 09:39:00 - Processing K1266-186967524 [275/349] for code: KS2027
+2026-12-30 09:39:00 - 186967524 - Result: Successfully redeemed
+2026-12-30 09:39:01 - Processing K1266-187028067 [276/349] for code: KS2027
+2026-12-30 09:39:01 - 187028067 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:39:03 - 187028067 - Result: Successfully redeemed
+2026-12-30 09:39:05 - Processing K1266-187102768 [277/349] for code: KS2027
+2026-12-30 09:39:05 - 187102768 - Result: Successfully redeemed
+2026-12-30 09:39:06 - Processing K1266-187115851 [278/349] for code: KS2027
+2026-12-30 09:39:06 - 187115851 - Result: Successfully redeemed
+2026-12-30 09:39:07 - Processing K1266-187213112 [279/349] for code: KS2027
+2026-12-30 09:39:08 - 187213112 - Result: Successfully redeemed
+2026-12-30 09:39:09 - Processing K1266-187409290 [280/349] for code: KS2027
+2026-12-30 09:39:09 - 187409290 - Result: Already redeemed
+2026-12-30 09:39:10 - Processing K1266-187557134 [281/349] for code: KS2027
+2026-12-30 09:39:10 - 187557134 - Result: Successfully redeemed
+2026-12-30 09:39:11 - Processing K1266-187589555 [282/349] for code: KS2027
+2026-12-30 09:39:11 - 187589555 - Result: Successfully redeemed
+2026-12-30 09:39:12 - Processing K1266-187753702 [283/349] for code: KS2027
+2026-12-30 09:39:12 - 187753702 - Result: Already redeemed
+2026-12-30 09:39:14 - Processing K1266-187950439 [284/349] for code: KS2027
+2026-12-30 09:39:14 - 187950439 - Result: Successfully redeemed
+2026-12-30 09:39:15 - Processing K1266-188087741 [285/349] for code: KS2027
+2026-12-30 09:39:15 - 188087741 - Result: Successfully redeemed
+2026-12-30 09:39:16 - Processing K1266-188147152 [286/349] for code: KS2027
+2026-12-30 09:39:16 - 188147152 - Result: Successfully redeemed
+2026-12-30 09:39:17 - Processing K1266-188343144 [287/349] for code: KS2027
+2026-12-30 09:39:17 - 188343144 - Result: Already redeemed
+2026-12-30 09:39:19 - Processing K1266-188409270 [288/349] for code: KS2027
+2026-12-30 09:39:19 - 188409270 - Result: Successfully redeemed
+2026-12-30 09:39:20 - Processing K1266-188458046 [289/349] for code: KS2027
+2026-12-30 09:39:20 - 188458046 - Result: Successfully redeemed
+2026-12-30 09:39:22 - Processing K1266-188470196 [290/349] for code: KS2027
+2026-12-30 09:39:22 - 188470196 - Result: Successfully redeemed
+2026-12-30 09:39:23 - Processing K1266-188862376 [291/349] for code: KS2027
+2026-12-30 09:39:23 - 188862376 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-30 09:39:25 - 188862376 - Result: Successfully redeemed
+2026-12-30 09:39:26 - Processing K1266-189063297 [292/349] for code: KS2027
+2026-12-30 09:39:27 - 189063297 - Result: Successfully redeemed
+2026-12-30 09:39:28 - Processing K1266-189666103 [293/349] for code: KS2027
+2026-12-30 09:39:28 - 189666103 - Result: Already redeemed
+2026-12-30 09:39:29 - Processing K1266-190234418 [294/349] for code: KS2027
+2026-12-30 09:39:29 - 190234418 - Result: Successfully redeemed
+2026-12-30 09:39:30 - Processing K1266-190553232 [295/349] for code: KS2027
+2026-12-30 09:39:31 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:39:35 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:39:43 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:39:55 - 190553232 - Result: Redemption request failed
+2026-12-30 09:39:56 - Processing K1266-190573918 [296/349] for code: KS2027
+2026-12-30 09:39:56 - 190573918 - Result: Successfully redeemed
+2026-12-30 09:39:57 - Processing K1266-192400838 [297/349] for code: KS2027
+2026-12-30 09:39:57 - 192400838 - Result: Successfully redeemed
+2026-12-30 09:39:58 - Processing K1266-193616382 [298/349] for code: KS2027
+2026-12-30 09:39:58 - 193616382 - Result: Successfully redeemed
+2026-12-30 09:39:59 - Processing K1266-194020665 [299/349] for code: KS2027
+2026-12-30 09:39:59 - 194020665 - Result: Successfully redeemed
+2026-12-30 09:40:01 - Processing K1266-194962807 [300/349] for code: KS2027
+2026-12-30 09:40:01 - 194962807 - Result: Successfully redeemed
+2026-12-30 09:40:02 - Processing K1266-195609436 [301/349] for code: KS2027
+2026-12-30 09:40:02 - 195609436 - Result: Successfully redeemed
+2026-12-30 09:40:03 - Processing K1266-196209781 [302/349] for code: KS2027
+2026-12-30 09:40:03 - 196209781 - Result: Already redeemed
+2026-12-30 09:40:05 - Processing K1266-197077736 [303/349] for code: KS2027
+2026-12-30 09:40:05 - 197077736 - Result: Successfully redeemed
+2026-12-30 09:40:06 - Processing K1266-197748881 [304/349] for code: KS2027
+2026-12-30 09:40:06 - 197748881 - Result: Successfully redeemed
+2026-12-30 09:40:08 - Processing K1266-199766078 [305/349] for code: KS2027
+2026-12-30 09:40:08 - 199766078 - Result: Successfully redeemed
+2026-12-30 09:40:09 - Processing K1266-202789741 [306/349] for code: KS2027
+2026-12-30 09:40:09 - 202789741 - Result: Successfully redeemed
+2026-12-30 09:40:10 - Processing K1266-208469366 [307/349] for code: KS2027
+2026-12-30 09:40:10 - 208469366 - Result: Successfully redeemed
+2026-12-30 09:40:12 - Processing K1266-209741428 [308/349] for code: KS2027
+2026-12-30 09:40:12 - 209741428 - Result: Successfully redeemed
+2026-12-30 09:40:13 - Processing K1266-211074389 [309/349] for code: KS2027
+2026-12-30 09:40:13 - 211074389 - Result: Successfully redeemed
+2026-12-30 09:40:14 - Processing K1266-215719460 [310/349] for code: KS2027
+2026-12-30 09:40:14 - 215719460 - Result: Successfully redeemed
+2026-12-30 09:40:15 - Processing K1266-216820126 [311/349] for code: KS2027
+2026-12-30 09:40:15 - 216820126 - Result: Successfully redeemed
+2026-12-30 09:40:17 - Processing K1266-219382121 [312/349] for code: KS2027
+2026-12-30 09:40:17 - 219382121 - Result: Successfully redeemed
+2026-12-30 09:40:18 - Processing K1266-221299698 [313/349] for code: KS2027
+2026-12-30 09:40:18 - 221299698 - Result: Successfully redeemed
+2026-12-30 09:40:19 - Processing K1266-221309318 [314/349] for code: KS2027
+2026-12-30 09:40:19 - 221309318 - Result: Successfully redeemed
+2026-12-30 09:40:21 - Processing K1266-221445787 [315/349] for code: KS2027
+2026-12-30 09:40:21 - 221445787 - Result: Successfully redeemed
+2026-12-30 09:40:22 - Processing K1266-221883902 [316/349] for code: KS2027
+2026-12-30 09:40:22 - 221883902 - Result: Successfully redeemed
+2026-12-30 09:40:23 - Processing K1266-222531402 [317/349] for code: KS2027
+2026-12-30 09:40:23 - 222531402 - Result: Successfully redeemed
+2026-12-30 09:40:25 - Processing K1266-226209236 [318/349] for code: KS2027
+2026-12-30 09:40:25 - 226209236 - Result: Successfully redeemed
+2026-12-30 09:40:26 - Processing K1266-226703897 [319/349] for code: KS2027
+2026-12-30 09:40:26 - 226703897 - Result: Successfully redeemed
+2026-12-30 09:40:28 - Processing K1266-227970815 [320/349] for code: KS2027
+2026-12-30 09:40:28 - 227970815 - Result: Successfully redeemed
+2026-12-30 09:40:29 - Processing K1266-230653160 [321/349] for code: KS2027
+2026-12-30 09:40:29 - 230653160 - Result: Successfully redeemed
+2026-12-30 09:40:30 - Processing K1266-232510086 [322/349] for code: KS2027
+2026-12-30 09:40:30 - 232510086 - Result: Successfully redeemed
+2026-12-30 09:40:32 - Processing K1266-240864609 [323/349] for code: KS2027
+2026-12-30 09:40:32 - 240864609 - Result: Successfully redeemed
+2026-12-30 09:40:33 - Processing K1266-247760465 [324/349] for code: KS2027
+2026-12-30 09:40:33 - 247760465 - Result: Successfully redeemed
+2026-12-30 09:40:34 - Processing K1266-257078077 [325/349] for code: KS2027
+2026-12-30 09:40:34 - 257078077 - Result: Successfully redeemed
+2026-12-30 09:40:36 - Processing K1266-264813011 [326/349] for code: KS2027
+2026-12-30 09:40:36 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:40:40 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:40:48 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-30 09:41:00 - 264813011 - Result: Redemption request failed
+2026-12-30 09:41:01 - Processing K1266-264853160 [327/349] for code: KS2027
+2026-12-30 09:41:01 - 264853160 - Result: Successfully redeemed
+2026-12-30 09:41:02 - Processing K1266-270896390 [328/349] for code: KS2027
+2026-12-30 09:41:02 - 270896390 - Result: Successfully redeemed
+2026-12-30 09:41:04 - Processing K1266-278604391 [329/349] for code: KS2027
+2026-12-30 09:41:04 - 278604391 - Result: Successfully redeemed
+2026-12-30 09:41:05 - Processing K1266-279842790 [330/349] for code: KS2027
+2026-12-30 09:41:05 - 279842790 - Result: Successfully redeemed
+2026-12-30 09:41:06 - Processing K1266-300404990 [331/349] for code: KS2027
+2026-12-30 09:41:06 - 300404990 - Result: Successfully redeemed
+2026-12-30 09:41:07 - Processing K1266-302154974 [332/349] for code: KS2027
+2026-12-30 09:41:07 - 302154974 - Result: Successfully redeemed
+2026-12-30 09:41:09 - Processing K1266-305821193 [333/349] for code: KS2027
+2026-12-30 09:41:09 - 305821193 - Result: Already redeemed
+2026-12-30 09:41:10 - Processing K1266-306565391 [334/349] for code: KS2027
+2026-12-30 09:41:10 - 306565391 - Result: Successfully redeemed
+2026-12-30 09:41:11 - Processing K1266-331800134 [335/349] for code: KS2027
+2026-12-30 09:41:11 - 331800134 - Result: Successfully redeemed
+2026-12-30 09:41:12 - Processing K1266-377584801 [336/349] for code: KS2027
+2026-12-30 09:41:12 - 377584801 - Result: Successfully redeemed
+2026-12-30 09:41:13 - Processing K1266-378518775 [337/349] for code: KS2027
+2026-12-30 09:41:13 - 378518775 - Result: Successfully redeemed
+2026-12-30 09:41:14 - Processing K1266-381967745 [338/349] for code: KS2027
+2026-12-30 09:41:14 - 381967745 - Result: Successfully redeemed
+2026-12-30 09:41:16 - Processing K1266-402165713 [339/349] for code: KS2027
+2026-12-30 09:41:16 - 402165713 - Result: Successfully redeemed
+2026-12-30 09:41:17 - Processing K1266-413620551 [340/349] for code: KS2027
+2026-12-30 09:41:17 - 413620551 - Result: Successfully redeemed
+2026-12-30 09:41:18 - Processing K1266-419418577 [341/349] for code: KS2027
+2026-12-30 09:41:19 - 419418577 - Result: Successfully redeemed
+2026-12-30 09:41:20 - Processing K1266-423438308 [342/349] for code: KS2027
+2026-12-30 09:41:20 - 423438308 - Result: Already redeemed
+2026-12-30 09:41:21 - Processing K1266-428192624 [343/349] for code: KS2027
+2026-12-30 09:41:21 - 428192624 - Result: Successfully redeemed
+2026-12-30 09:41:23 - Processing K1266-428783906 [344/349] for code: KS2027
+2026-12-30 09:41:23 - 428783906 - Result: Successfully redeemed
+2026-12-30 09:41:24 - Processing K1266-429292382 [345/349] for code: KS2027
+2026-12-30 09:41:24 - 429292382 - Result: Successfully redeemed
+2026-12-30 09:41:25 - Processing K1266-430872448 [346/349] for code: KS2027
+2026-12-30 09:41:25 - 430872448 - Result: Successfully redeemed
+2026-12-30 09:41:27 - Processing K1266-436199125 [347/349] for code: KS2027
+2026-12-30 09:41:27 - 436199125 - Result: Already redeemed
+2026-12-30 09:41:28 - Processing K1266-440301202 [348/349] for code: KS2027
+2026-12-30 09:41:28 - 440301202 - Result: Already redeemed
+2026-12-30 09:41:29 - Processing K1266-448271166 [349/349] for code: KS2027
+2026-12-30 09:41:29 - 448271166 - Result: Successfully redeemed
+2026-12-30 09:41:31 - --- Cycle finished. Total processed: 349/349 ---
+2026-12-30 09:41:31 - 
+========================= Redemption Summary =========================
+2026-12-30 09:41:31 - Code Redeemed: KS2027
+2026-12-30 09:41:31 - Total Unique Player IDs Found: 349
+2026-12-30 09:41:31 - Total Player IDs Processed: 349
+2026-12-30 09:41:31 - Successfully redeemed: 315
+2026-12-30 09:41:31 - Already redeemed: 23
+2026-12-30 09:41:31 - Wrong kingdom: 0
+2026-12-30 09:41:31 - Other Errors/Failures: 11
+2026-12-30 09:41:31 - Rate Limit Events: 0
+2026-12-30 09:41:31 - Total execution time: 00:12:43
+2026-12-30 09:41:31 - ======================================================================
