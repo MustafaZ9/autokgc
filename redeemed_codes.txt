@@ -74392,3 +74392,845 @@
 2026-12-31 00:44:25 - Fetched 6 total codes from all sources.
 2026-12-31 00:44:25 - Found 0 new codes.
 2026-12-31 00:44:25 - Nothing to redeem.
+2026-12-31 11:36:55 - Starting manual redemption for code: EVENT104
+2026-12-31 11:36:55 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2026-12-31 11:36:55 - Total unique player IDs to process: 349
+2026-12-31 11:36:55 - 
+=== Starting redemption for gift code: EVENT104 ===
+2026-12-31 11:36:55 - Total unique player IDs to process: 349
+2026-12-31 11:36:55 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2026-12-31 11:36:55 - Processing K1266-134948830 [1/349] for code: EVENT104
+2026-12-31 11:36:55 - 134948830 - Result: Successfully redeemed
+2026-12-31 11:36:57 - Processing K1266-137881550 [2/349] for code: EVENT104
+2026-12-31 11:36:57 - 137881550 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:36:59 - 137881550 - Result: Successfully redeemed
+2026-12-31 11:37:00 - Processing K1266-138078147 [3/349] for code: EVENT104
+2026-12-31 11:37:00 - 138078147 - Result: Successfully redeemed
+2026-12-31 11:37:02 - Processing K1266-159388060 [4/349] for code: EVENT104
+2026-12-31 11:37:02 - 159388060 - Result: Successfully redeemed
+2026-12-31 11:37:03 - Processing K1266-159437876 [5/349] for code: EVENT104
+2026-12-31 11:37:03 - 159437876 - Result: Successfully redeemed
+2026-12-31 11:37:05 - Processing K1266-160141562 [6/349] for code: EVENT104
+2026-12-31 11:37:05 - 160141562 - Result: Successfully redeemed
+2026-12-31 11:37:06 - Processing K1266-160289155 [7/349] for code: EVENT104
+2026-12-31 11:37:06 - 160289155 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:08 - 160289155 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:13 - 160289155 - Max attempts reached after TIMEOUT RETRY.
+2026-12-31 11:37:13 - 160289155 - Result: Server requested retry
+2026-12-31 11:37:14 - Processing K1266-160387420 [8/349] for code: EVENT104
+2026-12-31 11:37:14 - 160387420 - Result: Successfully redeemed
+2026-12-31 11:37:15 - Processing K1266-160617102 [9/349] for code: EVENT104
+2026-12-31 11:37:15 - 160617102 - Result: Successfully redeemed
+2026-12-31 11:37:16 - Processing K1266-160961411 [10/349] for code: EVENT104
+2026-12-31 11:37:16 - 160961411 - Result: Successfully redeemed
+2026-12-31 11:37:18 - Processing K1266-160977214 [11/349] for code: EVENT104
+2026-12-31 11:37:18 - 160977214 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:20 - 160977214 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:24 - 160977214 - Max attempts reached after TIMEOUT RETRY.
+2026-12-31 11:37:24 - 160977214 - Result: Server requested retry
+2026-12-31 11:37:25 - Processing K1266-161174001 [12/349] for code: EVENT104
+2026-12-31 11:37:26 - 161174001 - Result: Successfully redeemed
+2026-12-31 11:37:27 - Processing K1266-161223459 [13/349] for code: EVENT104
+2026-12-31 11:37:27 - 161223459 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:29 - 161223459 - Result: Successfully redeemed
+2026-12-31 11:37:30 - Processing K1266-161321233 [14/349] for code: EVENT104
+2026-12-31 11:37:30 - 161321233 - Result: Successfully redeemed
+2026-12-31 11:37:31 - Processing K1266-161387367 [15/349] for code: EVENT104
+2026-12-31 11:37:31 - 161387367 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:34 - 161387367 - Result: Successfully redeemed
+2026-12-31 11:37:35 - Processing K1266-161600251 [16/349] for code: EVENT104
+2026-12-31 11:37:35 - 161600251 - Result: Successfully redeemed
+2026-12-31 11:37:36 - Processing K1266-161616297 [17/349] for code: EVENT104
+2026-12-31 11:37:36 - 161616297 - Result: Successfully redeemed
+2026-12-31 11:37:38 - Processing K1266-162042375 [18/349] for code: EVENT104
+2026-12-31 11:37:38 - 162042375 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:40 - 162042375 - Result: Successfully redeemed
+2026-12-31 11:37:41 - Processing K1266-162402979 [19/349] for code: EVENT104
+2026-12-31 11:37:41 - 162402979 - Result: Successfully redeemed
+2026-12-31 11:37:42 - Processing K1266-162501078 [20/349] for code: EVENT104
+2026-12-31 11:37:43 - 162501078 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:37:45 - 162501078 - Result: Successfully redeemed
+2026-12-31 11:37:46 - Processing K1266-162812562 [21/349] for code: EVENT104
+2026-12-31 11:37:46 - 162812562 - Result: Successfully redeemed
+2026-12-31 11:37:47 - Processing K1266-162910751 [22/349] for code: EVENT104
+2026-12-31 11:37:47 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:37:51 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:38:00 - 162910751 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:02 - 162910751 - Result: Successfully redeemed
+2026-12-31 11:38:03 - Processing K1266-163042051 [23/349] for code: EVENT104
+2026-12-31 11:38:03 - 163042051 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:05 - 163042051 - Result: Successfully redeemed
+2026-12-31 11:38:07 - Processing K1266-163385778 [24/349] for code: EVENT104
+2026-12-31 11:38:07 - 163385778 - Result: Successfully redeemed
+2026-12-31 11:38:08 - Processing K1266-166002850 [25/349] for code: EVENT104
+2026-12-31 11:38:08 - 166002850 - Result: Successfully redeemed
+2026-12-31 11:38:10 - Processing K1266-168075619 [26/349] for code: EVENT104
+2026-12-31 11:38:10 - 168075619 - Result: Successfully redeemed
+2026-12-31 11:38:11 - Processing K1266-171034082 [27/349] for code: EVENT104
+2026-12-31 11:38:11 - 171034082 - Result: Successfully redeemed
+2026-12-31 11:38:12 - Processing K1266-171492491 [28/349] for code: EVENT104
+2026-12-31 11:38:12 - 171492491 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:15 - 171492491 - Result: Successfully redeemed
+2026-12-31 11:38:16 - Processing K1266-171738442 [29/349] for code: EVENT104
+2026-12-31 11:38:16 - 171738442 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:18 - 171738442 - Result: Successfully redeemed
+2026-12-31 11:38:20 - Processing K1266-176448172 [30/349] for code: EVENT104
+2026-12-31 11:38:20 - 176448172 - Result: Successfully redeemed
+2026-12-31 11:38:21 - Processing K1266-176742470 [31/349] for code: EVENT104
+2026-12-31 11:38:21 - 176742470 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:23 - 176742470 - Result: Successfully redeemed
+2026-12-31 11:38:24 - Processing K1266-176939042 [32/349] for code: EVENT104
+2026-12-31 11:38:24 - 176939042 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:26 - 176939042 - Result: Successfully redeemed
+2026-12-31 11:38:28 - Processing K1266-176955954 [33/349] for code: EVENT104
+2026-12-31 11:38:28 - 176955954 - Result: Successfully redeemed
+2026-12-31 11:38:29 - Processing K1266-177004482 [34/349] for code: EVENT104
+2026-12-31 11:38:30 - 177004482 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:32 - 177004482 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:36 - 177004482 - Result: Successfully redeemed
+2026-12-31 11:38:37 - Processing K1266-177430530 [35/349] for code: EVENT104
+2026-12-31 11:38:37 - 177430530 - Result: Successfully redeemed
+2026-12-31 11:38:38 - Processing K1266-177578072 [36/349] for code: EVENT104
+2026-12-31 11:38:38 - 177578072 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:40 - 177578072 - Result: Successfully redeemed
+2026-12-31 11:38:41 - Processing K1266-177594975 [37/349] for code: EVENT104
+2026-12-31 11:38:42 - 177594975 - Result: Successfully redeemed
+2026-12-31 11:38:43 - Processing K1266-177643662 [38/349] for code: EVENT104
+2026-12-31 11:38:43 - 177643662 - Result: Successfully redeemed
+2026-12-31 11:38:44 - Processing K1266-177741835 [39/349] for code: EVENT104
+2026-12-31 11:38:45 - 177741835 - Result: Successfully redeemed
+2026-12-31 11:38:46 - Processing K1266-177742515 [40/349] for code: EVENT104
+2026-12-31 11:38:46 - 177742515 - Result: Successfully redeemed
+2026-12-31 11:38:47 - Processing K1266-177758431 [41/349] for code: EVENT104
+2026-12-31 11:38:47 - 177758431 - Result: Successfully redeemed
+2026-12-31 11:38:48 - Processing K1266-177889207 [42/349] for code: EVENT104
+2026-12-31 11:38:49 - 177889207 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:38:51 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:38:55 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:39:03 - 177889207 - Result: Successfully redeemed
+2026-12-31 11:39:04 - Processing K1266-177889304 [43/349] for code: EVENT104
+2026-12-31 11:39:04 - 177889304 - Result: Successfully redeemed
+2026-12-31 11:39:05 - Processing K1266-178003863 [44/349] for code: EVENT104
+2026-12-31 11:39:05 - 178003863 - Result: Successfully redeemed
+2026-12-31 11:39:07 - Processing K1266-178167737 [45/349] for code: EVENT104
+2026-12-31 11:39:07 - 178167737 - Result: Successfully redeemed
+2026-12-31 11:39:08 - Processing K1266-178282383 [46/349] for code: EVENT104
+2026-12-31 11:39:08 - 178282383 - Result: Successfully redeemed
+2026-12-31 11:39:09 - Processing K1266-178298638 [47/349] for code: EVENT104
+2026-12-31 11:39:09 - 178298638 - Result: Successfully redeemed
+2026-12-31 11:39:11 - Processing K1266-178298685 [48/349] for code: EVENT104
+2026-12-31 11:39:11 - 178298685 - Result: Successfully redeemed
+2026-12-31 11:39:12 - Processing K1266-178828379 [49/349] for code: EVENT104
+2026-12-31 11:39:13 - 178828379 - Result: Successfully redeemed
+2026-12-31 11:39:14 - Processing K1266-178872530 [50/349] for code: EVENT104
+2026-12-31 11:39:14 - 178872530 - Result: Successfully redeemed
+2026-12-31 11:39:15 - Processing K1266-179107716 [51/349] for code: EVENT104
+2026-12-31 11:39:15 - 179107716 - Result: Successfully redeemed
+2026-12-31 11:39:16 - Processing K1266-179216885 [52/349] for code: EVENT104
+2026-12-31 11:39:16 - 179216885 - Result: Successfully redeemed
+2026-12-31 11:39:18 - Processing K1266-179515454 [53/349] for code: EVENT104
+2026-12-31 11:39:18 - 179515454 - Result: Successfully redeemed
+2026-12-31 11:39:19 - Processing K1266-179675357 [54/349] for code: EVENT104
+2026-12-31 11:39:19 - 179675357 - Result: Successfully redeemed
+2026-12-31 11:39:20 - Processing K1266-179691958 [55/349] for code: EVENT104
+2026-12-31 11:39:20 - 179691958 - Result: Successfully redeemed
+2026-12-31 11:39:21 - Processing K1266-179937381 [56/349] for code: EVENT104
+2026-12-31 11:39:22 - 179937381 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:39:24 - 179937381 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:39:28 - 179937381 - Result: Successfully redeemed
+2026-12-31 11:39:29 - Processing K1266-180084701 [57/349] for code: EVENT104
+2026-12-31 11:39:29 - 180084701 - Result: Already redeemed
+2026-12-31 11:39:31 - Processing K1266-180347034 [58/349] for code: EVENT104
+2026-12-31 11:39:31 - 180347034 - Result: Successfully redeemed
+2026-12-31 11:39:32 - Processing K1266-180368647 [59/349] for code: EVENT104
+2026-12-31 11:39:32 - 180368647 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:39:34 - 180368647 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:39:39 - 180368647 - Max attempts reached after TIMEOUT RETRY.
+2026-12-31 11:39:39 - 180368647 - Result: Server requested retry
+2026-12-31 11:39:40 - Processing K1266-180369159 [60/349] for code: EVENT104
+2026-12-31 11:39:40 - 180369159 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:39:42 - 180369159 - Result: Successfully redeemed
+2026-12-31 11:39:44 - Processing K1266-180385375 [61/349] for code: EVENT104
+2026-12-31 11:39:44 - 180385375 - Result: Successfully redeemed
+2026-12-31 11:39:45 - Processing K1266-180385792 [62/349] for code: EVENT104
+2026-12-31 11:39:45 - 180385792 - Result: Successfully redeemed
+2026-12-31 11:39:47 - Processing K1266-180418498 [63/349] for code: EVENT104
+2026-12-31 11:39:47 - 180418498 - Result: Successfully redeemed
+2026-12-31 11:39:48 - Processing K1266-180434357 [64/349] for code: EVENT104
+2026-12-31 11:39:48 - 180434357 - Result: Successfully redeemed
+2026-12-31 11:39:49 - Processing K1266-180451010 [65/349] for code: EVENT104
+2026-12-31 11:39:49 - 180451010 - Result: Successfully redeemed
+2026-12-31 11:39:51 - Processing K1266-180483302 [66/349] for code: EVENT104
+2026-12-31 11:39:51 - 180483302 - Result: Successfully redeemed
+2026-12-31 11:39:52 - Processing K1266-180516559 [67/349] for code: EVENT104
+2026-12-31 11:39:52 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:39:56 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:40:05 - 180516559 - Result: Successfully redeemed
+2026-12-31 11:40:06 - Processing K1266-180565782 [68/349] for code: EVENT104
+2026-12-31 11:40:06 - 180565782 - Result: Successfully redeemed
+2026-12-31 11:40:07 - Processing K1266-180581975 [69/349] for code: EVENT104
+2026-12-31 11:40:07 - 180581975 - Result: Successfully redeemed
+2026-12-31 11:40:08 - Processing K1266-180582116 [70/349] for code: EVENT104
+2026-12-31 11:40:08 - 180582116 - Result: Successfully redeemed
+2026-12-31 11:40:10 - Processing K1266-180588134 [71/349] for code: EVENT104
+2026-12-31 11:40:10 - 180588134 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:40:12 - 180588134 - Result: Successfully redeemed
+2026-12-31 11:40:13 - Processing K1266-180598416 [72/349] for code: EVENT104
+2026-12-31 11:40:13 - 180598416 - Result: Successfully redeemed
+2026-12-31 11:40:15 - Processing K1266-180614319 [73/349] for code: EVENT104
+2026-12-31 11:40:15 - 180614319 - Result: Successfully redeemed
+2026-12-31 11:40:16 - Processing K1266-180636958 [74/349] for code: EVENT104
+2026-12-31 11:40:16 - 180636958 - Result: Successfully redeemed
+2026-12-31 11:40:17 - Processing K1266-180647291 [75/349] for code: EVENT104
+2026-12-31 11:40:18 - 180647291 - Result: Successfully redeemed
+2026-12-31 11:40:19 - Processing K1266-180647824 [76/349] for code: EVENT104
+2026-12-31 11:40:19 - 180647824 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:40:21 - 180647824 - Result: Successfully redeemed
+2026-12-31 11:40:22 - Processing K1266-180669914 [77/349] for code: EVENT104
+2026-12-31 11:40:23 - 180669914 - Result: Successfully redeemed
+2026-12-31 11:40:24 - Processing K1266-180696652 [78/349] for code: EVENT104
+2026-12-31 11:40:24 - 180696652 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:40:26 - 180696652 - Result: Successfully redeemed
+2026-12-31 11:40:27 - Processing K1266-180729920 [79/349] for code: EVENT104
+2026-12-31 11:40:27 - 180729920 - Result: Successfully redeemed
+2026-12-31 11:40:29 - Processing K1266-180778760 [80/349] for code: EVENT104
+2026-12-31 11:40:29 - 180778760 - Result: Successfully redeemed
+2026-12-31 11:40:30 - Processing K1266-180779049 [81/349] for code: EVENT104
+2026-12-31 11:40:30 - 180779049 - Result: Successfully redeemed
+2026-12-31 11:40:32 - Processing K1266-180827986 [82/349] for code: EVENT104
+2026-12-31 11:40:32 - 180827986 - Result: Successfully redeemed
+2026-12-31 11:40:34 - Processing K1266-180893684 [83/349] for code: EVENT104
+2026-12-31 11:40:34 - 180893684 - Result: Successfully redeemed
+2026-12-31 11:40:35 - Processing K1266-180893765 [84/349] for code: EVENT104
+2026-12-31 11:40:35 - 180893765 - Result: Successfully redeemed
+2026-12-31 11:40:36 - Processing K1266-180909451 [85/349] for code: EVENT104
+2026-12-31 11:40:37 - 180909451 - Result: Successfully redeemed
+2026-12-31 11:40:38 - Processing K1266-180959009 [86/349] for code: EVENT104
+2026-12-31 11:40:38 - 180959009 - Result: Successfully redeemed
+2026-12-31 11:40:39 - Processing K1266-180975047 [87/349] for code: EVENT104
+2026-12-31 11:40:39 - 180975047 - Result: Successfully redeemed
+2026-12-31 11:40:40 - Processing K1266-180975180 [88/349] for code: EVENT104
+2026-12-31 11:40:41 - 180975180 - Result: Successfully redeemed
+2026-12-31 11:40:42 - Processing K1266-181008488 [89/349] for code: EVENT104
+2026-12-31 11:40:42 - 181008488 - Result: Successfully redeemed
+2026-12-31 11:40:43 - Processing K1266-181024577 [90/349] for code: EVENT104
+2026-12-31 11:40:43 - 181024577 - Result: Successfully redeemed
+2026-12-31 11:40:45 - Processing K1266-181090100 [91/349] for code: EVENT104
+2026-12-31 11:40:45 - 181090100 - Result: Successfully redeemed
+2026-12-31 11:40:46 - Processing K1266-181106609 [92/349] for code: EVENT104
+2026-12-31 11:40:46 - 181106609 - Result: Successfully redeemed
+2026-12-31 11:40:48 - Processing K1266-181122260 [93/349] for code: EVENT104
+2026-12-31 11:40:48 - 181122260 - Result: Successfully redeemed
+2026-12-31 11:40:49 - Processing K1266-181128922 [94/349] for code: EVENT104
+2026-12-31 11:40:49 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:40:53 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:41:01 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:41:13 - 181128922 - Result: Redemption request failed
+2026-12-31 11:41:14 - Processing K1266-181139114 [95/349] for code: EVENT104
+2026-12-31 11:41:14 - 181139114 - Result: Successfully redeemed
+2026-12-31 11:41:16 - Processing K1266-181171461 [96/349] for code: EVENT104
+2026-12-31 11:41:16 - 181171461 - Result: Successfully redeemed
+2026-12-31 11:41:17 - Processing K1266-181335322 [97/349] for code: EVENT104
+2026-12-31 11:41:17 - 181335322 - Result: Successfully redeemed
+2026-12-31 11:41:18 - Processing K1266-181340930 [98/349] for code: EVENT104
+2026-12-31 11:41:18 - 181340930 - Result: Successfully redeemed
+2026-12-31 11:41:20 - Processing K1266-181351852 [99/349] for code: EVENT104
+2026-12-31 11:41:20 - 181351852 - Result: Successfully redeemed
+2026-12-31 11:41:21 - Processing K1266-181374419 [100/349] for code: EVENT104
+2026-12-31 11:41:21 - 181374419 - Result: Successfully redeemed
+2026-12-31 11:41:22 - Processing K1266-181384836 [101/349] for code: EVENT104
+2026-12-31 11:41:22 - 181384836 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:41:25 - 181384836 - Result: Successfully redeemed
+2026-12-31 11:41:26 - Processing K1266-181385198 [102/349] for code: EVENT104
+2026-12-31 11:41:26 - 181385198 - Result: Successfully redeemed
+2026-12-31 11:41:27 - Processing K1266-181401589 [103/349] for code: EVENT104
+2026-12-31 11:41:27 - 181401589 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:41:29 - 181401589 - Result: Successfully redeemed
+2026-12-31 11:41:31 - Processing K1266-181407057 [104/349] for code: EVENT104
+2026-12-31 11:41:31 - 181407057 - Result: Successfully redeemed
+2026-12-31 11:41:32 - Processing K1266-181433954 [105/349] for code: EVENT104
+2026-12-31 11:41:32 - 181433954 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:41:34 - 181433954 - Result: Successfully redeemed
+2026-12-31 11:41:36 - Processing K1266-181466879 [106/349] for code: EVENT104
+2026-12-31 11:41:36 - 181466879 - Result: Successfully redeemed
+2026-12-31 11:41:37 - Processing K1266-181482560 [107/349] for code: EVENT104
+2026-12-31 11:41:37 - 181482560 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:41:39 - 181482560 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:41:43 - 181482560 - Result: Successfully redeemed
+2026-12-31 11:41:44 - Processing K1266-181515253 [108/349] for code: EVENT104
+2026-12-31 11:41:45 - 181515253 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:41:47 - 181515253 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:41:51 - 181515253 - Result: Successfully redeemed
+2026-12-31 11:41:52 - Processing K1266-181516335 [109/349] for code: EVENT104
+2026-12-31 11:41:52 - 181516335 - Result: Successfully redeemed
+2026-12-31 11:41:53 - Processing K1266-181521367 [110/349] for code: EVENT104
+2026-12-31 11:41:53 - 181521367 - Result: Successfully redeemed
+2026-12-31 11:41:54 - Processing K1266-181531678 [111/349] for code: EVENT104
+2026-12-31 11:41:55 - 181531678 - Result: Successfully redeemed
+2026-12-31 11:41:56 - Processing K1266-181548141 [112/349] for code: EVENT104
+2026-12-31 11:41:56 - 181548141 - Result: Successfully redeemed
+2026-12-31 11:41:57 - Processing K1266-181614011 [113/349] for code: EVENT104
+2026-12-31 11:41:57 - 181614011 - Result: Successfully redeemed
+2026-12-31 11:41:59 - Processing K1266-181663028 [114/349] for code: EVENT104
+2026-12-31 11:41:59 - 181663028 - Result: Successfully redeemed
+2026-12-31 11:42:00 - Processing K1266-181712653 [115/349] for code: EVENT104
+2026-12-31 11:42:00 - 181712653 - Result: Successfully redeemed
+2026-12-31 11:42:01 - Processing K1266-181728933 [116/349] for code: EVENT104
+2026-12-31 11:42:01 - 181728933 - Result: Successfully redeemed
+2026-12-31 11:42:02 - Processing K1266-181734398 [117/349] for code: EVENT104
+2026-12-31 11:42:03 - 181734398 - Result: Successfully redeemed
+2026-12-31 11:42:04 - Processing K1266-181761437 [118/349] for code: EVENT104
+2026-12-31 11:42:04 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:42:08 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:42:16 - 181761437 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:42:18 - 181761437 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:42:22 - 181761437 - Result: Successfully redeemed
+2026-12-31 11:42:23 - Processing K1266-181794115 [119/349] for code: EVENT104
+2026-12-31 11:42:24 - 181794115 - Result: Successfully redeemed
+2026-12-31 11:42:25 - Processing K1266-181816445 [120/349] for code: EVENT104
+2026-12-31 11:42:25 - 181816445 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:42:27 - 181816445 - Result: Successfully redeemed
+2026-12-31 11:42:28 - Processing K1266-181859892 [121/349] for code: EVENT104
+2026-12-31 11:42:28 - 181859892 - Result: Successfully redeemed
+2026-12-31 11:42:29 - Processing K1266-181859948 [122/349] for code: EVENT104
+2026-12-31 11:42:30 - 181859948 - Result: Successfully redeemed
+2026-12-31 11:42:31 - Processing K1266-181860336 [123/349] for code: EVENT104
+2026-12-31 11:42:31 - 181860336 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:42:33 - 181860336 - Result: Successfully redeemed
+2026-12-31 11:42:34 - Processing K1266-181882185 [124/349] for code: EVENT104
+2026-12-31 11:42:34 - 181882185 - Result: Successfully redeemed
+2026-12-31 11:42:35 - Processing K1266-181892750 [125/349] for code: EVENT104
+2026-12-31 11:42:35 - 181892750 - Result: Successfully redeemed
+2026-12-31 11:42:37 - Processing K1266-181941995 [126/349] for code: EVENT104
+2026-12-31 11:42:37 - 181941995 - Result: Successfully redeemed
+2026-12-31 11:42:38 - Processing K1266-181958341 [127/349] for code: EVENT104
+2026-12-31 11:42:38 - 181958341 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:42:40 - 181958341 - Result: Successfully redeemed
+2026-12-31 11:42:42 - Processing K1266-181958534 [128/349] for code: EVENT104
+2026-12-31 11:42:42 - 181958534 - Result: Successfully redeemed
+2026-12-31 11:42:43 - Processing K1266-182007379 [129/349] for code: EVENT104
+2026-12-31 11:42:43 - 182007379 - Result: Successfully redeemed
+2026-12-31 11:42:44 - Processing K1266-182013382 [130/349] for code: EVENT104
+2026-12-31 11:42:45 - 182013382 - Result: Successfully redeemed
+2026-12-31 11:42:46 - Processing K1266-182022970 [131/349] for code: EVENT104
+2026-12-31 11:42:46 - 182022970 - Result: Successfully redeemed
+2026-12-31 11:42:47 - Processing K1266-182046115 [132/349] for code: EVENT104
+2026-12-31 11:42:47 - 182046115 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:42:49 - 182046115 - Result: Successfully redeemed
+2026-12-31 11:42:51 - Processing K1266-182072645 [133/349] for code: EVENT104
+2026-12-31 11:42:51 - 182072645 - Result: Successfully redeemed
+2026-12-31 11:42:52 - Processing K1266-182138227 [134/349] for code: EVENT104
+2026-12-31 11:42:52 - 182138227 - Result: Successfully redeemed
+2026-12-31 11:42:53 - Processing K1266-182144355 [135/349] for code: EVENT104
+2026-12-31 11:42:54 - 182144355 - Result: Successfully redeemed
+2026-12-31 11:42:55 - Processing K1266-182203508 [136/349] for code: EVENT104
+2026-12-31 11:42:55 - 182203508 - Result: Successfully redeemed
+2026-12-31 11:42:56 - Processing K1266-182203900 [137/349] for code: EVENT104
+2026-12-31 11:42:56 - 182203900 - Result: Successfully redeemed
+2026-12-31 11:42:58 - Processing K1266-182203950 [138/349] for code: EVENT104
+2026-12-31 11:42:58 - 182203950 - Result: Successfully redeemed
+2026-12-31 11:42:59 - Processing K1266-182220426 [139/349] for code: EVENT104
+2026-12-31 11:42:59 - 182220426 - Result: Successfully redeemed
+2026-12-31 11:43:01 - Processing K1266-182220585 [140/349] for code: EVENT104
+2026-12-31 11:43:01 - 182220585 - Result: Successfully redeemed
+2026-12-31 11:43:02 - Processing K1266-182269737 [141/349] for code: EVENT104
+2026-12-31 11:43:02 - 182269737 - Result: Successfully redeemed
+2026-12-31 11:43:03 - Processing K1266-182286440 [142/349] for code: EVENT104
+2026-12-31 11:43:03 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:43:07 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:43:15 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:43:27 - 182286440 - Result: Redemption request failed
+2026-12-31 11:43:29 - Processing K1266-182302366 [143/349] for code: EVENT104
+2026-12-31 11:43:29 - 182302366 - Result: Successfully redeemed
+2026-12-31 11:43:30 - Processing K1266-182318888 [144/349] for code: EVENT104
+2026-12-31 11:43:30 - 182318888 - Result: Successfully redeemed
+2026-12-31 11:43:32 - Processing K1266-182318938 [145/349] for code: EVENT104
+2026-12-31 11:43:32 - 182318938 - Result: Successfully redeemed
+2026-12-31 11:43:33 - Processing K1266-182318966 [146/349] for code: EVENT104
+2026-12-31 11:43:33 - 182318966 - Result: Successfully redeemed
+2026-12-31 11:43:34 - Processing K1266-182318992 [147/349] for code: EVENT104
+2026-12-31 11:43:34 - 182318992 - Result: Successfully redeemed
+2026-12-31 11:43:36 - Processing K1266-182334781 [148/349] for code: EVENT104
+2026-12-31 11:43:36 - 182334781 - Result: Successfully redeemed
+2026-12-31 11:43:37 - Processing K1266-182335566 [149/349] for code: EVENT104
+2026-12-31 11:43:37 - 182335566 - Result: Successfully redeemed
+2026-12-31 11:43:39 - Processing K1266-182351447 [150/349] for code: EVENT104
+2026-12-31 11:43:39 - 182351447 - Result: Successfully redeemed
+2026-12-31 11:43:40 - Processing K1266-182390223 [151/349] for code: EVENT104
+2026-12-31 11:43:40 - 182390223 - Result: Successfully redeemed
+2026-12-31 11:43:41 - Processing K1266-182400586 [152/349] for code: EVENT104
+2026-12-31 11:43:41 - 182400586 - Result: Successfully redeemed
+2026-12-31 11:43:42 - Processing K1266-182449206 [153/349] for code: EVENT104
+2026-12-31 11:43:43 - 182449206 - Result: Successfully redeemed
+2026-12-31 11:43:44 - Processing K1266-182450074 [154/349] for code: EVENT104
+2026-12-31 11:43:44 - 182450074 - Result: Successfully redeemed
+2026-12-31 11:43:45 - Processing K1266-182472038 [155/349] for code: EVENT104
+2026-12-31 11:43:45 - 182472038 - Result: Successfully redeemed
+2026-12-31 11:43:47 - Processing K1266-182488759 [156/349] for code: EVENT104
+2026-12-31 11:43:47 - 182488759 - Result: Successfully redeemed
+2026-12-31 11:43:48 - Processing K1266-182531700 [157/349] for code: EVENT104
+2026-12-31 11:43:48 - 182531700 - Result: Successfully redeemed
+2026-12-31 11:43:50 - Processing K1266-182646613 [158/349] for code: EVENT104
+2026-12-31 11:43:50 - 182646613 - Result: Already redeemed
+2026-12-31 11:43:51 - Processing K1266-182668737 [159/349] for code: EVENT104
+2026-12-31 11:43:51 - 182668737 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:43:53 - 182668737 - Result: Successfully redeemed
+2026-12-31 11:43:54 - Processing K1266-182679587 [160/349] for code: EVENT104
+2026-12-31 11:43:55 - 182679587 - Result: Successfully redeemed
+2026-12-31 11:43:56 - Processing K1266-182717899 [161/349] for code: EVENT104
+2026-12-31 11:43:56 - 182717899 - Result: Successfully redeemed
+2026-12-31 11:43:57 - Processing K1266-182767010 [162/349] for code: EVENT104
+2026-12-31 11:43:57 - 182767010 - Result: Successfully redeemed
+2026-12-31 11:43:58 - Processing K1266-182810221 [163/349] for code: EVENT104
+2026-12-31 11:43:58 - 182810221 - Result: Successfully redeemed
+2026-12-31 11:43:59 - Processing K1266-182842833 [164/349] for code: EVENT104
+2026-12-31 11:43:59 - 182842833 - Result: Successfully redeemed
+2026-12-31 11:44:01 - Processing K1266-182848942 [165/349] for code: EVENT104
+2026-12-31 11:44:01 - 182848942 - Result: Successfully redeemed
+2026-12-31 11:44:02 - Processing K1266-182849233 [166/349] for code: EVENT104
+2026-12-31 11:44:02 - 182849233 - Result: Successfully redeemed
+2026-12-31 11:44:04 - Processing K1266-182858998 [167/349] for code: EVENT104
+2026-12-31 11:44:04 - 182858998 - Result: Successfully redeemed
+2026-12-31 11:44:05 - Processing K1266-182859667 [168/349] for code: EVENT104
+2026-12-31 11:44:05 - 182859667 - Result: Successfully redeemed
+2026-12-31 11:44:06 - Processing K1266-182892217 [169/349] for code: EVENT104
+2026-12-31 11:44:06 - 182892217 - Result: Successfully redeemed
+2026-12-31 11:44:08 - Processing K1266-182898057 [170/349] for code: EVENT104
+2026-12-31 11:44:08 - 182898057 - Result: Successfully redeemed
+2026-12-31 11:44:09 - Processing K1266-182908483 [171/349] for code: EVENT104
+2026-12-31 11:44:09 - 182908483 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:44:11 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:44:15 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:44:24 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:44:36 - 182908483 - Result: Redemption request failed
+2026-12-31 11:44:37 - Processing K1266-182941162 [172/349] for code: EVENT104
+2026-12-31 11:44:37 - 182941162 - Result: Successfully redeemed
+2026-12-31 11:44:38 - Processing K1266-182941502 [173/349] for code: EVENT104
+2026-12-31 11:44:38 - 182941502 - Result: Successfully redeemed
+2026-12-31 11:44:39 - Processing K1266-182957878 [174/349] for code: EVENT104
+2026-12-31 11:44:39 - 182957878 - Result: Successfully redeemed
+2026-12-31 11:44:41 - Processing K1266-182990423 [175/349] for code: EVENT104
+2026-12-31 11:44:41 - 182990423 - Result: Successfully redeemed
+2026-12-31 11:44:42 - Processing K1266-183028805 [176/349] for code: EVENT104
+2026-12-31 11:44:42 - 183028805 - Result: Successfully redeemed
+2026-12-31 11:44:44 - Processing K1266-183029342 [177/349] for code: EVENT104
+2026-12-31 11:44:44 - 183029342 - Result: Successfully redeemed
+2026-12-31 11:44:45 - Processing K1266-183039758 [178/349] for code: EVENT104
+2026-12-31 11:44:45 - 183039758 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:44:47 - 183039758 - Result: Successfully redeemed
+2026-12-31 11:44:49 - Processing K1266-183072824 [179/349] for code: EVENT104
+2026-12-31 11:44:49 - 183072824 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:44:51 - 183072824 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:44:55 - 183072824 - Result: Successfully redeemed
+2026-12-31 11:44:56 - Processing K1266-183089209 [180/349] for code: EVENT104
+2026-12-31 11:44:56 - 183089209 - Result: Successfully redeemed
+2026-12-31 11:44:58 - Processing K1266-183104870 [181/349] for code: EVENT104
+2026-12-31 11:44:58 - 183104870 - Result: Successfully redeemed
+2026-12-31 11:44:59 - Processing K1266-183121113 [182/349] for code: EVENT104
+2026-12-31 11:44:59 - 183121113 - Result: Successfully redeemed
+2026-12-31 11:45:00 - Processing K1266-183121451 [183/349] for code: EVENT104
+2026-12-31 11:45:01 - 183121451 - Result: Successfully redeemed
+2026-12-31 11:45:02 - Processing K1266-183137287 [184/349] for code: EVENT104
+2026-12-31 11:45:02 - 183137287 - Result: Already redeemed
+2026-12-31 11:45:03 - Processing K1266-183154303 [185/349] for code: EVENT104
+2026-12-31 11:45:03 - 183154303 - Result: Successfully redeemed
+2026-12-31 11:45:05 - Processing K1266-183154798 [186/349] for code: EVENT104
+2026-12-31 11:45:05 - 183154798 - Result: Successfully redeemed
+2026-12-31 11:45:06 - Processing K1266-183170657 [187/349] for code: EVENT104
+2026-12-31 11:45:06 - 183170657 - Result: Successfully redeemed
+2026-12-31 11:45:07 - Processing K1266-183219343 [188/349] for code: EVENT104
+2026-12-31 11:45:07 - 183219343 - Result: Successfully redeemed
+2026-12-31 11:45:08 - Processing K1266-183285360 [189/349] for code: EVENT104
+2026-12-31 11:45:08 - 183285360 - Result: Successfully redeemed
+2026-12-31 11:45:10 - Processing K1266-183317601 [190/349] for code: EVENT104
+2026-12-31 11:45:10 - 183317601 - Result: Successfully redeemed
+2026-12-31 11:45:11 - Processing K1266-183350823 [191/349] for code: EVENT104
+2026-12-31 11:45:11 - 183350823 - Result: Successfully redeemed
+2026-12-31 11:45:13 - Processing K1266-183366693 [192/349] for code: EVENT104
+2026-12-31 11:45:13 - 183366693 - Result: Successfully redeemed
+2026-12-31 11:45:14 - Processing K1266-183367342 [193/349] for code: EVENT104
+2026-12-31 11:45:14 - 183367342 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:45:17 - 183367342 - Result: Successfully redeemed
+2026-12-31 11:45:18 - Processing K1266-183383666 [194/349] for code: EVENT104
+2026-12-31 11:45:18 - 183383666 - Result: Successfully redeemed
+2026-12-31 11:45:19 - Processing K1266-183384158 [195/349] for code: EVENT104
+2026-12-31 11:45:20 - 183384158 - Result: Successfully redeemed
+2026-12-31 11:45:21 - Processing K1266-183455373 [196/349] for code: EVENT104
+2026-12-31 11:45:21 - 183455373 - Result: Successfully redeemed
+2026-12-31 11:45:22 - Processing K1266-183498033 [197/349] for code: EVENT104
+2026-12-31 11:45:22 - 183498033 - Result: Successfully redeemed
+2026-12-31 11:45:23 - Processing K1266-183531242 [198/349] for code: EVENT104
+2026-12-31 11:45:23 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:45:27 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:45:35 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:45:47 - 183531242 - Result: Redemption request failed
+2026-12-31 11:45:49 - Processing K1266-183563334 [199/349] for code: EVENT104
+2026-12-31 11:45:49 - 183563334 - Result: Successfully redeemed
+2026-12-31 11:45:50 - Processing K1266-183579641 [200/349] for code: EVENT104
+2026-12-31 11:45:50 - 183579641 - Result: Successfully redeemed
+2026-12-31 11:45:52 - Processing K1266-183602956 [201/349] for code: EVENT104
+2026-12-31 11:45:52 - 183602956 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:45:54 - 183602956 - Result: Successfully redeemed
+2026-12-31 11:45:55 - Processing K1266-183635567 [202/349] for code: EVENT104
+2026-12-31 11:45:55 - 183635567 - Result: Successfully redeemed
+2026-12-31 11:45:57 - Processing K1266-183662249 [203/349] for code: EVENT104
+2026-12-31 11:45:57 - 183662249 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:45:59 - 183662249 - Result: Successfully redeemed
+2026-12-31 11:46:00 - Processing K1266-183678347 [204/349] for code: EVENT104
+2026-12-31 11:46:00 - 183678347 - Result: Successfully redeemed
+2026-12-31 11:46:02 - Processing K1266-183695044 [205/349] for code: EVENT104
+2026-12-31 11:46:02 - 183695044 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:46:04 - 183695044 - Result: Successfully redeemed
+2026-12-31 11:46:05 - Processing K1266-183744074 [206/349] for code: EVENT104
+2026-12-31 11:46:05 - 183744074 - Result: Successfully redeemed
+2026-12-31 11:46:06 - Processing K1266-183760133 [207/349] for code: EVENT104
+2026-12-31 11:46:07 - 183760133 - Result: Successfully redeemed
+2026-12-31 11:46:08 - Processing K1266-183776526 [208/349] for code: EVENT104
+2026-12-31 11:46:08 - 183776526 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:46:10 - 183776526 - Result: Successfully redeemed
+2026-12-31 11:46:12 - Processing K1266-183799231 [209/349] for code: EVENT104
+2026-12-31 11:46:12 - 183799231 - Result: Successfully redeemed
+2026-12-31 11:46:13 - Processing K1266-183809202 [210/349] for code: EVENT104
+2026-12-31 11:46:13 - 183809202 - Result: Successfully redeemed
+2026-12-31 11:46:14 - Processing K1266-183826046 [211/349] for code: EVENT104
+2026-12-31 11:46:14 - 183826046 - Result: Successfully redeemed
+2026-12-31 11:46:16 - Processing K1266-183826363 [212/349] for code: EVENT104
+2026-12-31 11:46:16 - 183826363 - Result: Successfully redeemed
+2026-12-31 11:46:17 - Processing K1266-183842707 [213/349] for code: EVENT104
+2026-12-31 11:46:17 - 183842707 - Result: Successfully redeemed
+2026-12-31 11:46:18 - Processing K1266-183864332 [214/349] for code: EVENT104
+2026-12-31 11:46:19 - 183864332 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:46:21 - 183864332 - Result: Successfully redeemed
+2026-12-31 11:46:22 - Processing K1266-183897678 [215/349] for code: EVENT104
+2026-12-31 11:46:22 - 183897678 - Result: Successfully redeemed
+2026-12-31 11:46:23 - Processing K1266-183907791 [216/349] for code: EVENT104
+2026-12-31 11:46:23 - 183907791 - Result: Successfully redeemed
+2026-12-31 11:46:25 - Processing K1266-183907855 [217/349] for code: EVENT104
+2026-12-31 11:46:25 - 183907855 - Result: Successfully redeemed
+2026-12-31 11:46:26 - Processing K1266-183924658 [218/349] for code: EVENT104
+2026-12-31 11:46:26 - 183924658 - Result: Successfully redeemed
+2026-12-31 11:46:28 - Processing K1266-183924660 [219/349] for code: EVENT104
+2026-12-31 11:46:28 - 183924660 - Result: Successfully redeemed
+2026-12-31 11:46:29 - Processing K1266-183940809 [220/349] for code: EVENT104
+2026-12-31 11:46:29 - 183940809 - Result: Successfully redeemed
+2026-12-31 11:46:30 - Processing K1266-183940867 [221/349] for code: EVENT104
+2026-12-31 11:46:30 - 183940867 - Result: Successfully redeemed
+2026-12-31 11:46:32 - Processing K1266-183946385 [222/349] for code: EVENT104
+2026-12-31 11:46:32 - 183946385 - Result: Successfully redeemed
+2026-12-31 11:46:33 - Processing K1266-183946804 [223/349] for code: EVENT104
+2026-12-31 11:46:33 - 183946804 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:46:35 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:46:40 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:46:48 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:47:00 - 183946804 - Result: Redemption request failed
+2026-12-31 11:47:01 - Processing K1266-183973904 [224/349] for code: EVENT104
+2026-12-31 11:47:01 - 183973904 - Result: Successfully redeemed
+2026-12-31 11:47:02 - Processing K1266-183996371 [225/349] for code: EVENT104
+2026-12-31 11:47:02 - 183996371 - Result: Successfully redeemed
+2026-12-31 11:47:04 - Processing K1266-184005794 [226/349] for code: EVENT104
+2026-12-31 11:47:04 - 184005794 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:06 - 184005794 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:10 - 184005794 - Result: Successfully redeemed
+2026-12-31 11:47:11 - Processing K1266-184038545 [227/349] for code: EVENT104
+2026-12-31 11:47:12 - 184038545 - Result: Successfully redeemed
+2026-12-31 11:47:13 - Processing K1266-184071743 [228/349] for code: EVENT104
+2026-12-31 11:47:13 - 184071743 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:15 - 184071743 - Result: Successfully redeemed
+2026-12-31 11:47:16 - Processing K1266-184088377 [229/349] for code: EVENT104
+2026-12-31 11:47:16 - 184088377 - Result: Successfully redeemed
+2026-12-31 11:47:17 - Processing K1266-184137674 [230/349] for code: EVENT104
+2026-12-31 11:47:17 - 184137674 - Result: Successfully redeemed
+2026-12-31 11:47:19 - Processing K1266-184153916 [231/349] for code: EVENT104
+2026-12-31 11:47:19 - 184153916 - Result: Successfully redeemed
+2026-12-31 11:47:20 - Processing K1266-184159552 [232/349] for code: EVENT104
+2026-12-31 11:47:20 - 184159552 - Result: Successfully redeemed
+2026-12-31 11:47:22 - Processing K1266-184169916 [233/349] for code: EVENT104
+2026-12-31 11:47:22 - 184169916 - Result: Successfully redeemed
+2026-12-31 11:47:23 - Processing K1266-184170263 [234/349] for code: EVENT104
+2026-12-31 11:47:23 - 184170263 - Result: Successfully redeemed
+2026-12-31 11:47:24 - Processing K1266-184175883 [235/349] for code: EVENT104
+2026-12-31 11:47:24 - 184175883 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:27 - 184175883 - Result: Successfully redeemed
+2026-12-31 11:47:28 - Processing K1266-184186546 [236/349] for code: EVENT104
+2026-12-31 11:47:28 - 184186546 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:30 - 184186546 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:34 - 184186546 - Result: Successfully redeemed
+2026-12-31 11:47:36 - Processing K1266-184202442 [237/349] for code: EVENT104
+2026-12-31 11:47:36 - 184202442 - Result: Successfully redeemed
+2026-12-31 11:47:37 - Processing K1266-184202684 [238/349] for code: EVENT104
+2026-12-31 11:47:37 - 184202684 - Result: Successfully redeemed
+2026-12-31 11:47:39 - Processing K1266-184219240 [239/349] for code: EVENT104
+2026-12-31 11:47:39 - 184219240 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:41 - 184219240 - Result: Successfully redeemed
+2026-12-31 11:47:42 - Processing K1266-184235170 [240/349] for code: EVENT104
+2026-12-31 11:47:42 - 184235170 - Result: Successfully redeemed
+2026-12-31 11:47:44 - Processing K1266-184252103 [241/349] for code: EVENT104
+2026-12-31 11:47:44 - 184252103 - Result: Successfully redeemed
+2026-12-31 11:47:45 - Processing K1266-184257548 [242/349] for code: EVENT104
+2026-12-31 11:47:45 - 184257548 - Result: Successfully redeemed
+2026-12-31 11:47:46 - Processing K1266-184268236 [243/349] for code: EVENT104
+2026-12-31 11:47:46 - 184268236 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:47:48 - 184268236 - Result: Successfully redeemed
+2026-12-31 11:47:49 - Processing K1266-184268332 [244/349] for code: EVENT104
+2026-12-31 11:47:50 - 184268332 - Result: Successfully redeemed
+2026-12-31 11:47:51 - Processing K1266-184300583 [245/349] for code: EVENT104
+2026-12-31 11:47:51 - 184300583 - Result: Successfully redeemed
+2026-12-31 11:47:52 - Processing K1266-184301120 [246/349] for code: EVENT104
+2026-12-31 11:47:53 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:47:57 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:48:05 - 184301120 - Result: Successfully redeemed
+2026-12-31 11:48:06 - Processing K1266-184301482 [247/349] for code: EVENT104
+2026-12-31 11:48:06 - 184301482 - Result: Successfully redeemed
+2026-12-31 11:48:07 - Processing K1266-184306709 [248/349] for code: EVENT104
+2026-12-31 11:48:08 - 184306709 - Result: Successfully redeemed
+2026-12-31 11:48:09 - Processing K1266-184323165 [249/349] for code: EVENT104
+2026-12-31 11:48:09 - 184323165 - Result: Successfully redeemed
+2026-12-31 11:48:10 - Processing K1266-184334160 [250/349] for code: EVENT104
+2026-12-31 11:48:10 - 184334160 - Result: Successfully redeemed
+2026-12-31 11:48:12 - Processing K1266-184334326 [251/349] for code: EVENT104
+2026-12-31 11:48:12 - 184334326 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:48:14 - 184334326 - Result: Successfully redeemed
+2026-12-31 11:48:15 - Processing K1266-184355782 [252/349] for code: EVENT104
+2026-12-31 11:48:15 - 184355782 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:48:17 - 184355782 - Result: Successfully redeemed
+2026-12-31 11:48:19 - Processing K1266-184355850 [253/349] for code: EVENT104
+2026-12-31 11:48:19 - 184355850 - Result: Successfully redeemed
+2026-12-31 11:48:20 - Processing K1266-184366301 [254/349] for code: EVENT104
+2026-12-31 11:48:20 - 184366301 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:48:22 - 184366301 - Result: Successfully redeemed
+2026-12-31 11:48:23 - Processing K1266-184366770 [255/349] for code: EVENT104
+2026-12-31 11:48:23 - 184366770 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:48:25 - 184366770 - Result: Successfully redeemed
+2026-12-31 11:48:26 - Processing K1266-184382529 [256/349] for code: EVENT104
+2026-12-31 11:48:26 - 184382529 - Result: Successfully redeemed
+2026-12-31 11:48:28 - Processing K1266-184398957 [257/349] for code: EVENT104
+2026-12-31 11:48:28 - 184398957 - Result: Successfully redeemed
+2026-12-31 11:48:29 - Processing K1266-184448668 [258/349] for code: EVENT104
+2026-12-31 11:48:29 - 184448668 - Result: Successfully redeemed
+2026-12-31 11:48:30 - Processing K1266-184481446 [259/349] for code: EVENT104
+2026-12-31 11:48:30 - 184481446 - Result: Successfully redeemed
+2026-12-31 11:48:32 - Processing K1266-184497430 [260/349] for code: EVENT104
+2026-12-31 11:48:32 - 184497430 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:48:34 - 184497430 - Result: Successfully redeemed
+2026-12-31 11:48:36 - Processing K1266-185033617 [261/349] for code: EVENT104
+2026-12-31 11:48:36 - 185033617 - Result: Successfully redeemed
+2026-12-31 11:48:37 - Processing K1266-185122678 [262/349] for code: EVENT104
+2026-12-31 11:48:37 - 185122678 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:48:39 - 185122678 - Result: Successfully redeemed
+2026-12-31 11:48:41 - Processing K1266-185164978 [263/349] for code: EVENT104
+2026-12-31 11:48:41 - 185164978 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:48:43 - 185164978 - Result: Successfully redeemed
+2026-12-31 11:48:44 - Processing K1266-185214402 [264/349] for code: EVENT104
+2026-12-31 11:48:44 - 185214402 - Result: Successfully redeemed
+2026-12-31 11:48:46 - Processing K1266-185284726 [265/349] for code: EVENT104
+2026-12-31 11:48:46 - 185284726 - Result: Successfully redeemed
+2026-12-31 11:48:47 - Processing K1266-185410447 [266/349] for code: EVENT104
+2026-12-31 11:48:47 - 185410447 - Result: Successfully redeemed
+2026-12-31 11:48:48 - Processing K1266-185480245 [267/349] for code: EVENT104
+2026-12-31 11:48:48 - 185480245 - Result: Successfully redeemed
+2026-12-31 11:48:50 - Processing K1266-185673013 [268/349] for code: EVENT104
+2026-12-31 11:48:50 - 185673013 - Result: Successfully redeemed
+2026-12-31 11:48:51 - Processing K1266-185918037 [269/349] for code: EVENT104
+2026-12-31 11:48:51 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:48:55 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:49:03 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:49:15 - 185918037 - Result: Redemption request failed
+2026-12-31 11:49:16 - Processing K1266-186458869 [270/349] for code: EVENT104
+2026-12-31 11:49:16 - 186458869 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:49:18 - 186458869 - Result: Successfully redeemed
+2026-12-31 11:49:20 - Processing K1266-186459593 [271/349] for code: EVENT104
+2026-12-31 11:49:20 - 186459593 - Result: Successfully redeemed
+2026-12-31 11:49:21 - Processing K1266-186524489 [272/349] for code: EVENT104
+2026-12-31 11:49:21 - 186524489 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:49:23 - 186524489 - Result: Successfully redeemed
+2026-12-31 11:49:25 - Processing K1266-186672006 [273/349] for code: EVENT104
+2026-12-31 11:49:25 - 186672006 - Result: Successfully redeemed
+2026-12-31 11:49:26 - Processing K1266-186966675 [274/349] for code: EVENT104
+2026-12-31 11:49:26 - 186966675 - Result: Successfully redeemed
+2026-12-31 11:49:27 - Processing K1266-186967524 [275/349] for code: EVENT104
+2026-12-31 11:49:27 - 186967524 - Result: Successfully redeemed
+2026-12-31 11:49:28 - Processing K1266-187028067 [276/349] for code: EVENT104
+2026-12-31 11:49:29 - 187028067 - Result: Successfully redeemed
+2026-12-31 11:49:30 - Processing K1266-187102768 [277/349] for code: EVENT104
+2026-12-31 11:49:30 - 187102768 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:49:32 - 187102768 - Result: Successfully redeemed
+2026-12-31 11:49:34 - Processing K1266-187115851 [278/349] for code: EVENT104
+2026-12-31 11:49:34 - 187115851 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:49:36 - 187115851 - Result: Successfully redeemed
+2026-12-31 11:49:37 - Processing K1266-187213112 [279/349] for code: EVENT104
+2026-12-31 11:49:37 - 187213112 - Result: Successfully redeemed
+2026-12-31 11:49:38 - Processing K1266-187409290 [280/349] for code: EVENT104
+2026-12-31 11:49:39 - 187409290 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:49:41 - 187409290 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:49:45 - 187409290 - Result: Successfully redeemed
+2026-12-31 11:49:46 - Processing K1266-187557134 [281/349] for code: EVENT104
+2026-12-31 11:49:46 - 187557134 - Result: Successfully redeemed
+2026-12-31 11:49:47 - Processing K1266-187589555 [282/349] for code: EVENT104
+2026-12-31 11:49:48 - 187589555 - Result: Successfully redeemed
+2026-12-31 11:49:49 - Processing K1266-187753702 [283/349] for code: EVENT104
+2026-12-31 11:49:49 - 187753702 - Result: Successfully redeemed
+2026-12-31 11:49:50 - Processing K1266-187950439 [284/349] for code: EVENT104
+2026-12-31 11:49:50 - 187950439 - Result: Successfully redeemed
+2026-12-31 11:49:51 - Processing K1266-188087741 [285/349] for code: EVENT104
+2026-12-31 11:49:51 - 188087741 - Result: Successfully redeemed
+2026-12-31 11:49:53 - Processing K1266-188147152 [286/349] for code: EVENT104
+2026-12-31 11:49:53 - 188147152 - Result: Successfully redeemed
+2026-12-31 11:49:54 - Processing K1266-188343144 [287/349] for code: EVENT104
+2026-12-31 11:49:54 - 188343144 - Result: Successfully redeemed
+2026-12-31 11:49:56 - Processing K1266-188409270 [288/349] for code: EVENT104
+2026-12-31 11:49:56 - 188409270 - Result: Successfully redeemed
+2026-12-31 11:49:57 - Processing K1266-188458046 [289/349] for code: EVENT104
+2026-12-31 11:49:57 - 188458046 - Result: Successfully redeemed
+2026-12-31 11:49:59 - Processing K1266-188470196 [290/349] for code: EVENT104
+2026-12-31 11:49:59 - 188470196 - Result: Successfully redeemed
+2026-12-31 11:50:00 - Processing K1266-188862376 [291/349] for code: EVENT104
+2026-12-31 11:50:00 - 188862376 - Result: Successfully redeemed
+2026-12-31 11:50:01 - Processing K1266-189063297 [292/349] for code: EVENT104
+2026-12-31 11:50:02 - 189063297 - Result: Successfully redeemed
+2026-12-31 11:50:03 - Processing K1266-189666103 [293/349] for code: EVENT104
+2026-12-31 11:50:03 - 189666103 - Result: Successfully redeemed
+2026-12-31 11:50:04 - Processing K1266-190234418 [294/349] for code: EVENT104
+2026-12-31 11:50:05 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:50:09 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:50:17 - 190234418 - Result: Successfully redeemed
+2026-12-31 11:50:18 - Processing K1266-190553232 [295/349] for code: EVENT104
+2026-12-31 11:50:18 - 190553232 - Result: Successfully redeemed
+2026-12-31 11:50:19 - Processing K1266-190573918 [296/349] for code: EVENT104
+2026-12-31 11:50:19 - 190573918 - Result: Successfully redeemed
+2026-12-31 11:50:20 - Processing K1266-192400838 [297/349] for code: EVENT104
+2026-12-31 11:50:21 - 192400838 - Result: Successfully redeemed
+2026-12-31 11:50:22 - Processing K1266-193616382 [298/349] for code: EVENT104
+2026-12-31 11:50:22 - 193616382 - Result: Successfully redeemed
+2026-12-31 11:50:23 - Processing K1266-194020665 [299/349] for code: EVENT104
+2026-12-31 11:50:23 - 194020665 - Result: Successfully redeemed
+2026-12-31 11:50:25 - Processing K1266-194962807 [300/349] for code: EVENT104
+2026-12-31 11:50:25 - 194962807 - Result: Successfully redeemed
+2026-12-31 11:50:26 - Processing K1266-195609436 [301/349] for code: EVENT104
+2026-12-31 11:50:26 - 195609436 - Result: Successfully redeemed
+2026-12-31 11:50:28 - Processing K1266-196209781 [302/349] for code: EVENT104
+2026-12-31 11:50:28 - 196209781 - Result: Already redeemed
+2026-12-31 11:50:29 - Processing K1266-197077736 [303/349] for code: EVENT104
+2026-12-31 11:50:29 - 197077736 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:50:31 - 197077736 - Result: Successfully redeemed
+2026-12-31 11:50:33 - Processing K1266-197748881 [304/349] for code: EVENT104
+2026-12-31 11:50:33 - 197748881 - Result: Successfully redeemed
+2026-12-31 11:50:34 - Processing K1266-199766078 [305/349] for code: EVENT104
+2026-12-31 11:50:34 - 199766078 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:50:36 - 199766078 - Result: Successfully redeemed
+2026-12-31 11:50:37 - Processing K1266-202789741 [306/349] for code: EVENT104
+2026-12-31 11:50:37 - 202789741 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:50:40 - 202789741 - Result: Successfully redeemed
+2026-12-31 11:50:41 - Processing K1266-208469366 [307/349] for code: EVENT104
+2026-12-31 11:50:41 - 208469366 - Result: Successfully redeemed
+2026-12-31 11:50:42 - Processing K1266-209741428 [308/349] for code: EVENT104
+2026-12-31 11:50:42 - 209741428 - Result: Successfully redeemed
+2026-12-31 11:50:43 - Processing K1266-211074389 [309/349] for code: EVENT104
+2026-12-31 11:50:44 - 211074389 - Result: Successfully redeemed
+2026-12-31 11:50:45 - Processing K1266-215719460 [310/349] for code: EVENT104
+2026-12-31 11:50:45 - 215719460 - Result: Successfully redeemed
+2026-12-31 11:50:46 - Processing K1266-216820126 [311/349] for code: EVENT104
+2026-12-31 11:50:46 - 216820126 - Result: Successfully redeemed
+2026-12-31 11:50:48 - Processing K1266-219382121 [312/349] for code: EVENT104
+2026-12-31 11:50:48 - 219382121 - Result: Successfully redeemed
+2026-12-31 11:50:49 - Processing K1266-221299698 [313/349] for code: EVENT104
+2026-12-31 11:50:49 - 221299698 - Result: Successfully redeemed
+2026-12-31 11:50:50 - Processing K1266-221309318 [314/349] for code: EVENT104
+2026-12-31 11:50:51 - 221309318 - Result: Successfully redeemed
+2026-12-31 11:50:52 - Processing K1266-221445787 [315/349] for code: EVENT104
+2026-12-31 11:50:52 - 221445787 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:50:54 - 221445787 - Result: Successfully redeemed
+2026-12-31 11:50:55 - Processing K1266-221883902 [316/349] for code: EVENT104
+2026-12-31 11:50:55 - 221883902 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:50:58 - 221883902 - Result: Successfully redeemed
+2026-12-31 11:50:59 - Processing K1266-222531402 [317/349] for code: EVENT104
+2026-12-31 11:50:59 - 222531402 - Result: Successfully redeemed
+2026-12-31 11:51:00 - Processing K1266-226209236 [318/349] for code: EVENT104
+2026-12-31 11:51:01 - 226209236 - Result: Successfully redeemed
+2026-12-31 11:51:02 - Processing K1266-226703897 [319/349] for code: EVENT104
+2026-12-31 11:51:02 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:51:06 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:51:14 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:51:26 - 226703897 - Result: Redemption request failed
+2026-12-31 11:51:27 - Processing K1266-227970815 [320/349] for code: EVENT104
+2026-12-31 11:51:27 - 227970815 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:51:29 - 227970815 - Result: Successfully redeemed
+2026-12-31 11:51:31 - Processing K1266-230653160 [321/349] for code: EVENT104
+2026-12-31 11:51:31 - 230653160 - Result: Successfully redeemed
+2026-12-31 11:51:32 - Processing K1266-232510086 [322/349] for code: EVENT104
+2026-12-31 11:51:32 - 232510086 - Result: Successfully redeemed
+2026-12-31 11:51:34 - Processing K1266-240864609 [323/349] for code: EVENT104
+2026-12-31 11:51:34 - 240864609 - Result: Successfully redeemed
+2026-12-31 11:51:35 - Processing K1266-247760465 [324/349] for code: EVENT104
+2026-12-31 11:51:35 - 247760465 - Result: Successfully redeemed
+2026-12-31 11:51:36 - Processing K1266-257078077 [325/349] for code: EVENT104
+2026-12-31 11:51:36 - 257078077 - Result: Successfully redeemed
+2026-12-31 11:51:38 - Processing K1266-264813011 [326/349] for code: EVENT104
+2026-12-31 11:51:38 - 264813011 - Result: Successfully redeemed
+2026-12-31 11:51:39 - Processing K1266-264853160 [327/349] for code: EVENT104
+2026-12-31 11:51:39 - 264853160 - Result: Successfully redeemed
+2026-12-31 11:51:41 - Processing K1266-270896390 [328/349] for code: EVENT104
+2026-12-31 11:51:41 - 270896390 - Result: Successfully redeemed
+2026-12-31 11:51:42 - Processing K1266-278604391 [329/349] for code: EVENT104
+2026-12-31 11:51:42 - 278604391 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:51:44 - 278604391 - Result: Successfully redeemed
+2026-12-31 11:51:45 - Processing K1266-279842790 [330/349] for code: EVENT104
+2026-12-31 11:51:45 - 279842790 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:51:47 - 279842790 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:51:52 - 279842790 - Result: Successfully redeemed
+2026-12-31 11:51:53 - Processing K1266-300404990 [331/349] for code: EVENT104
+2026-12-31 11:51:53 - 300404990 - Result: Successfully redeemed
+2026-12-31 11:51:54 - Processing K1266-302154974 [332/349] for code: EVENT104
+2026-12-31 11:51:55 - 302154974 - Result: Successfully redeemed
+2026-12-31 11:51:56 - Processing K1266-305821193 [333/349] for code: EVENT104
+2026-12-31 11:51:56 - 305821193 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:51:58 - 305821193 - Result: Successfully redeemed
+2026-12-31 11:51:59 - Processing K1266-306565391 [334/349] for code: EVENT104
+2026-12-31 11:51:59 - 306565391 - Result: Successfully redeemed
+2026-12-31 11:52:00 - Processing K1266-331800134 [335/349] for code: EVENT104
+2026-12-31 11:52:01 - 331800134 - Result: Successfully redeemed
+2026-12-31 11:52:02 - Processing K1266-377584801 [336/349] for code: EVENT104
+2026-12-31 11:52:02 - 377584801 - Result: Successfully redeemed
+2026-12-31 11:52:04 - Processing K1266-378518775 [337/349] for code: EVENT104
+2026-12-31 11:52:04 - 378518775 - Result: Successfully redeemed
+2026-12-31 11:52:05 - Processing K1266-381967745 [338/349] for code: EVENT104
+2026-12-31 11:52:05 - 381967745 - Result: Successfully redeemed
+2026-12-31 11:52:07 - Processing K1266-402165713 [339/349] for code: EVENT104
+2026-12-31 11:52:07 - 402165713 - Result: Successfully redeemed
+2026-12-31 11:52:08 - Processing K1266-413620551 [340/349] for code: EVENT104
+2026-12-31 11:52:08 - 413620551 - Result: Successfully redeemed
+2026-12-31 11:52:09 - Processing K1266-419418577 [341/349] for code: EVENT104
+2026-12-31 11:52:09 - 419418577 - Result: Successfully redeemed
+2026-12-31 11:52:11 - Processing K1266-423438308 [342/349] for code: EVENT104
+2026-12-31 11:52:11 - 423438308 - Result: Successfully redeemed
+2026-12-31 11:52:12 - Processing K1266-428192624 [343/349] for code: EVENT104
+2026-12-31 11:52:12 - 428192624 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:52:14 - 428192624 - Result: Successfully redeemed
+2026-12-31 11:52:16 - Processing K1266-428783906 [344/349] for code: EVENT104
+2026-12-31 11:52:16 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:52:20 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2026-12-31 11:52:28 - 428783906 - Result: Successfully redeemed
+2026-12-31 11:52:29 - Processing K1266-429292382 [345/349] for code: EVENT104
+2026-12-31 11:52:29 - 429292382 - Result: Successfully redeemed
+2026-12-31 11:52:31 - Processing K1266-430872448 [346/349] for code: EVENT104
+2026-12-31 11:52:31 - 430872448 - Result: Successfully redeemed
+2026-12-31 11:52:32 - Processing K1266-436199125 [347/349] for code: EVENT104
+2026-12-31 11:52:32 - 436199125 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2026-12-31 11:52:34 - 436199125 - Result: Successfully redeemed
+2026-12-31 11:52:36 - Processing K1266-440301202 [348/349] for code: EVENT104
+2026-12-31 11:52:36 - 440301202 - Result: Already redeemed
+2026-12-31 11:52:37 - Processing K1266-448271166 [349/349] for code: EVENT104
+2026-12-31 11:52:37 - 448271166 - Result: Successfully redeemed
+2026-12-31 11:52:39 - --- Cycle finished. Total processed: 349/349 ---
+2026-12-31 11:52:39 - 
+========================= Redemption Summary =========================
+2026-12-31 11:52:39 - Code Redeemed: EVENT104
+2026-12-31 11:52:39 - Total Unique Player IDs Found: 349
+2026-12-31 11:52:39 - Total Player IDs Processed: 349
+2026-12-31 11:52:39 - Successfully redeemed: 334
+2026-12-31 11:52:39 - Already redeemed: 5
+2026-12-31 11:52:39 - Wrong kingdom: 0
+2026-12-31 11:52:39 - Other Errors/Failures: 10
+2026-12-31 11:52:39 - Rate Limit Events: 0
+2026-12-31 11:52:39 - Total execution time: 00:15:43
+2026-12-31 11:52:39 - ======================================================================
