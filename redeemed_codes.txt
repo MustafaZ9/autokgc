@@ -75999,3 +75999,855 @@
 2026-12-31 19:26:09 - ======================================================================
 2026-12-31 19:26:09 - Marked 'EVENT104' as known.
 
+2027-01-01 00:09:58 - Starting manual redemption for code: LUCKY27
+2027-01-01 00:09:58 - Read 349 player IDs from lod.csv (349 with a kingdom)
+2027-01-01 00:09:58 - Total unique player IDs to process: 349
+2027-01-01 00:09:58 - 
+=== Starting redemption for gift code: LUCKY27 ===
+2027-01-01 00:09:58 - Total unique player IDs to process: 349
+2027-01-01 00:09:58 - 
+--- Starting processing cycle. Ready player IDs: 349 ---
+2027-01-01 00:09:58 - Processing K1266-134948830 [1/349] for code: LUCKY27
+2027-01-01 00:09:58 - 134948830 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:00 - 134948830 - Result: Successfully redeemed
+2027-01-01 00:10:01 - Processing K1266-137881550 [2/349] for code: LUCKY27
+2027-01-01 00:10:02 - 137881550 - Result: Successfully redeemed
+2027-01-01 00:10:03 - Processing K1266-138078147 [3/349] for code: LUCKY27
+2027-01-01 00:10:03 - 138078147 - Result: Successfully redeemed
+2027-01-01 00:10:04 - Processing K1266-159388060 [4/349] for code: LUCKY27
+2027-01-01 00:10:04 - 159388060 - Result: Successfully redeemed
+2027-01-01 00:10:05 - Processing K1266-159437876 [5/349] for code: LUCKY27
+2027-01-01 00:10:05 - 159437876 - Result: Successfully redeemed
+2027-01-01 00:10:07 - Processing K1266-160141562 [6/349] for code: LUCKY27
+2027-01-01 00:10:07 - 160141562 - Result: Successfully redeemed
+2027-01-01 00:10:08 - Processing K1266-160289155 [7/349] for code: LUCKY27
+2027-01-01 00:10:08 - 160289155 - Result: Successfully redeemed
+2027-01-01 00:10:09 - Processing K1266-160387420 [8/349] for code: LUCKY27
+2027-01-01 00:10:10 - 160387420 - Result: Successfully redeemed
+2027-01-01 00:10:11 - Processing K1266-160617102 [9/349] for code: LUCKY27
+2027-01-01 00:10:11 - 160617102 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:13 - 160617102 - Result: Successfully redeemed
+2027-01-01 00:10:14 - Processing K1266-160961411 [10/349] for code: LUCKY27
+2027-01-01 00:10:14 - 160961411 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:16 - 160961411 - Result: Successfully redeemed
+2027-01-01 00:10:17 - Processing K1266-160977214 [11/349] for code: LUCKY27
+2027-01-01 00:10:17 - 160977214 - Result: Successfully redeemed
+2027-01-01 00:10:19 - Processing K1266-161174001 [12/349] for code: LUCKY27
+2027-01-01 00:10:19 - 161174001 - Result: Successfully redeemed
+2027-01-01 00:10:20 - Processing K1266-161223459 [13/349] for code: LUCKY27
+2027-01-01 00:10:20 - 161223459 - Result: Successfully redeemed
+2027-01-01 00:10:21 - Processing K1266-161321233 [14/349] for code: LUCKY27
+2027-01-01 00:10:21 - 161321233 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:23 - 161321233 - Result: Successfully redeemed
+2027-01-01 00:10:24 - Processing K1266-161387367 [15/349] for code: LUCKY27
+2027-01-01 00:10:25 - 161387367 - Result: Successfully redeemed
+2027-01-01 00:10:26 - Processing K1266-161600251 [16/349] for code: LUCKY27
+2027-01-01 00:10:26 - 161600251 - Result: Successfully redeemed
+2027-01-01 00:10:27 - Processing K1266-161616297 [17/349] for code: LUCKY27
+2027-01-01 00:10:28 - 161616297 - Result: Successfully redeemed
+2027-01-01 00:10:29 - Processing K1266-162042375 [18/349] for code: LUCKY27
+2027-01-01 00:10:29 - 162042375 - Result: Successfully redeemed
+2027-01-01 00:10:30 - Processing K1266-162402979 [19/349] for code: LUCKY27
+2027-01-01 00:10:30 - 162402979 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:32 - 162402979 - Result: Successfully redeemed
+2027-01-01 00:10:34 - Processing K1266-162501078 [20/349] for code: LUCKY27
+2027-01-01 00:10:34 - 162501078 - Result: Successfully redeemed
+2027-01-01 00:10:35 - Processing K1266-162812562 [21/349] for code: LUCKY27
+2027-01-01 00:10:35 - 162812562 - Result: Successfully redeemed
+2027-01-01 00:10:36 - Processing K1266-162910751 [22/349] for code: LUCKY27
+2027-01-01 00:10:36 - 162910751 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:39 - 162910751 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:43 - 162910751 - Result: Successfully redeemed
+2027-01-01 00:10:44 - Processing K1266-163042051 [23/349] for code: LUCKY27
+2027-01-01 00:10:44 - 163042051 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:10:46 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:10:50 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:10:58 - 163042051 - Result: Successfully redeemed
+2027-01-01 00:10:59 - Processing K1266-163385778 [24/349] for code: LUCKY27
+2027-01-01 00:10:59 - 163385778 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:11:02 - 163385778 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:11:06 - 163385778 - Result: Successfully redeemed
+2027-01-01 00:11:07 - Processing K1266-166002850 [25/349] for code: LUCKY27
+2027-01-01 00:11:07 - 166002850 - Result: Successfully redeemed
+2027-01-01 00:11:08 - Processing K1266-168075619 [26/349] for code: LUCKY27
+2027-01-01 00:11:08 - 168075619 - Result: Successfully redeemed
+2027-01-01 00:11:10 - Processing K1266-171034082 [27/349] for code: LUCKY27
+2027-01-01 00:11:10 - 171034082 - Result: Successfully redeemed
+2027-01-01 00:11:11 - Processing K1266-171492491 [28/349] for code: LUCKY27
+2027-01-01 00:11:11 - 171492491 - Result: Successfully redeemed
+2027-01-01 00:11:12 - Processing K1266-171738442 [29/349] for code: LUCKY27
+2027-01-01 00:11:12 - 171738442 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:11:14 - 171738442 - Result: Successfully redeemed
+2027-01-01 00:11:15 - Processing K1266-176448172 [30/349] for code: LUCKY27
+2027-01-01 00:11:16 - 176448172 - Result: Successfully redeemed
+2027-01-01 00:11:17 - Processing K1266-176742470 [31/349] for code: LUCKY27
+2027-01-01 00:11:17 - 176742470 - Result: Successfully redeemed
+2027-01-01 00:11:18 - Processing K1266-176939042 [32/349] for code: LUCKY27
+2027-01-01 00:11:18 - 176939042 - Result: Successfully redeemed
+2027-01-01 00:11:20 - Processing K1266-176955954 [33/349] for code: LUCKY27
+2027-01-01 00:11:20 - 176955954 - Result: Successfully redeemed
+2027-01-01 00:11:21 - Processing K1266-177004482 [34/349] for code: LUCKY27
+2027-01-01 00:11:21 - 177004482 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:11:23 - 177004482 - Result: Successfully redeemed
+2027-01-01 00:11:24 - Processing K1266-177430530 [35/349] for code: LUCKY27
+2027-01-01 00:11:25 - 177430530 - Result: Successfully redeemed
+2027-01-01 00:11:26 - Processing K1266-177578072 [36/349] for code: LUCKY27
+2027-01-01 00:11:26 - 177578072 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:11:28 - 177578072 - Result: Successfully redeemed
+2027-01-01 00:11:29 - Processing K1266-177594975 [37/349] for code: LUCKY27
+2027-01-01 00:11:29 - 177594975 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:11:31 - 177594975 - Result: Successfully redeemed
+2027-01-01 00:11:32 - Processing K1266-177643662 [38/349] for code: LUCKY27
+2027-01-01 00:11:32 - 177643662 - Result: Successfully redeemed
+2027-01-01 00:11:34 - Processing K1266-177741835 [39/349] for code: LUCKY27
+2027-01-01 00:11:34 - 177741835 - Result: Successfully redeemed
+2027-01-01 00:11:35 - Processing K1266-177742515 [40/349] for code: LUCKY27
+2027-01-01 00:11:35 - 177742515 - Result: Successfully redeemed
+2027-01-01 00:11:37 - Processing K1266-177758431 [41/349] for code: LUCKY27
+2027-01-01 00:11:37 - 177758431 - Result: Already redeemed
+2027-01-01 00:11:38 - Processing K1266-177889207 [42/349] for code: LUCKY27
+2027-01-01 00:11:38 - 177889207 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:11:40 - 177889207 - Result: Successfully redeemed
+2027-01-01 00:11:42 - Processing K1266-177889304 [43/349] for code: LUCKY27
+2027-01-01 00:11:42 - 177889304 - Result: Successfully redeemed
+2027-01-01 00:11:43 - Processing K1266-178003863 [44/349] for code: LUCKY27
+2027-01-01 00:11:43 - 178003863 - Result: Successfully redeemed
+2027-01-01 00:11:44 - Processing K1266-178167737 [45/349] for code: LUCKY27
+2027-01-01 00:11:44 - 178167737 - Result: Successfully redeemed
+2027-01-01 00:11:45 - Processing K1266-178282383 [46/349] for code: LUCKY27
+2027-01-01 00:11:45 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:11:49 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:11:58 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:12:10 - 178282383 - Result: Redemption request failed
+2027-01-01 00:12:11 - Processing K1266-178298638 [47/349] for code: LUCKY27
+2027-01-01 00:12:11 - 178298638 - Result: Successfully redeemed
+2027-01-01 00:12:12 - Processing K1266-178298685 [48/349] for code: LUCKY27
+2027-01-01 00:12:12 - 178298685 - Result: Successfully redeemed
+2027-01-01 00:12:13 - Processing K1266-178828379 [49/349] for code: LUCKY27
+2027-01-01 00:12:13 - 178828379 - Result: Successfully redeemed
+2027-01-01 00:12:15 - Processing K1266-178872530 [50/349] for code: LUCKY27
+2027-01-01 00:12:15 - 178872530 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:12:17 - 178872530 - Result: Successfully redeemed
+2027-01-01 00:12:18 - Processing K1266-179107716 [51/349] for code: LUCKY27
+2027-01-01 00:12:18 - 179107716 - Result: Successfully redeemed
+2027-01-01 00:12:19 - Processing K1266-179216885 [52/349] for code: LUCKY27
+2027-01-01 00:12:20 - 179216885 - Result: Successfully redeemed
+2027-01-01 00:12:21 - Processing K1266-179515454 [53/349] for code: LUCKY27
+2027-01-01 00:12:21 - 179515454 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:12:23 - 179515454 - Result: Successfully redeemed
+2027-01-01 00:12:24 - Processing K1266-179675357 [54/349] for code: LUCKY27
+2027-01-01 00:12:24 - 179675357 - Result: Successfully redeemed
+2027-01-01 00:12:25 - Processing K1266-179691958 [55/349] for code: LUCKY27
+2027-01-01 00:12:25 - 179691958 - Result: Successfully redeemed
+2027-01-01 00:12:27 - Processing K1266-179937381 [56/349] for code: LUCKY27
+2027-01-01 00:12:27 - 179937381 - Result: Successfully redeemed
+2027-01-01 00:12:28 - Processing K1266-180084701 [57/349] for code: LUCKY27
+2027-01-01 00:12:28 - 180084701 - Result: Successfully redeemed
+2027-01-01 00:12:29 - Processing K1266-180347034 [58/349] for code: LUCKY27
+2027-01-01 00:12:29 - 180347034 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:12:32 - 180347034 - Result: Successfully redeemed
+2027-01-01 00:12:33 - Processing K1266-180368647 [59/349] for code: LUCKY27
+2027-01-01 00:12:33 - 180368647 - Result: Successfully redeemed
+2027-01-01 00:12:34 - Processing K1266-180369159 [60/349] for code: LUCKY27
+2027-01-01 00:12:35 - 180369159 - Result: Successfully redeemed
+2027-01-01 00:12:36 - Processing K1266-180385375 [61/349] for code: LUCKY27
+2027-01-01 00:12:36 - 180385375 - Result: Successfully redeemed
+2027-01-01 00:12:37 - Processing K1266-180385792 [62/349] for code: LUCKY27
+2027-01-01 00:12:37 - 180385792 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:12:39 - 180385792 - Result: Successfully redeemed
+2027-01-01 00:12:41 - Processing K1266-180418498 [63/349] for code: LUCKY27
+2027-01-01 00:12:41 - 180418498 - Result: Successfully redeemed
+2027-01-01 00:12:42 - Processing K1266-180434357 [64/349] for code: LUCKY27
+2027-01-01 00:12:42 - 180434357 - Result: Successfully redeemed
+2027-01-01 00:12:43 - Processing K1266-180451010 [65/349] for code: LUCKY27
+2027-01-01 00:12:43 - 180451010 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:12:45 - 180451010 - Result: Successfully redeemed
+2027-01-01 00:12:47 - Processing K1266-180483302 [66/349] for code: LUCKY27
+2027-01-01 00:12:47 - 180483302 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:12:49 - 180483302 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:12:53 - 180483302 - Max attempts reached after TIMEOUT RETRY.
+2027-01-01 00:12:53 - 180483302 - Result: Server requested retry
+2027-01-01 00:12:54 - Processing K1266-180516559 [67/349] for code: LUCKY27
+2027-01-01 00:12:54 - 180516559 - Result: Successfully redeemed
+2027-01-01 00:12:55 - Processing K1266-180565782 [68/349] for code: LUCKY27
+2027-01-01 00:12:56 - 180565782 - Result: Successfully redeemed
+2027-01-01 00:12:57 - Processing K1266-180581975 [69/349] for code: LUCKY27
+2027-01-01 00:12:57 - 180581975 - Result: Already redeemed
+2027-01-01 00:12:58 - Processing K1266-180582116 [70/349] for code: LUCKY27
+2027-01-01 00:12:58 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:13:02 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:13:11 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:13:23 - 180582116 - Result: Redemption request failed
+2027-01-01 00:13:24 - Processing K1266-180588134 [71/349] for code: LUCKY27
+2027-01-01 00:13:24 - 180588134 - Result: Successfully redeemed
+2027-01-01 00:13:25 - Processing K1266-180598416 [72/349] for code: LUCKY27
+2027-01-01 00:13:25 - 180598416 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:13:27 - 180598416 - Result: Successfully redeemed
+2027-01-01 00:13:28 - Processing K1266-180614319 [73/349] for code: LUCKY27
+2027-01-01 00:13:29 - 180614319 - Result: Successfully redeemed
+2027-01-01 00:13:30 - Processing K1266-180636958 [74/349] for code: LUCKY27
+2027-01-01 00:13:30 - 180636958 - Result: Successfully redeemed
+2027-01-01 00:13:31 - Processing K1266-180647291 [75/349] for code: LUCKY27
+2027-01-01 00:13:31 - 180647291 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:13:33 - 180647291 - Result: Successfully redeemed
+2027-01-01 00:13:35 - Processing K1266-180647824 [76/349] for code: LUCKY27
+2027-01-01 00:13:35 - 180647824 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:13:37 - 180647824 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:13:41 - 180647824 - Max attempts reached after TIMEOUT RETRY.
+2027-01-01 00:13:41 - 180647824 - Result: Server requested retry
+2027-01-01 00:13:42 - Processing K1266-180669914 [77/349] for code: LUCKY27
+2027-01-01 00:13:42 - 180669914 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:13:44 - 180669914 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:13:49 - 180669914 - Result: Successfully redeemed
+2027-01-01 00:13:50 - Processing K1266-180696652 [78/349] for code: LUCKY27
+2027-01-01 00:13:50 - 180696652 - Result: Successfully redeemed
+2027-01-01 00:13:51 - Processing K1266-180729920 [79/349] for code: LUCKY27
+2027-01-01 00:13:51 - 180729920 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:13:53 - 180729920 - Result: Successfully redeemed
+2027-01-01 00:13:54 - Processing K1266-180778760 [80/349] for code: LUCKY27
+2027-01-01 00:13:54 - 180778760 - Result: Successfully redeemed
+2027-01-01 00:13:56 - Processing K1266-180779049 [81/349] for code: LUCKY27
+2027-01-01 00:13:56 - 180779049 - Result: Successfully redeemed
+2027-01-01 00:13:57 - Processing K1266-180827986 [82/349] for code: LUCKY27
+2027-01-01 00:13:57 - 180827986 - Result: Successfully redeemed
+2027-01-01 00:13:58 - Processing K1266-180893684 [83/349] for code: LUCKY27
+2027-01-01 00:13:59 - 180893684 - Result: Successfully redeemed
+2027-01-01 00:14:00 - Processing K1266-180893765 [84/349] for code: LUCKY27
+2027-01-01 00:14:00 - 180893765 - Result: Successfully redeemed
+2027-01-01 00:14:01 - Processing K1266-180909451 [85/349] for code: LUCKY27
+2027-01-01 00:14:01 - 180909451 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:03 - 180909451 - Result: Successfully redeemed
+2027-01-01 00:14:05 - Processing K1266-180959009 [86/349] for code: LUCKY27
+2027-01-01 00:14:05 - 180959009 - Result: Successfully redeemed
+2027-01-01 00:14:06 - Processing K1266-180975047 [87/349] for code: LUCKY27
+2027-01-01 00:14:06 - 180975047 - Result: Successfully redeemed
+2027-01-01 00:14:07 - Processing K1266-180975180 [88/349] for code: LUCKY27
+2027-01-01 00:14:07 - 180975180 - Result: Successfully redeemed
+2027-01-01 00:14:09 - Processing K1266-181008488 [89/349] for code: LUCKY27
+2027-01-01 00:14:09 - 181008488 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:11 - 181008488 - Result: Successfully redeemed
+2027-01-01 00:14:12 - Processing K1266-181024577 [90/349] for code: LUCKY27
+2027-01-01 00:14:13 - 181024577 - Result: Successfully redeemed
+2027-01-01 00:14:14 - Processing K1266-181090100 [91/349] for code: LUCKY27
+2027-01-01 00:14:14 - 181090100 - Result: Successfully redeemed
+2027-01-01 00:14:15 - Processing K1266-181106609 [92/349] for code: LUCKY27
+2027-01-01 00:14:15 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:14:19 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:14:28 - 181106609 - Result: Successfully redeemed
+2027-01-01 00:14:29 - Processing K1266-181122260 [93/349] for code: LUCKY27
+2027-01-01 00:14:29 - 181122260 - Result: Successfully redeemed
+2027-01-01 00:14:30 - Processing K1266-181128922 [94/349] for code: LUCKY27
+2027-01-01 00:14:30 - 181128922 - Result: Successfully redeemed
+2027-01-01 00:14:31 - Processing K1266-181139114 [95/349] for code: LUCKY27
+2027-01-01 00:14:31 - 181139114 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:33 - 181139114 - Result: Successfully redeemed
+2027-01-01 00:14:34 - Processing K1266-181171461 [96/349] for code: LUCKY27
+2027-01-01 00:14:34 - 181171461 - Result: Successfully redeemed
+2027-01-01 00:14:36 - Processing K1266-181335322 [97/349] for code: LUCKY27
+2027-01-01 00:14:36 - 181335322 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:38 - 181335322 - Result: Successfully redeemed
+2027-01-01 00:14:39 - Processing K1266-181340930 [98/349] for code: LUCKY27
+2027-01-01 00:14:39 - 181340930 - Result: Successfully redeemed
+2027-01-01 00:14:40 - Processing K1266-181351852 [99/349] for code: LUCKY27
+2027-01-01 00:14:41 - 181351852 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:43 - 181351852 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:47 - 181351852 - Result: Successfully redeemed
+2027-01-01 00:14:48 - Processing K1266-181374419 [100/349] for code: LUCKY27
+2027-01-01 00:14:48 - 181374419 - Result: Successfully redeemed
+2027-01-01 00:14:49 - Processing K1266-181384836 [101/349] for code: LUCKY27
+2027-01-01 00:14:49 - 181384836 - Result: Successfully redeemed
+2027-01-01 00:14:51 - Processing K1266-181385198 [102/349] for code: LUCKY27
+2027-01-01 00:14:51 - 181385198 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:53 - 181385198 - Result: Successfully redeemed
+2027-01-01 00:14:54 - Processing K1266-181401589 [103/349] for code: LUCKY27
+2027-01-01 00:14:54 - 181401589 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:14:56 - 181401589 - Result: Successfully redeemed
+2027-01-01 00:14:58 - Processing K1266-181407057 [104/349] for code: LUCKY27
+2027-01-01 00:14:58 - 181407057 - Result: Successfully redeemed
+2027-01-01 00:14:59 - Processing K1266-181433954 [105/349] for code: LUCKY27
+2027-01-01 00:14:59 - 181433954 - Result: Successfully redeemed
+2027-01-01 00:15:00 - Processing K1266-181466879 [106/349] for code: LUCKY27
+2027-01-01 00:15:00 - 181466879 - Result: Successfully redeemed
+2027-01-01 00:15:02 - Processing K1266-181482560 [107/349] for code: LUCKY27
+2027-01-01 00:15:02 - 181482560 - Result: Successfully redeemed
+2027-01-01 00:15:04 - Processing K1266-181515253 [108/349] for code: LUCKY27
+2027-01-01 00:15:04 - 181515253 - Result: Successfully redeemed
+2027-01-01 00:15:05 - Processing K1266-181516335 [109/349] for code: LUCKY27
+2027-01-01 00:15:05 - 181516335 - Result: Successfully redeemed
+2027-01-01 00:15:06 - Processing K1266-181521367 [110/349] for code: LUCKY27
+2027-01-01 00:15:07 - 181521367 - Result: Successfully redeemed
+2027-01-01 00:15:08 - Processing K1266-181531678 [111/349] for code: LUCKY27
+2027-01-01 00:15:08 - 181531678 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:15:10 - 181531678 - Result: Successfully redeemed
+2027-01-01 00:15:11 - Processing K1266-181548141 [112/349] for code: LUCKY27
+2027-01-01 00:15:11 - 181548141 - Result: Successfully redeemed
+2027-01-01 00:15:12 - Processing K1266-181614011 [113/349] for code: LUCKY27
+2027-01-01 00:15:13 - 181614011 - Result: Already redeemed
+2027-01-01 00:15:14 - Processing K1266-181663028 [114/349] for code: LUCKY27
+2027-01-01 00:15:14 - 181663028 - Result: Successfully redeemed
+2027-01-01 00:15:15 - Processing K1266-181712653 [115/349] for code: LUCKY27
+2027-01-01 00:15:15 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:15:19 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:15:27 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:15:39 - 181712653 - Result: Redemption request failed
+2027-01-01 00:15:40 - Processing K1266-181728933 [116/349] for code: LUCKY27
+2027-01-01 00:15:40 - 181728933 - Result: Successfully redeemed
+2027-01-01 00:15:42 - Processing K1266-181734398 [117/349] for code: LUCKY27
+2027-01-01 00:15:42 - 181734398 - Result: Successfully redeemed
+2027-01-01 00:15:43 - Processing K1266-181761437 [118/349] for code: LUCKY27
+2027-01-01 00:15:43 - 181761437 - Result: Successfully redeemed
+2027-01-01 00:15:44 - Processing K1266-181794115 [119/349] for code: LUCKY27
+2027-01-01 00:15:44 - 181794115 - Result: Successfully redeemed
+2027-01-01 00:15:46 - Processing K1266-181816445 [120/349] for code: LUCKY27
+2027-01-01 00:15:46 - 181816445 - Result: Successfully redeemed
+2027-01-01 00:15:47 - Processing K1266-181859892 [121/349] for code: LUCKY27
+2027-01-01 00:15:47 - 181859892 - Result: Successfully redeemed
+2027-01-01 00:15:49 - Processing K1266-181859948 [122/349] for code: LUCKY27
+2027-01-01 00:15:49 - 181859948 - Result: Successfully redeemed
+2027-01-01 00:15:50 - Processing K1266-181860336 [123/349] for code: LUCKY27
+2027-01-01 00:15:50 - 181860336 - Result: Successfully redeemed
+2027-01-01 00:15:51 - Processing K1266-181882185 [124/349] for code: LUCKY27
+2027-01-01 00:15:51 - 181882185 - Result: Successfully redeemed
+2027-01-01 00:15:52 - Processing K1266-181892750 [125/349] for code: LUCKY27
+2027-01-01 00:15:52 - 181892750 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:15:54 - 181892750 - Result: Successfully redeemed
+2027-01-01 00:15:56 - Processing K1266-181941995 [126/349] for code: LUCKY27
+2027-01-01 00:15:56 - 181941995 - Result: Successfully redeemed
+2027-01-01 00:15:57 - Processing K1266-181958341 [127/349] for code: LUCKY27
+2027-01-01 00:15:57 - 181958341 - Result: Successfully redeemed
+2027-01-01 00:15:58 - Processing K1266-181958534 [128/349] for code: LUCKY27
+2027-01-01 00:15:58 - 181958534 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:00 - 181958534 - Result: Successfully redeemed
+2027-01-01 00:16:02 - Processing K1266-182007379 [129/349] for code: LUCKY27
+2027-01-01 00:16:02 - 182007379 - Result: Successfully redeemed
+2027-01-01 00:16:03 - Processing K1266-182013382 [130/349] for code: LUCKY27
+2027-01-01 00:16:03 - 182013382 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:05 - 182013382 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:10 - 182013382 - Result: Successfully redeemed
+2027-01-01 00:16:11 - Processing K1266-182022970 [131/349] for code: LUCKY27
+2027-01-01 00:16:11 - 182022970 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:13 - 182022970 - Result: Successfully redeemed
+2027-01-01 00:16:15 - Processing K1266-182046115 [132/349] for code: LUCKY27
+2027-01-01 00:16:15 - 182046115 - Result: Successfully redeemed
+2027-01-01 00:16:16 - Processing K1266-182072645 [133/349] for code: LUCKY27
+2027-01-01 00:16:16 - 182072645 - Result: Successfully redeemed
+2027-01-01 00:16:17 - Processing K1266-182138227 [134/349] for code: LUCKY27
+2027-01-01 00:16:18 - 182138227 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:20 - 182138227 - Result: Successfully redeemed
+2027-01-01 00:16:21 - Processing K1266-182144355 [135/349] for code: LUCKY27
+2027-01-01 00:16:21 - 182144355 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:23 - 182144355 - Result: Successfully redeemed
+2027-01-01 00:16:24 - Processing K1266-182203508 [136/349] for code: LUCKY27
+2027-01-01 00:16:24 - 182203508 - Result: Successfully redeemed
+2027-01-01 00:16:25 - Processing K1266-182203900 [137/349] for code: LUCKY27
+2027-01-01 00:16:26 - 182203900 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:28 - 182203900 - Result: Successfully redeemed
+2027-01-01 00:16:29 - Processing K1266-182203950 [138/349] for code: LUCKY27
+2027-01-01 00:16:29 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:16:33 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:16:41 - 182203950 - Result: Successfully redeemed
+2027-01-01 00:16:42 - Processing K1266-182220426 [139/349] for code: LUCKY27
+2027-01-01 00:16:42 - 182220426 - Result: Successfully redeemed
+2027-01-01 00:16:43 - Processing K1266-182220585 [140/349] for code: LUCKY27
+2027-01-01 00:16:44 - 182220585 - Result: Successfully redeemed
+2027-01-01 00:16:45 - Processing K1266-182269737 [141/349] for code: LUCKY27
+2027-01-01 00:16:45 - 182269737 - Result: Successfully redeemed
+2027-01-01 00:16:46 - Processing K1266-182286440 [142/349] for code: LUCKY27
+2027-01-01 00:16:46 - 182286440 - Result: Successfully redeemed
+2027-01-01 00:16:47 - Processing K1266-182302366 [143/349] for code: LUCKY27
+2027-01-01 00:16:47 - 182302366 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:49 - 182302366 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:16:53 - 182302366 - Result: Successfully redeemed
+2027-01-01 00:16:55 - Processing K1266-182318888 [144/349] for code: LUCKY27
+2027-01-01 00:16:55 - 182318888 - Result: Successfully redeemed
+2027-01-01 00:16:56 - Processing K1266-182318938 [145/349] for code: LUCKY27
+2027-01-01 00:16:56 - 182318938 - Result: Successfully redeemed
+2027-01-01 00:16:57 - Processing K1266-182318966 [146/349] for code: LUCKY27
+2027-01-01 00:16:57 - 182318966 - Result: Successfully redeemed
+2027-01-01 00:16:59 - Processing K1266-182318992 [147/349] for code: LUCKY27
+2027-01-01 00:16:59 - 182318992 - Result: Successfully redeemed
+2027-01-01 00:17:00 - Processing K1266-182334781 [148/349] for code: LUCKY27
+2027-01-01 00:17:00 - 182334781 - Result: Successfully redeemed
+2027-01-01 00:17:02 - Processing K1266-182335566 [149/349] for code: LUCKY27
+2027-01-01 00:17:02 - 182335566 - Result: Successfully redeemed
+2027-01-01 00:17:03 - Processing K1266-182351447 [150/349] for code: LUCKY27
+2027-01-01 00:17:03 - 182351447 - Result: Successfully redeemed
+2027-01-01 00:17:04 - Processing K1266-182390223 [151/349] for code: LUCKY27
+2027-01-01 00:17:05 - 182390223 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:17:07 - 182390223 - Result: Successfully redeemed
+2027-01-01 00:17:08 - Processing K1266-182400586 [152/349] for code: LUCKY27
+2027-01-01 00:17:08 - 182400586 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:17:10 - 182400586 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:17:14 - 182400586 - Result: Successfully redeemed
+2027-01-01 00:17:15 - Processing K1266-182449206 [153/349] for code: LUCKY27
+2027-01-01 00:17:15 - 182449206 - Result: Successfully redeemed
+2027-01-01 00:17:17 - Processing K1266-182450074 [154/349] for code: LUCKY27
+2027-01-01 00:17:17 - 182450074 - Result: Successfully redeemed
+2027-01-01 00:17:18 - Processing K1266-182472038 [155/349] for code: LUCKY27
+2027-01-01 00:17:18 - 182472038 - Result: Successfully redeemed
+2027-01-01 00:17:19 - Processing K1266-182488759 [156/349] for code: LUCKY27
+2027-01-01 00:17:20 - 182488759 - Result: Successfully redeemed
+2027-01-01 00:17:21 - Processing K1266-182531700 [157/349] for code: LUCKY27
+2027-01-01 00:17:21 - 182531700 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:17:23 - 182531700 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:17:27 - 182531700 - Max attempts reached after TIMEOUT RETRY.
+2027-01-01 00:17:27 - 182531700 - Result: Server requested retry
+2027-01-01 00:17:28 - Processing K1266-182646613 [158/349] for code: LUCKY27
+2027-01-01 00:17:28 - 182646613 - Result: Successfully redeemed
+2027-01-01 00:17:30 - Processing K1266-182668737 [159/349] for code: LUCKY27
+2027-01-01 00:17:30 - 182668737 - Result: Successfully redeemed
+2027-01-01 00:17:31 - Processing K1266-182679587 [160/349] for code: LUCKY27
+2027-01-01 00:17:31 - 182679587 - Result: Successfully redeemed
+2027-01-01 00:17:32 - Processing K1266-182717899 [161/349] for code: LUCKY27
+2027-01-01 00:17:32 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:17:36 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:17:44 - 182717899 - Result: Successfully redeemed
+2027-01-01 00:17:46 - Processing K1266-182767010 [162/349] for code: LUCKY27
+2027-01-01 00:17:46 - 182767010 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:17:48 - 182767010 - Result: Successfully redeemed
+2027-01-01 00:17:49 - Processing K1266-182810221 [163/349] for code: LUCKY27
+2027-01-01 00:17:49 - 182810221 - Result: Successfully redeemed
+2027-01-01 00:17:50 - Processing K1266-182842833 [164/349] for code: LUCKY27
+2027-01-01 00:17:50 - 182842833 - Result: Successfully redeemed
+2027-01-01 00:17:52 - Processing K1266-182848942 [165/349] for code: LUCKY27
+2027-01-01 00:17:52 - 182848942 - Result: Successfully redeemed
+2027-01-01 00:17:53 - Processing K1266-182849233 [166/349] for code: LUCKY27
+2027-01-01 00:17:53 - 182849233 - Result: Successfully redeemed
+2027-01-01 00:17:55 - Processing K1266-182858998 [167/349] for code: LUCKY27
+2027-01-01 00:17:55 - 182858998 - Result: Successfully redeemed
+2027-01-01 00:17:56 - Processing K1266-182859667 [168/349] for code: LUCKY27
+2027-01-01 00:17:56 - 182859667 - Result: Successfully redeemed
+2027-01-01 00:17:57 - Processing K1266-182892217 [169/349] for code: LUCKY27
+2027-01-01 00:17:57 - 182892217 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:17:59 - 182892217 - Result: Successfully redeemed
+2027-01-01 00:18:01 - Processing K1266-182898057 [170/349] for code: LUCKY27
+2027-01-01 00:18:01 - 182898057 - Result: Successfully redeemed
+2027-01-01 00:18:02 - Processing K1266-182908483 [171/349] for code: LUCKY27
+2027-01-01 00:18:02 - 182908483 - Result: Successfully redeemed
+2027-01-01 00:18:04 - Processing K1266-182941162 [172/349] for code: LUCKY27
+2027-01-01 00:18:04 - 182941162 - Result: Successfully redeemed
+2027-01-01 00:18:05 - Processing K1266-182941502 [173/349] for code: LUCKY27
+2027-01-01 00:18:05 - 182941502 - Result: Successfully redeemed
+2027-01-01 00:18:06 - Processing K1266-182957878 [174/349] for code: LUCKY27
+2027-01-01 00:18:06 - 182957878 - Result: Successfully redeemed
+2027-01-01 00:18:08 - Processing K1266-182990423 [175/349] for code: LUCKY27
+2027-01-01 00:18:08 - 182990423 - Result: Successfully redeemed
+2027-01-01 00:18:09 - Processing K1266-183028805 [176/349] for code: LUCKY27
+2027-01-01 00:18:09 - 183028805 - Result: Successfully redeemed
+2027-01-01 00:18:10 - Processing K1266-183029342 [177/349] for code: LUCKY27
+2027-01-01 00:18:10 - 183029342 - Result: Successfully redeemed
+2027-01-01 00:18:12 - Processing K1266-183039758 [178/349] for code: LUCKY27
+2027-01-01 00:18:12 - 183039758 - Result: Successfully redeemed
+2027-01-01 00:18:13 - Processing K1266-183072824 [179/349] for code: LUCKY27
+2027-01-01 00:18:13 - 183072824 - Result: Successfully redeemed
+2027-01-01 00:18:15 - Processing K1266-183089209 [180/349] for code: LUCKY27
+2027-01-01 00:18:15 - 183089209 - Result: Successfully redeemed
+2027-01-01 00:18:16 - Processing K1266-183104870 [181/349] for code: LUCKY27
+2027-01-01 00:18:16 - 183104870 - Result: Successfully redeemed
+2027-01-01 00:18:17 - Processing K1266-183121113 [182/349] for code: LUCKY27
+2027-01-01 00:18:17 - 183121113 - Result: Successfully redeemed
+2027-01-01 00:18:18 - Processing K1266-183121451 [183/349] for code: LUCKY27
+2027-01-01 00:18:18 - 183121451 - Result: Successfully redeemed
+2027-01-01 00:18:20 - Processing K1266-183137287 [184/349] for code: LUCKY27
+2027-01-01 00:18:20 - 183137287 - Result: Successfully redeemed
+2027-01-01 00:18:21 - Processing K1266-183154303 [185/349] for code: LUCKY27
+2027-01-01 00:18:21 - 183154303 - Result: Successfully redeemed
+2027-01-01 00:18:22 - Processing K1266-183154798 [186/349] for code: LUCKY27
+2027-01-01 00:18:22 - 183154798 - Result: Successfully redeemed
+2027-01-01 00:18:23 - Processing K1266-183170657 [187/349] for code: LUCKY27
+2027-01-01 00:18:23 - 183170657 - Result: Successfully redeemed
+2027-01-01 00:18:25 - Processing K1266-183219343 [188/349] for code: LUCKY27
+2027-01-01 00:18:25 - 183219343 - Result: Successfully redeemed
+2027-01-01 00:18:26 - Processing K1266-183285360 [189/349] for code: LUCKY27
+2027-01-01 00:18:26 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:18:30 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:18:38 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:18:50 - 183285360 - Result: Redemption request failed
+2027-01-01 00:18:51 - Processing K1266-183317601 [190/349] for code: LUCKY27
+2027-01-01 00:18:51 - 183317601 - Result: Successfully redeemed
+2027-01-01 00:18:53 - Processing K1266-183350823 [191/349] for code: LUCKY27
+2027-01-01 00:18:53 - 183350823 - Result: Successfully redeemed
+2027-01-01 00:18:54 - Processing K1266-183366693 [192/349] for code: LUCKY27
+2027-01-01 00:18:54 - 183366693 - Result: Successfully redeemed
+2027-01-01 00:18:56 - Processing K1266-183367342 [193/349] for code: LUCKY27
+2027-01-01 00:18:56 - 183367342 - Result: Successfully redeemed
+2027-01-01 00:18:57 - Processing K1266-183383666 [194/349] for code: LUCKY27
+2027-01-01 00:18:57 - 183383666 - Result: Successfully redeemed
+2027-01-01 00:18:59 - Processing K1266-183384158 [195/349] for code: LUCKY27
+2027-01-01 00:18:59 - 183384158 - Result: Successfully redeemed
+2027-01-01 00:19:00 - Processing K1266-183455373 [196/349] for code: LUCKY27
+2027-01-01 00:19:00 - 183455373 - Result: Successfully redeemed
+2027-01-01 00:19:01 - Processing K1266-183498033 [197/349] for code: LUCKY27
+2027-01-01 00:19:01 - 183498033 - Result: Successfully redeemed
+2027-01-01 00:19:03 - Processing K1266-183531242 [198/349] for code: LUCKY27
+2027-01-01 00:19:03 - 183531242 - Result: Successfully redeemed
+2027-01-01 00:19:04 - Processing K1266-183563334 [199/349] for code: LUCKY27
+2027-01-01 00:19:04 - 183563334 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:19:07 - 183563334 - Result: Successfully redeemed
+2027-01-01 00:19:08 - Processing K1266-183579641 [200/349] for code: LUCKY27
+2027-01-01 00:19:08 - 183579641 - Result: Successfully redeemed
+2027-01-01 00:19:09 - Processing K1266-183602956 [201/349] for code: LUCKY27
+2027-01-01 00:19:09 - 183602956 - Result: Successfully redeemed
+2027-01-01 00:19:11 - Processing K1266-183635567 [202/349] for code: LUCKY27
+2027-01-01 00:19:11 - 183635567 - Result: Successfully redeemed
+2027-01-01 00:19:12 - Processing K1266-183662249 [203/349] for code: LUCKY27
+2027-01-01 00:19:12 - 183662249 - Result: Successfully redeemed
+2027-01-01 00:19:13 - Processing K1266-183678347 [204/349] for code: LUCKY27
+2027-01-01 00:19:13 - 183678347 - Result: Successfully redeemed
+2027-01-01 00:19:15 - Processing K1266-183695044 [205/349] for code: LUCKY27
+2027-01-01 00:19:15 - 183695044 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:19:17 - 183695044 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:19:21 - 183695044 - Result: Successfully redeemed
+2027-01-01 00:19:22 - Processing K1266-183744074 [206/349] for code: LUCKY27
+2027-01-01 00:19:22 - 183744074 - Result: Successfully redeemed
+2027-01-01 00:19:24 - Processing K1266-183760133 [207/349] for code: LUCKY27
+2027-01-01 00:19:24 - 183760133 - Result: Successfully redeemed
+2027-01-01 00:19:25 - Processing K1266-183776526 [208/349] for code: LUCKY27
+2027-01-01 00:19:25 - 183776526 - Result: Successfully redeemed
+2027-01-01 00:19:26 - Processing K1266-183799231 [209/349] for code: LUCKY27
+2027-01-01 00:19:26 - 183799231 - Result: Successfully redeemed
+2027-01-01 00:19:27 - Processing K1266-183809202 [210/349] for code: LUCKY27
+2027-01-01 00:19:27 - 183809202 - Result: Successfully redeemed
+2027-01-01 00:19:29 - Processing K1266-183826046 [211/349] for code: LUCKY27
+2027-01-01 00:19:29 - 183826046 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:19:31 - 183826046 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:19:35 - 183826046 - Result: Successfully redeemed
+2027-01-01 00:19:36 - Processing K1266-183826363 [212/349] for code: LUCKY27
+2027-01-01 00:19:36 - 183826363 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:19:38 - 183826363 - Result: Successfully redeemed
+2027-01-01 00:19:40 - Processing K1266-183842707 [213/349] for code: LUCKY27
+2027-01-01 00:19:40 - 183842707 - Result: Successfully redeemed
+2027-01-01 00:19:41 - Processing K1266-183864332 [214/349] for code: LUCKY27
+2027-01-01 00:19:41 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:19:45 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:19:53 - 183864332 - Result: Successfully redeemed
+2027-01-01 00:19:55 - Processing K1266-183897678 [215/349] for code: LUCKY27
+2027-01-01 00:19:55 - 183897678 - Result: Successfully redeemed
+2027-01-01 00:19:56 - Processing K1266-183907791 [216/349] for code: LUCKY27
+2027-01-01 00:19:56 - 183907791 - Result: Successfully redeemed
+2027-01-01 00:19:58 - Processing K1266-183907855 [217/349] for code: LUCKY27
+2027-01-01 00:19:58 - 183907855 - Result: Successfully redeemed
+2027-01-01 00:19:59 - Processing K1266-183924658 [218/349] for code: LUCKY27
+2027-01-01 00:19:59 - 183924658 - Result: Successfully redeemed
+2027-01-01 00:20:00 - Processing K1266-183924660 [219/349] for code: LUCKY27
+2027-01-01 00:20:00 - 183924660 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:02 - 183924660 - Result: Successfully redeemed
+2027-01-01 00:20:04 - Processing K1266-183940809 [220/349] for code: LUCKY27
+2027-01-01 00:20:04 - 183940809 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:06 - 183940809 - Result: Successfully redeemed
+2027-01-01 00:20:07 - Processing K1266-183940867 [221/349] for code: LUCKY27
+2027-01-01 00:20:08 - 183940867 - Result: Successfully redeemed
+2027-01-01 00:20:09 - Processing K1266-183946385 [222/349] for code: LUCKY27
+2027-01-01 00:20:09 - 183946385 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:11 - 183946385 - Result: Successfully redeemed
+2027-01-01 00:20:12 - Processing K1266-183946804 [223/349] for code: LUCKY27
+2027-01-01 00:20:12 - 183946804 - Result: Successfully redeemed
+2027-01-01 00:20:13 - Processing K1266-183973904 [224/349] for code: LUCKY27
+2027-01-01 00:20:14 - 183973904 - Result: Successfully redeemed
+2027-01-01 00:20:15 - Processing K1266-183996371 [225/349] for code: LUCKY27
+2027-01-01 00:20:15 - 183996371 - Result: Successfully redeemed
+2027-01-01 00:20:16 - Processing K1266-184005794 [226/349] for code: LUCKY27
+2027-01-01 00:20:17 - 184005794 - Result: Successfully redeemed
+2027-01-01 00:20:18 - Processing K1266-184038545 [227/349] for code: LUCKY27
+2027-01-01 00:20:18 - 184038545 - Result: Successfully redeemed
+2027-01-01 00:20:19 - Processing K1266-184071743 [228/349] for code: LUCKY27
+2027-01-01 00:20:20 - 184071743 - Result: Successfully redeemed
+2027-01-01 00:20:21 - Processing K1266-184088377 [229/349] for code: LUCKY27
+2027-01-01 00:20:21 - 184088377 - Result: Successfully redeemed
+2027-01-01 00:20:22 - Processing K1266-184137674 [230/349] for code: LUCKY27
+2027-01-01 00:20:22 - 184137674 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:24 - 184137674 - Result: Successfully redeemed
+2027-01-01 00:20:25 - Processing K1266-184153916 [231/349] for code: LUCKY27
+2027-01-01 00:20:25 - 184153916 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:27 - 184153916 - Result: Successfully redeemed
+2027-01-01 00:20:29 - Processing K1266-184159552 [232/349] for code: LUCKY27
+2027-01-01 00:20:29 - 184159552 - Result: Successfully redeemed
+2027-01-01 00:20:30 - Processing K1266-184169916 [233/349] for code: LUCKY27
+2027-01-01 00:20:30 - 184169916 - Result: Successfully redeemed
+2027-01-01 00:20:31 - Processing K1266-184170263 [234/349] for code: LUCKY27
+2027-01-01 00:20:32 - 184170263 - Result: Successfully redeemed
+2027-01-01 00:20:33 - Processing K1266-184175883 [235/349] for code: LUCKY27
+2027-01-01 00:20:33 - 184175883 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:35 - 184175883 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:39 - 184175883 - Result: Successfully redeemed
+2027-01-01 00:20:40 - Processing K1266-184186546 [236/349] for code: LUCKY27
+2027-01-01 00:20:40 - 184186546 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:20:43 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:20:47 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:20:55 - 184186546 - Result: Successfully redeemed
+2027-01-01 00:20:56 - Processing K1266-184202442 [237/349] for code: LUCKY27
+2027-01-01 00:20:56 - 184202442 - Result: Successfully redeemed
+2027-01-01 00:20:57 - Processing K1266-184202684 [238/349] for code: LUCKY27
+2027-01-01 00:20:58 - 184202684 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:21:00 - 184202684 - Result: Successfully redeemed
+2027-01-01 00:21:01 - Processing K1266-184219240 [239/349] for code: LUCKY27
+2027-01-01 00:21:01 - 184219240 - Result: Successfully redeemed
+2027-01-01 00:21:02 - Processing K1266-184235170 [240/349] for code: LUCKY27
+2027-01-01 00:21:02 - 184235170 - Result: Successfully redeemed
+2027-01-01 00:21:03 - Processing K1266-184252103 [241/349] for code: LUCKY27
+2027-01-01 00:21:04 - 184252103 - Result: Successfully redeemed
+2027-01-01 00:21:05 - Processing K1266-184257548 [242/349] for code: LUCKY27
+2027-01-01 00:21:05 - 184257548 - Result: Successfully redeemed
+2027-01-01 00:21:06 - Processing K1266-184268236 [243/349] for code: LUCKY27
+2027-01-01 00:21:06 - 184268236 - Result: Successfully redeemed
+2027-01-01 00:21:08 - Processing K1266-184268332 [244/349] for code: LUCKY27
+2027-01-01 00:21:08 - 184268332 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:21:10 - 184268332 - Result: Successfully redeemed
+2027-01-01 00:21:11 - Processing K1266-184300583 [245/349] for code: LUCKY27
+2027-01-01 00:21:11 - 184300583 - Result: Successfully redeemed
+2027-01-01 00:21:13 - Processing K1266-184301120 [246/349] for code: LUCKY27
+2027-01-01 00:21:13 - 184301120 - Result: Successfully redeemed
+2027-01-01 00:21:14 - Processing K1266-184301482 [247/349] for code: LUCKY27
+2027-01-01 00:21:14 - 184301482 - Result: Successfully redeemed
+2027-01-01 00:21:15 - Processing K1266-184306709 [248/349] for code: LUCKY27
+2027-01-01 00:21:15 - 184306709 - Result: Successfully redeemed
+2027-01-01 00:21:17 - Processing K1266-184323165 [249/349] for code: LUCKY27
+2027-01-01 00:21:17 - 184323165 - Result: Successfully redeemed
+2027-01-01 00:21:18 - Processing K1266-184334160 [250/349] for code: LUCKY27
+2027-01-01 00:21:18 - 184334160 - Result: Successfully redeemed
+2027-01-01 00:21:20 - Processing K1266-184334326 [251/349] for code: LUCKY27
+2027-01-01 00:21:20 - 184334326 - Result: Successfully redeemed
+2027-01-01 00:21:21 - Processing K1266-184355782 [252/349] for code: LUCKY27
+2027-01-01 00:21:21 - 184355782 - Result: Successfully redeemed
+2027-01-01 00:21:22 - Processing K1266-184355850 [253/349] for code: LUCKY27
+2027-01-01 00:21:22 - 184355850 - Result: Successfully redeemed
+2027-01-01 00:21:23 - Processing K1266-184366301 [254/349] for code: LUCKY27
+2027-01-01 00:21:24 - 184366301 - Result: Successfully redeemed
+2027-01-01 00:21:25 - Processing K1266-184366770 [255/349] for code: LUCKY27
+2027-01-01 00:21:25 - 184366770 - Result: Successfully redeemed
+2027-01-01 00:21:26 - Processing K1266-184382529 [256/349] for code: LUCKY27
+2027-01-01 00:21:26 - 184382529 - Result: Successfully redeemed
+2027-01-01 00:21:27 - Processing K1266-184398957 [257/349] for code: LUCKY27
+2027-01-01 00:21:27 - 184398957 - Result: Successfully redeemed
+2027-01-01 00:21:29 - Processing K1266-184448668 [258/349] for code: LUCKY27
+2027-01-01 00:21:29 - 184448668 - Result: Successfully redeemed
+2027-01-01 00:21:30 - Processing K1266-184481446 [259/349] for code: LUCKY27
+2027-01-01 00:21:30 - 184481446 - Result: Successfully redeemed
+2027-01-01 00:21:32 - Processing K1266-184497430 [260/349] for code: LUCKY27
+2027-01-01 00:21:32 - 184497430 - Result: Successfully redeemed
+2027-01-01 00:21:33 - Processing K1266-185033617 [261/349] for code: LUCKY27
+2027-01-01 00:21:33 - 185033617 - Result: Successfully redeemed
+2027-01-01 00:21:34 - Processing K1266-185122678 [262/349] for code: LUCKY27
+2027-01-01 00:21:34 - 185122678 - Result: Successfully redeemed
+2027-01-01 00:21:35 - Processing K1266-185164978 [263/349] for code: LUCKY27
+2027-01-01 00:21:36 - 185164978 - Result: Successfully redeemed
+2027-01-01 00:21:37 - Processing K1266-185214402 [264/349] for code: LUCKY27
+2027-01-01 00:21:37 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:21:41 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:21:49 - Attempt 3 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:22:01 - 185214402 - Result: Redemption request failed
+2027-01-01 00:22:02 - Processing K1266-185284726 [265/349] for code: LUCKY27
+2027-01-01 00:22:02 - 185284726 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:22:05 - 185284726 - Result: Successfully redeemed
+2027-01-01 00:22:06 - Processing K1266-185410447 [266/349] for code: LUCKY27
+2027-01-01 00:22:06 - 185410447 - Result: Successfully redeemed
+2027-01-01 00:22:07 - Processing K1266-185480245 [267/349] for code: LUCKY27
+2027-01-01 00:22:07 - 185480245 - Result: Successfully redeemed
+2027-01-01 00:22:09 - Processing K1266-185673013 [268/349] for code: LUCKY27
+2027-01-01 00:22:09 - 185673013 - Result: Successfully redeemed
+2027-01-01 00:22:10 - Processing K1266-185918037 [269/349] for code: LUCKY27
+2027-01-01 00:22:10 - 185918037 - Result: Successfully redeemed
+2027-01-01 00:22:11 - Processing K1266-186458869 [270/349] for code: LUCKY27
+2027-01-01 00:22:11 - 186458869 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:22:14 - 186458869 - Result: Successfully redeemed
+2027-01-01 00:22:15 - Processing K1266-186459593 [271/349] for code: LUCKY27
+2027-01-01 00:22:15 - 186459593 - Result: Successfully redeemed
+2027-01-01 00:22:16 - Processing K1266-186524489 [272/349] for code: LUCKY27
+2027-01-01 00:22:16 - 186524489 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:22:19 - 186524489 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:22:23 - 186524489 - Result: Successfully redeemed
+2027-01-01 00:22:24 - Processing K1266-186672006 [273/349] for code: LUCKY27
+2027-01-01 00:22:24 - 186672006 - Result: Successfully redeemed
+2027-01-01 00:22:25 - Processing K1266-186966675 [274/349] for code: LUCKY27
+2027-01-01 00:22:25 - 186966675 - Result: Successfully redeemed
+2027-01-01 00:22:27 - Processing K1266-186967524 [275/349] for code: LUCKY27
+2027-01-01 00:22:27 - 186967524 - Result: Successfully redeemed
+2027-01-01 00:22:28 - Processing K1266-187028067 [276/349] for code: LUCKY27
+2027-01-01 00:22:29 - 187028067 - Result: Successfully redeemed
+2027-01-01 00:22:30 - Processing K1266-187102768 [277/349] for code: LUCKY27
+2027-01-01 00:22:30 - 187102768 - Result: Successfully redeemed
+2027-01-01 00:22:31 - Processing K1266-187115851 [278/349] for code: LUCKY27
+2027-01-01 00:22:31 - 187115851 - Result: Successfully redeemed
+2027-01-01 00:22:32 - Processing K1266-187213112 [279/349] for code: LUCKY27
+2027-01-01 00:22:32 - 187213112 - Result: Successfully redeemed
+2027-01-01 00:22:33 - Processing K1266-187409290 [280/349] for code: LUCKY27
+2027-01-01 00:22:34 - 187409290 - Result: Successfully redeemed
+2027-01-01 00:22:35 - Processing K1266-187557134 [281/349] for code: LUCKY27
+2027-01-01 00:22:35 - 187557134 - Result: Successfully redeemed
+2027-01-01 00:22:36 - Processing K1266-187589555 [282/349] for code: LUCKY27
+2027-01-01 00:22:36 - 187589555 - Result: Successfully redeemed
+2027-01-01 00:22:38 - Processing K1266-187753702 [283/349] for code: LUCKY27
+2027-01-01 00:22:38 - 187753702 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:22:40 - 187753702 - Result: Successfully redeemed
+2027-01-01 00:22:41 - Processing K1266-187950439 [284/349] for code: LUCKY27
+2027-01-01 00:22:41 - 187950439 - Result: Successfully redeemed
+2027-01-01 00:22:43 - Processing K1266-188087741 [285/349] for code: LUCKY27
+2027-01-01 00:22:44 - 188087741 - Result: Successfully redeemed
+2027-01-01 00:22:45 - Processing K1266-188147152 [286/349] for code: LUCKY27
+2027-01-01 00:22:45 - 188147152 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:22:47 - 188147152 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:22:51 - 188147152 - Result: Successfully redeemed
+2027-01-01 00:22:53 - Processing K1266-188343144 [287/349] for code: LUCKY27
+2027-01-01 00:22:53 - 188343144 - Result: Successfully redeemed
+2027-01-01 00:22:54 - Processing K1266-188409270 [288/349] for code: LUCKY27
+2027-01-01 00:22:54 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:22:58 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:23:06 - 188409270 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:08 - 188409270 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:12 - 188409270 - Max attempts reached after TIMEOUT RETRY.
+2027-01-01 00:23:12 - 188409270 - Result: Server requested retry
+2027-01-01 00:23:14 - Processing K1266-188458046 [289/349] for code: LUCKY27
+2027-01-01 00:23:14 - 188458046 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:16 - 188458046 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:20 - 188458046 - Result: Successfully redeemed
+2027-01-01 00:23:22 - Processing K1266-188470196 [290/349] for code: LUCKY27
+2027-01-01 00:23:22 - 188470196 - Result: Successfully redeemed
+2027-01-01 00:23:23 - Processing K1266-188862376 [291/349] for code: LUCKY27
+2027-01-01 00:23:23 - 188862376 - Result: Successfully redeemed
+2027-01-01 00:23:24 - Processing K1266-189063297 [292/349] for code: LUCKY27
+2027-01-01 00:23:24 - 189063297 - Result: Successfully redeemed
+2027-01-01 00:23:25 - Processing K1266-189666103 [293/349] for code: LUCKY27
+2027-01-01 00:23:25 - 189666103 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:27 - 189666103 - Result: Successfully redeemed
+2027-01-01 00:23:29 - Processing K1266-190234418 [294/349] for code: LUCKY27
+2027-01-01 00:23:29 - 190234418 - Result: Successfully redeemed
+2027-01-01 00:23:30 - Processing K1266-190553232 [295/349] for code: LUCKY27
+2027-01-01 00:23:30 - 190553232 - Result: Successfully redeemed
+2027-01-01 00:23:32 - Processing K1266-190573918 [296/349] for code: LUCKY27
+2027-01-01 00:23:32 - 190573918 - Result: Successfully redeemed
+2027-01-01 00:23:33 - Processing K1266-192400838 [297/349] for code: LUCKY27
+2027-01-01 00:23:33 - 192400838 - Result: Successfully redeemed
+2027-01-01 00:23:34 - Processing K1266-193616382 [298/349] for code: LUCKY27
+2027-01-01 00:23:34 - 193616382 - Result: Successfully redeemed
+2027-01-01 00:23:36 - Processing K1266-194020665 [299/349] for code: LUCKY27
+2027-01-01 00:23:36 - 194020665 - Result: Successfully redeemed
+2027-01-01 00:23:37 - Processing K1266-194962807 [300/349] for code: LUCKY27
+2027-01-01 00:23:37 - 194962807 - Result: Successfully redeemed
+2027-01-01 00:23:38 - Processing K1266-195609436 [301/349] for code: LUCKY27
+2027-01-01 00:23:39 - 195609436 - Result: Successfully redeemed
+2027-01-01 00:23:40 - Processing K1266-196209781 [302/349] for code: LUCKY27
+2027-01-01 00:23:40 - 196209781 - Result: Successfully redeemed
+2027-01-01 00:23:42 - Processing K1266-197077736 [303/349] for code: LUCKY27
+2027-01-01 00:23:42 - 197077736 - Result: Successfully redeemed
+2027-01-01 00:23:43 - Processing K1266-197748881 [304/349] for code: LUCKY27
+2027-01-01 00:23:43 - 197748881 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:45 - 197748881 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:49 - 197748881 - Result: Successfully redeemed
+2027-01-01 00:23:50 - Processing K1266-199766078 [305/349] for code: LUCKY27
+2027-01-01 00:23:51 - 199766078 - Result: Successfully redeemed
+2027-01-01 00:23:52 - Processing K1266-202789741 [306/349] for code: LUCKY27
+2027-01-01 00:23:52 - 202789741 - Result: Successfully redeemed
+2027-01-01 00:23:53 - Processing K1266-208469366 [307/349] for code: LUCKY27
+2027-01-01 00:23:53 - 208469366 - Result: Successfully redeemed
+2027-01-01 00:23:54 - Processing K1266-209741428 [308/349] for code: LUCKY27
+2027-01-01 00:23:54 - 209741428 - Result: Successfully redeemed
+2027-01-01 00:23:55 - Processing K1266-211074389 [309/349] for code: LUCKY27
+2027-01-01 00:23:55 - 211074389 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:23:57 - 211074389 - Result: Successfully redeemed
+2027-01-01 00:23:58 - Processing K1266-215719460 [310/349] for code: LUCKY27
+2027-01-01 00:23:58 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:24:03 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:24:11 - 215719460 - Result: Successfully redeemed
+2027-01-01 00:24:12 - Processing K1266-216820126 [311/349] for code: LUCKY27
+2027-01-01 00:24:12 - 216820126 - Result: Successfully redeemed
+2027-01-01 00:24:13 - Processing K1266-219382121 [312/349] for code: LUCKY27
+2027-01-01 00:24:13 - 219382121 - Result: Successfully redeemed
+2027-01-01 00:24:14 - Processing K1266-221299698 [313/349] for code: LUCKY27
+2027-01-01 00:24:15 - 221299698 - Result: Successfully redeemed
+2027-01-01 00:24:16 - Processing K1266-221309318 [314/349] for code: LUCKY27
+2027-01-01 00:24:16 - 221309318 - Result: Successfully redeemed
+2027-01-01 00:24:17 - Processing K1266-221445787 [315/349] for code: LUCKY27
+2027-01-01 00:24:17 - 221445787 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:24:19 - 221445787 - Result: Successfully redeemed
+2027-01-01 00:24:20 - Processing K1266-221883902 [316/349] for code: LUCKY27
+2027-01-01 00:24:20 - 221883902 - Result: Successfully redeemed
+2027-01-01 00:24:22 - Processing K1266-222531402 [317/349] for code: LUCKY27
+2027-01-01 00:24:22 - 222531402 - Result: Successfully redeemed
+2027-01-01 00:24:23 - Processing K1266-226209236 [318/349] for code: LUCKY27
+2027-01-01 00:24:23 - 226209236 - Result: Successfully redeemed
+2027-01-01 00:24:24 - Processing K1266-226703897 [319/349] for code: LUCKY27
+2027-01-01 00:24:24 - 226703897 - Result: Successfully redeemed
+2027-01-01 00:24:26 - Processing K1266-227970815 [320/349] for code: LUCKY27
+2027-01-01 00:24:26 - 227970815 - Result: Successfully redeemed
+2027-01-01 00:24:27 - Processing K1266-230653160 [321/349] for code: LUCKY27
+2027-01-01 00:24:27 - 230653160 - Result: Successfully redeemed
+2027-01-01 00:24:28 - Processing K1266-232510086 [322/349] for code: LUCKY27
+2027-01-01 00:24:28 - 232510086 - Result: Successfully redeemed
+2027-01-01 00:24:30 - Processing K1266-240864609 [323/349] for code: LUCKY27
+2027-01-01 00:24:30 - 240864609 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:24:32 - 240864609 - Result: Successfully redeemed
+2027-01-01 00:24:33 - Processing K1266-247760465 [324/349] for code: LUCKY27
+2027-01-01 00:24:33 - 247760465 - Result: Successfully redeemed
+2027-01-01 00:24:34 - Processing K1266-257078077 [325/349] for code: LUCKY27
+2027-01-01 00:24:34 - 257078077 - Result: Successfully redeemed
+2027-01-01 00:24:36 - Processing K1266-264813011 [326/349] for code: LUCKY27
+2027-01-01 00:24:36 - 264813011 - Result: Successfully redeemed
+2027-01-01 00:24:37 - Processing K1266-264853160 [327/349] for code: LUCKY27
+2027-01-01 00:24:37 - 264853160 - Result: Successfully redeemed
+2027-01-01 00:24:38 - Processing K1266-270896390 [328/349] for code: LUCKY27
+2027-01-01 00:24:39 - 270896390 - Result: Successfully redeemed
+2027-01-01 00:24:40 - Processing K1266-278604391 [329/349] for code: LUCKY27
+2027-01-01 00:24:40 - 278604391 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:24:42 - 278604391 - Result: Successfully redeemed
+2027-01-01 00:24:43 - Processing K1266-279842790 [330/349] for code: LUCKY27
+2027-01-01 00:24:44 - 279842790 - Result: Successfully redeemed
+2027-01-01 00:24:45 - Processing K1266-300404990 [331/349] for code: LUCKY27
+2027-01-01 00:24:45 - 300404990 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:24:47 - 300404990 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:24:51 - 300404990 - Result: Successfully redeemed
+2027-01-01 00:24:52 - Processing K1266-302154974 [332/349] for code: LUCKY27
+2027-01-01 00:24:52 - 302154974 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:24:54 - 302154974 - [Attempt 2/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:24:59 - 302154974 - Max attempts reached after TIMEOUT RETRY.
+2027-01-01 00:24:59 - 302154974 - Result: Server requested retry
+2027-01-01 00:25:00 - Processing K1266-305821193 [333/349] for code: LUCKY27
+2027-01-01 00:25:00 - Attempt 1 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:25:04 - Attempt 2 to gift_code: HTTP 429 (rate limited). Backing off...
+2027-01-01 00:25:12 - 305821193 - Result: Successfully redeemed
+2027-01-01 00:25:13 - Processing K1266-306565391 [334/349] for code: LUCKY27
+2027-01-01 00:25:13 - 306565391 - Result: Successfully redeemed
+2027-01-01 00:25:15 - Processing K1266-331800134 [335/349] for code: LUCKY27
+2027-01-01 00:25:15 - 331800134 - Result: Successfully redeemed
+2027-01-01 00:25:16 - Processing K1266-377584801 [336/349] for code: LUCKY27
+2027-01-01 00:25:16 - 377584801 - Result: Successfully redeemed
+2027-01-01 00:25:18 - Processing K1266-378518775 [337/349] for code: LUCKY27
+2027-01-01 00:25:18 - 378518775 - Result: Successfully redeemed
+2027-01-01 00:25:19 - Processing K1266-381967745 [338/349] for code: LUCKY27
+2027-01-01 00:25:19 - 381967745 - Result: Successfully redeemed
+2027-01-01 00:25:20 - Processing K1266-402165713 [339/349] for code: LUCKY27
+2027-01-01 00:25:20 - 402165713 - Result: Successfully redeemed
+2027-01-01 00:25:22 - Processing K1266-413620551 [340/349] for code: LUCKY27
+2027-01-01 00:25:22 - 413620551 - Result: Successfully redeemed
+2027-01-01 00:25:23 - Processing K1266-419418577 [341/349] for code: LUCKY27
+2027-01-01 00:25:23 - 419418577 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:25:25 - 419418577 - Result: Successfully redeemed
+2027-01-01 00:25:27 - Processing K1266-423438308 [342/349] for code: LUCKY27
+2027-01-01 00:25:27 - 423438308 - Result: Successfully redeemed
+2027-01-01 00:25:28 - Processing K1266-428192624 [343/349] for code: LUCKY27
+2027-01-01 00:25:28 - 428192624 - [Attempt 1/3] TIMEOUT RETRY. Retrying...
+2027-01-01 00:25:30 - 428192624 - Result: Successfully redeemed
+2027-01-01 00:25:31 - Processing K1266-428783906 [344/349] for code: LUCKY27
+2027-01-01 00:25:32 - 428783906 - Result: Successfully redeemed
+2027-01-01 00:25:33 - Processing K1266-429292382 [345/349] for code: LUCKY27
+2027-01-01 00:25:33 - 429292382 - Result: Successfully redeemed
+2027-01-01 00:25:34 - Processing K1266-430872448 [346/349] for code: LUCKY27
+2027-01-01 00:25:34 - 430872448 - Result: Successfully redeemed
+2027-01-01 00:25:36 - Processing K1266-436199125 [347/349] for code: LUCKY27
+2027-01-01 00:25:36 - 436199125 - Result: Successfully redeemed
+2027-01-01 00:25:37 - Processing K1266-440301202 [348/349] for code: LUCKY27
+2027-01-01 00:25:37 - 440301202 - Result: Already redeemed
+2027-01-01 00:25:38 - Processing K1266-448271166 [349/349] for code: LUCKY27
+2027-01-01 00:25:38 - 448271166 - Result: Successfully redeemed
+2027-01-01 00:25:39 - --- Cycle finished. Total processed: 349/349 ---
+2027-01-01 00:25:39 - 
+========================= Redemption Summary =========================
+2027-01-01 00:25:39 - Code Redeemed: LUCKY27
+2027-01-01 00:25:39 - Total Unique Player IDs Found: 349
+2027-01-01 00:25:39 - Total Player IDs Processed: 349
+2027-01-01 00:25:39 - Successfully redeemed: 335
+2027-01-01 00:25:39 - Already redeemed: 4
+2027-01-01 00:25:39 - Wrong kingdom: 0
+2027-01-01 00:25:39 - Other Errors/Failures: 10
+2027-01-01 00:25:39 - Rate Limit Events: 0
+2027-01-01 00:25:39 - Total execution time: 00:15:41
+2027-01-01 00:25:39 - ======================================================================
